@@ -104,8 +104,11 @@ h1{font-family:var(--title);font-weight:600;letter-spacing:-.02em;line-height:1.
 .next h2{font-family:var(--title);font-weight:600;font-size:1.25rem;margin:0 0 1rem}
 .next ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
 @media(min-width:760px){.next ul{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.next a{display:block;height:100%;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:.8rem .9rem;text-decoration:none;color:var(--ink)}
+.next a{display:flex;flex-direction:column;gap:.15rem;height:100%;background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:.75rem .9rem;text-decoration:none;color:var(--ink);transition:border-color .15s}
 .next a:hover{border-color:var(--brand)}
+.next small{font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--brand)}
+.next b{font-weight:650;font-size:.9375rem}
+.next b::after{content:" \2192";color:var(--dim)}
 .next b{display:block;font-size:.9375rem;font-weight:650}
 .next span{display:block;font-size:.8125rem;color:var(--dim);margin-top:.15rem;line-height:1.35}
 .foot{margin:3rem 0 2.5rem;padding-top:1.25rem;border-top:1px solid var(--rule);font-size:0.875rem;color:var(--dim);display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;justify-content:space-between}
@@ -138,39 +141,35 @@ h1{font-family:var(--title);font-weight:600;letter-spacing:-.02em;line-height:1.
       <li><img src="/images/pack/cast-gus.webp" alt="Gus, a French bulldog" width="256" height="256"><div><span class="who"><b>Gus</b>, the end user</span><p class="bub">More clicking? Pass.</p></div></li>
       <li><img src="/images/pack/cast-peaches.webp" alt="Peaches, a smiling French bulldog" width="256" height="256"><div><span class="who"><b>Peaches</b>, security</span><p class="bub">No page, no risk. Approved.</p></div></li>
     </ol>
-    <p class="verdict">A page nobody can find is a 404. <span>A page buyers find and leave is a 404 you paid for.</span></p>
+    <p class="verdict">A page nobody can find is a 404. <span>A missing answer is a 404 too, and AI sends the buyer to a competitor.</span></p>
   </section>
 
   <section class="what" aria-labelledby="what-h">
     <div>
-      <h2 id="what-h">That second one is what we catch.</h2>
+      <h2 id="what-h">That second one is what we find.</h2>
       <p>WhyUser shows the buyer questions your competitors answer and you don&rsquo;t. Then it drafts each answer and checks it works for every buyer role.</p>
       <ul>
         <li>See which questions only a competitor answers.</li>
         <li>Get each answer drafted from your facts.</li>
-        <li>No traffic, no panel, nothing sent.</li>
+        <li>Check it works for every buyer role.</li>
       </ul>
       <div class="ctas">
-        <a class="btn p" href="/sample-report.html">See a sample report</a>
-        <a class="btn g" href="/#access">Free top 10 gaps</a>
+        <a class="btn p" href="/#access">Get your top 10 gaps</a>
+        <a class="btn g" href="/sample-report.html">See a sample report</a>
       </div>
     </div>
     <figure>
-      <img src="/images/pack/dress-rehearsal.webp" alt="Cartoon. Headline: Get the bad reviews before opening night. A golden retriever takes notes on stage at a dress rehearsal while four dogs in the seats ask about price, API docs, length and SOC 2. Caption: Notes in 30 minutes. Before you spend a dollar." width="720" height="900" loading="lazy" decoding="async">
+      <img src="/images/pack/ai-fetches-competitor.webp" alt="Cartoon. Headline: Buyers ask AI first. AI fetches your rival. The buyer asks price per seat? The AI, a golden retriever with an antenna, fetches the answer from a competitor&rsquo;s page, $40 a seat, because your page only says talk to sales. Caption: AI quotes the page that answers." width="720" height="900" loading="lazy" decoding="async">
     </figure>
   </section>
 
   <nav class="next" aria-labelledby="next-h">
-    <h2 id="next-h">Where to next</h2>
+    <h2 id="next-h">Or go straight to a product</h2>
     <ul>
-      <li><a href="/"><b>Home</b><span>What WhyUser does, in one page.</span></a></li>
-      <li><a href="/sample-report.html"><b>Sample reports</b><span>Six real runs, nothing cut.</span></a></li>
-      <li><a href="/pricing.html"><b>Pricing</b><span>Page tests from about $25.</span></a></li>
-      <li><a href="/compare.html"><b>Compare tools</b><span>WhyUser and the alternatives.</span></a></li>
-      <li><a href="/glossary.html"><b>Glossary</b><span>Silent veto, scent trail and more.</span></a></li>
-      <li><a href="/docs/connect-claude.html"><b>Connect to Claude</b><span>Use WhyUser through MCP.</span></a></li>
-      <li><a href="/benchmarks/"><b>Benchmarks</b><span>Homepages, counted by category.</span></a></li>
-      <li><a href="/about.html"><b>About</b><span>Meet Durga, and the pack.</span></a></li>
+      <li><a href="/question-coverage.html"><small>Find</small><b>Buyer-Question Gaps</b></a></li>
+      <li><a href="/workflows.html"><small>Fix</small><b>Workflows</b></a></li>
+      <li><a href="/committee-simulation.html"><small>Test</small><b>Page &amp; Content Tests</b></a></li>
+      <li><a href="/pricing.html"><small>Plans</small><b>Pricing</b></a></li>
     </ul>
   </nav>
 

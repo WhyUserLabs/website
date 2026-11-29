@@ -29,20 +29,20 @@
 <meta property="article:published_time" content="2026-08-12T00:00:00+00:00">
 <meta property="article:modified_time" content="2026-11-25T00:00:00+00:00">
 
-    <title>ROI Calculator | WhyUser</title>
-    <meta name="description" content="See what your buyer-question gap and LinkedIn spend outside the buying committee cost you, priced from your own numbers, and your return on WhyUser by month, quarter or year.">
+    <title>ROI Calculator: The Cost of Buyer-Question Gaps | WhyUser</title>
+    <meta name="description" content="Price your buyer-question gaps and wasted LinkedIn spend from your own numbers. See your return on WhyUser by month, quarter or year.">
     <meta name="keywords" content="B2B marketing ROI calculator, AEO ROI, buyer questions coverage, ad funnel simulation, LinkedIn ad waste, cost per real-buyer lead">
     <link rel="canonical" href="https://whyuser.com/roi.html">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="WhyUser">
     <meta property="og:title" content="WhyUser | ROI Calculator">
-    <meta property="og:description" content="Two numbers per feature. Your return on WhyUser by month, quarter or year, on one slide.">
-    <meta property="og:url" content="https://whyuser.com/roi.html"><meta property="og:image" content="https://whyuser.com/og-image.png?v=3"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="WhyUser: test B2B pages and campaigns against a simulated buying committee before you launch.">
+    <meta property="og:description" content="Price your buyer-question gaps and wasted LinkedIn spend from your own numbers. See your return on WhyUser by month, quarter or year.">
+    <meta property="og:url" content="https://whyuser.com/roi.html"><meta property="og:image" content="https://whyuser.com/og-image.png?v=4"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="WhyUser: see which buyer questions your competitors answer and you don&#39;t.">
     <meta property="og:locale" content="en_US">
-    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://whyuser.com/og-image.png?v=3">
+    <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://whyuser.com/og-image.png?v=4">
     <meta name="twitter:title" content="WhyUser | ROI Calculator">
-    <meta name="twitter:description" content="Two numbers per feature. Your return on WhyUser by month, quarter or year, on one slide.">
+    <meta name="twitter:description" content="Price your buyer-question gaps and wasted LinkedIn spend from your own numbers. See your return on WhyUser by month, quarter or year.">
 
     <link rel="icon" href="favicon.ico?v=3" sizes="any">
     <link rel="icon" type="image/png" sizes="192x192" href="images/whyuser-favicon-192.png?v=3">
@@ -3717,14 +3717,14 @@ body {
         "@type": "ImageObject",
         "url": "https://whyuser.com/images/whyuser-logo.png"
       },
-      "description": "WhyUser is the buyer simulation platform for B2B marketing. It builds buyer personas from real buyer evidence and tests pages, ads and emails on a simulated buying committee before you spend."
+      "description": "WhyUser shows which buyer questions your competitors answer and your pages don't, with the competitor's quote. Then it drafts each answer and checks it works for every buyer role before you publish."
     },
     {
       "@type": "WebPage",
       "@id": "https://whyuser.com/roi.html#webpage",
       "url": "https://whyuser.com/roi.html",
       "name": "WhyUser ROI Calculator",
-      "description": "See what your buyer-question gap and LinkedIn spend outside the buying committee cost you, priced from your own numbers, and your return on WhyUser by month, quarter or year.",
+      "description": "Price your buyer-question gaps and wasted LinkedIn spend from your own numbers. See your return on WhyUser by month, quarter or year.",
       "inLanguage": "en",
       "dateModified": "2026-11-25",
       "isPartOf": {
@@ -3754,7 +3754,7 @@ body {
 <style>
 /* ============================================================
    ROI CALCULATOR v5 (25 Nov 2026) — two features: Buyer
-   Questions Coverage and Ad Funnel Simulation. No lifts.
+   Questions Coverage and Ad Funnel Test. No lifts.
    ROI = all rows × WhyUser contribution ÷ WhyUser price,
    for the same period.
    Colour comes only from mapped tokens, so dark-theme.css flips it.
@@ -4045,40 +4045,63 @@ body {
                     <i class="fa-solid fa-chevron-down nav-dd-caret" aria-hidden="true"></i>
                 </button>
                 <div class="nav-dd-panel" id="nav-dd-product-panel" role="menu" aria-labelledby="nav-dd-product-trigger">
-                    <span class="nav-dd-label">Find what buyers ask</span>
-                    <a href="buyer-personas.html" class="nav-dd-item" role="menuitem">
-                        <span class="nav-dd-ico"><i class="fa-solid fa-id-card" aria-hidden="true"></i></span>
-                        <span>
-                            <span class="nav-dd-name">Buyer Personas</span>
-                            <span class="nav-dd-desc">Personas from real buyer quotes, dated.</span>
-                        </span>
-                    </a>
+                    <span class="nav-dd-label">Find missing answers</span>
                     <a href="question-coverage.html" class="nav-dd-item" role="menuitem">
                         <span class="nav-dd-ico"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span>
                         <span>
-                            <span class="nav-dd-name">Buyer Questions Coverage</span>
-                            <span class="nav-dd-desc">For AEO: what buyers ask AI, and who answers.</span>
+                            <span class="nav-dd-name">Buyer-Question Gaps</span>
+                            <span class="nav-dd-desc">Is the answer there? Yours or a competitor&rsquo;s.</span>
+                        </span>
+                    </a>
+                    <a href="question-coverage.html#turns" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">AI Follow-ups</span>
+                            <span class="nav-dd-desc">The next questions buyers ask AI.</span>
                         </span>
                     </a>
                     <a href="audience-discovery.html" class="nav-dd-item" role="menuitem">
                         <span class="nav-dd-ico"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></span>
                         <span>
                             <span class="nav-dd-name">Audience Discovery</span>
-                            <span class="nav-dd-desc">The titles your content pulls.</span>
+                            <span class="nav-dd-desc">The titles your content pulls, and why.</span>
                         </span>
                     </a>
-                    <span class="nav-dd-label">Test before you spend</span>
+                    <span class="nav-dd-label">Fix the gaps</span>
+                    <a href="workflows.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Workflows &amp; MCP</span>
+                            <span class="nav-dd-desc">Draft the answers. Fix once.</span>
+                        </span>
+                    </a>
+                    <a href="whyuser-in-claude.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-plug" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Use in Claude</span>
+                            <span class="nav-dd-desc">Set up in 5 minutes.</span>
+                        </span>
+                    </a>
+                    <span class="nav-dd-label">Test every answer</span>
+                    <a href="buyer-personas.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-id-card" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Buyer Personas &amp; Committees</span>
+                            <span class="nav-dd-desc">Built from your calls and market research.</span>
+                        </span>
+                    </a>
                     <a href="committee-simulation.html" class="nav-dd-item" role="menuitem">
                         <span class="nav-dd-ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
                         <span>
-                            <span class="nav-dd-name">Buyer &amp; Committee Simulations</span>
-                            <span class="nav-dd-desc">Who stalls on your page, and who blocks whom.</span>
+                            <span class="nav-dd-name">Page &amp; Content Tests</span>
+                            <span class="nav-dd-desc">Does the answer work for every role?</span>
                         </span>
                     </a>
+                    <span class="nav-dd-label">More tests</span>
                     <a href="ad-campaign-simulation.html" class="nav-dd-item" role="menuitem">
                         <span class="nav-dd-ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
                         <span>
-                            <span class="nav-dd-name">Ad Funnel Simulation</span>
+                            <span class="nav-dd-name">Ad Funnels</span>
                             <span class="nav-dd-desc">LinkedIn and Google ads, feed to page.</span>
                         </span>
                     </a>
@@ -4087,21 +4110,6 @@ body {
                         <span>
                             <span class="nav-dd-name">Email Sequences</span>
                             <span class="nav-dd-desc">Up to five emails, read in order.</span>
-                        </span>
-                    </a>
-                    <span class="nav-dd-label">Fix it in Claude</span>
-                    <a href="workflows.html" class="nav-dd-item" role="menuitem">
-                        <span class="nav-dd-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
-                        <span>
-                            <span class="nav-dd-name">Workflows &amp; MCP</span>
-                            <span class="nav-dd-desc">In Claude, Cursor or Codex.</span>
-                        </span>
-                    </a>
-                    <a href="whyuser-in-claude.html" class="nav-dd-item" role="menuitem">
-                        <span class="nav-dd-ico"><i class="fa-solid fa-plug" aria-hidden="true"></i></span>
-                        <span>
-                            <span class="nav-dd-name">Use in Claude</span>
-                            <span class="nav-dd-desc">Set up in 5 minutes.</span>
                         </span>
                     </a>
                 </div>
@@ -4245,7 +4253,7 @@ body {
 
         <div class="nav-cta-row">
             <a href="https://beta.whyuser.com/login" class="btn btn-ghost nav-roi">Log in</a>
-            <a href="./#access" class="btn btn-primary">Free gap list</a>
+            <a href="./#access" class="btn btn-primary">Free top 10 gaps</a>
             <button type="button" class="nav-burger" id="nav-burger"
                     aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
                 <span></span><span></span><span></span>
@@ -4256,21 +4264,25 @@ body {
     <div class="nav-mobile" id="nav-mobile">
         <div class="nav-mobile-inner">
             <div class="nav-m-group">
-                <span class="nav-m-label">Find what buyers ask</span>
-                <a href="buyer-personas.html" class="nav-m-link">Buyer Personas</a>
-                <a href="question-coverage.html" class="nav-m-link">Buyer Questions Coverage</a>
+                <span class="nav-m-label">Find missing answers</span>
+                <a href="question-coverage.html" class="nav-m-link">Buyer-Question Gaps</a>
+                <a href="question-coverage.html#turns" class="nav-m-link">AI Follow-ups</a>
                 <a href="audience-discovery.html" class="nav-m-link">Audience Discovery</a>
             </div>
             <div class="nav-m-group">
-                <span class="nav-m-label">Test before you spend</span>
-                <a href="committee-simulation.html" class="nav-m-link">Buyer &amp; Committee Simulations</a>
-                <a href="ad-campaign-simulation.html" class="nav-m-link">Ad Funnel Simulation</a>
-                <a href="email-campaign-simulation.html" class="nav-m-link">Email Sequences</a>
-            </div>
-            <div class="nav-m-group">
-                <span class="nav-m-label">Fix it in Claude</span>
+                <span class="nav-m-label">Fix the gaps</span>
                 <a href="workflows.html" class="nav-m-link">Workflows &amp; MCP</a>
                 <a href="whyuser-in-claude.html" class="nav-m-link">Use in Claude</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">Test every answer</span>
+                <a href="buyer-personas.html" class="nav-m-link">Buyer Personas &amp; Committees</a>
+                <a href="committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">More tests</span>
+                <a href="ad-campaign-simulation.html" class="nav-m-link">Ad Funnels</a>
+                <a href="email-campaign-simulation.html" class="nav-m-link">Email Sequences</a>
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Pricing</span>
@@ -4303,7 +4315,7 @@ body {
                 <a href="security.html" class="nav-m-link">Security &amp; DPA</a>
             </div>
             <div class="nav-m-ctas">
-                <a href="./#access" class="btn btn-primary btn-lg">Get your free gap list</a>
+                <a href="./#access" class="btn btn-primary btn-lg">Get your top 10 gaps</a>
                 <a href="sample-report.html" class="btn btn-ghost btn-lg">See sample reports</a>
             </div>
         </div>
@@ -4342,7 +4354,7 @@ body {
       <div class="setup-k">Features</div>
       <div class="seg" id="seg-features">
         <button type="button" class="seg-btn active" data-feat="bag">Buyer Questions for AI Visibility</button>
-        <button type="button" class="seg-btn" data-feat="ads">Ad Funnel Simulation</button>
+        <button type="button" class="seg-btn" data-feat="ads">Ad Funnel Test</button>
       </div>
     </div>
     <div class="setup-row">
@@ -4398,7 +4410,7 @@ body {
       </div>
       <div class="f">
         <label class="field-label" for="bag-unans">Buyer questions not answered
-          <span class="tip r" tabindex="0" data-tip="Of those, the ones your site doesn’t answer, including ones only a rival answers. From the same run, week 0.">?</span>
+          <span class="tip r" tabindex="0" data-tip="Of those, the ones your site doesn’t answer, including ones only a competitor answers. From the same run, week 0.">?</span>
         </label>
         <input class="field-input" type="number" id="bag-unans" value="10" min="0" step="1">
       </div>
@@ -4406,7 +4418,7 @@ body {
   </section>
 
   <section class="sec" id="sec-ads">
-    <div class="sec-h"><span class="sec-t"><a href="ad-campaign-simulation.html">Ad Funnel Simulation</a></span><span class="sec-v" id="v-ads">&mdash;</span></div>
+    <div class="sec-h"><span class="sec-t"><a href="ad-campaign-simulation.html">Ad Funnel Test</a></span><span class="sec-v" id="v-ads">&mdash;</span></div>
     <p class="sec-note">Some of your LinkedIn spend reaches people who never help pick a vendor, like students, sales reps and HR. They are outside the buying committee. WhyUser finds them so you can cut them.</p>
     <div class="grid">
       <div class="f">
@@ -4481,18 +4493,19 @@ body {
                     <span class="nav-mark"><img src="images/whyuser-dog-badge.png" alt=""></span>
                     <span class="footer-brand-name">Why<span class="wu-wordmark-user">User</span> Inc.</span>
                 </div>
-                <p class="footer-tagline">WhyUser is the buyer simulation platform for B2B marketing. Every finding cites a buyer.</p>
+                <p class="footer-tagline">WhyUser shows the buyer questions your competitors answer and you don&rsquo;t. Then it drafts each answer and checks it works for every buyer role.</p>
             </div>
 
             <div><h4>Product</h4><ul>
-                <li><a href="buyer-personas.html">Buyer Personas</a></li>
-                <li><a href="question-coverage.html">Buyer Questions Coverage</a></li>
+                <li><a href="question-coverage.html">Buyer-Question Gaps</a></li>
+                <li><a href="question-coverage.html#turns">AI Follow-ups</a></li>
                 <li><a href="audience-discovery.html">Audience Discovery</a></li>
-                <li><a href="committee-simulation.html">Buyer &amp; Committee Simulations</a></li>
-                <li><a href="ad-campaign-simulation.html">Ad Funnel Simulation</a></li>
-                <li><a href="email-campaign-simulation.html">Email Sequences</a></li>
                 <li><a href="workflows.html">Workflows &amp; MCP</a></li>
                 <li><a href="whyuser-in-claude.html">Use in Claude</a></li>
+                <li><a href="buyer-personas.html">Buyer Personas &amp; Committees</a></li>
+                <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
+                <li><a href="ad-campaign-simulation.html">Ad Funnels</a></li>
+                <li><a href="email-campaign-simulation.html">Email Sequences</a></li>
                 <li><a href="pricing.html">Pricing</a></li>
             </ul></div>
 
@@ -4506,6 +4519,7 @@ body {
             <div><h4>Resources</h4><ul>
                 <li><a href="benchmarks/">Benchmarks</a></li>
                 <li><a href="glossary.html">Glossary</a></li>
+                <li><a href="why-ai-recommends-your-competitor.html">Why AI picks a competitor</a></li>
                 <li><a href="faq.html">FAQ</a></li>
                 <li><a href="how-to-evaluate.html">How to Evaluate It</a></li>
                 <li><a href="roi.html">ROI Calculator</a></li>
@@ -4515,7 +4529,7 @@ body {
             <div><h4>Company</h4><ul>
                 <li><a href="about.html">About</a></li>
                 <li><a href="contact.html">Contact</a></li>
-                <li><a href="./#access">Get your free gap list</a></li>
+                <li><a href="./#access">Get your top 10 gaps</a></li>
             </ul></div>
         </div>
 
@@ -4568,7 +4582,7 @@ body {
      · Buyer Questions for AI Visibility: searches × (questions not
        answered ÷ total questions) × CPC. Only the gap is priced,
        at Google Ads prices. An estimate.
-     · Ad Funnel Simulation: LinkedIn spend × share outside the
+     · Ad Funnel Test: LinkedIn spend × share outside the
        buying committee. Counted from Campaign Manager, the
        LinkedIn Ad proof plan's week-0 figure.
        Week 4 (metric 1, projected, not added): cost per real-buyer
@@ -4603,7 +4617,7 @@ body {
   var PLANS = { standard: { name: 'Standard', annual: 12000 }, scale: { name: 'Scale', annual: 24000 } };
   var PERIODS = { month: { m: 1, word: 'month', short: 'mo' }, quarter: { m: 3, word: 'quarter', short: 'qtr' }, year: { m: 12, word: 'year', short: 'yr' } };
   var ORDER = ['bag', 'ads'];
-  var NAMES = { bag: 'Buyer Questions for AI Visibility', ads: 'Ad Funnel Simulation' };
+  var NAMES = { bag: 'Buyer Questions for AI Visibility', ads: 'Ad Funnel Test' };
   var UI = { feats: { bag: true, ads: false }, plan: 'scale', period: 'year' };
 
   function annual() { return UI.plan === 'enterprise' ? num('in-price') : PLANS[UI.plan].annual; }

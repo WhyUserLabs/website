@@ -1,5 +1,5 @@
 # https://whyuser.com/robots.txt
-# WhyUser Inc.. pre-launch stress test for B2B campaigns.
+# WhyUser Inc. Buyer-question gaps for AI search.
 #
 # These are the real user-agent tokens. The <meta name="GPTBot"> style tags
 # that used to sit in the page head were decorative: no crawler reads a

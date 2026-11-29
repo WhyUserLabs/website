@@ -2827,7 +2827,84 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .acc-test>.acc-foot{color:var(--dim);font-size:.8125rem}
 .acc-facts{margin-top:2rem}
 @media (min-width:900px){.acc-facts{grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}}
-.v3-pc-row.ctl .bar i{background:var(--faint)}.v3-pc.acc-ctl{margin-top:1.75rem}.acc-h3{font-family:var(--font-title);font-size:1.25rem;font-weight:600;color:var(--ink);margin:2.5rem 0 1rem}</style>
+.v3-pc-row.ctl .bar i{background:var(--faint)}.v3-pc.acc-ctl{margin-top:1.75rem}.acc-h3{font-family:var(--font-title);font-size:1.25rem;font-weight:600;color:var(--ink);margin:2.5rem 0 1rem}
+
+
+/* When it doesn't work, visual (29 Nov 2026) */
+.nm{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.75rem}
+@media(max-width:1060px){.nm{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.nm{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.nm{grid-template-columns:1fr}}
+.nm li{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1rem;display:flex;flex-direction:column;gap:.45rem}
+.nm b{font-weight:650;color:var(--ink);font-size:.9375rem;line-height:1.3}
+.nm p{margin:0;font-size:.8125rem;line-height:1.45;color:var(--mute);display:grid;grid-template-columns:2.4rem minmax(0,1fr);column-gap:.35rem}
+.nm-k{padding-top:.1rem;font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--dim)}
+.nm-k.us{color:var(--brand)}
+.nm-viz{display:flex;align-items:flex-end;gap:5px;height:56px;padding:6px 8px 0;border-bottom:1.5px solid var(--rule)}
+.nm-cap{font-family:'Geist Mono',ui-monospace,monospace;font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin:-.1rem 0 .3rem}
+.nm-viz i{flex:0 0 16px;border-radius:4px 4px 0 0;background:var(--faint,#a1a1aa);opacity:.55}
+.nm-viz i.f{opacity:.9}
+.nm-viz i.b{background:var(--signal-green);opacity:.9}
+.nm-viz i.c{margin-left:0}
+.nm-viz i.a.c{margin-left:10px}
+/* Grades, visual (29 Nov 2026) */
+.gr2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1.5rem}
+@media(max-width:760px){.gr2{grid-template-columns:1fr}}
+.gr2-grp{border-radius:16px;padding:.9rem;border:1px dashed var(--rule)}
+.gr2-grp.in{border:1.5px solid var(--brand);background:var(--dk-b-6d28d90f,rgba(109,40,217,.04))}
+.gr2-lab{display:block;font-family:'Geist Mono',ui-monospace,monospace;font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0 0 .6rem .2rem}
+.gr2-grp.in .gr2-lab{color:var(--brand)}
+.gr2-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem}
+.gr2-card{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:.9rem}
+.gr2-card b{display:block;font-weight:650;color:var(--ink);margin-top:.5rem}
+.gr2-card p{margin:.15rem 0 0;font-size:.875rem;color:var(--mute);line-height:1.45}
+.gr2-ic{display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;border-radius:999px;font-size:.95rem}
+.gr2-card.hit .gr2-ic{background:rgba(16,185,129,.14);color:var(--signal-green)}
+.gr2-card.miss .gr2-ic{background:rgba(220,38,38,.12);color:var(--signal-red)}
+.gr2-card.cant .gr2-ic,.gr2-card.nocall .gr2-ic{background:var(--paper-cool,#f1f1f3);color:var(--dim)}
+.bq2{border:1px solid var(--rule);border-radius:14px;overflow:hidden;background:var(--surface)}
+.bq2-row{display:grid;grid-template-columns:15rem 15rem minmax(0,1fr);gap:1rem;align-items:center;padding:.8rem 1.1rem;border-top:1px solid var(--rule)}
+.bq2-row:first-child{border-top:0}
+@media(max-width:860px){.bq2-row{grid-template-columns:minmax(0,1fr) auto}.bq2-n{grid-column:1 / -1}}
+.bq2-q{font-weight:600;color:var(--ink)}
+.bq2-n{font-size:.875rem;color:var(--mute)}
+.bq2-t{justify-self:start}
+.bq2-t,.bq2-chips i{font-style:normal;font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;white-space:nowrap;background:var(--paper-cool,#f1f1f3);color:var(--ink-soft)}
+.bq2-t.ok,.bq2-chips i.ok{background:rgba(16,185,129,.14);color:var(--dk-t-065f46,#065f46)}
+.bq2-t.part{background:rgba(245,158,11,.16);color:var(--dk-t-92400e,#92400e)}
+.bq2-t.no,.bq2-chips i.no{background:rgba(220,38,38,.12);color:var(--dk-t-991b1b,#991b1b)}
+.bq2-chips{display:flex;gap:.3rem;flex-wrap:wrap}
+/* AI number + Evidence, visual (29 Nov 2026) */
+.ai2-steps{list-style:none;margin:1.75rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem}
+@media(max-width:860px){.ai2-steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.ai2-steps li{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.1rem 1.1rem 1rem}
+.ai2-big{display:block;font-family:var(--font-title);font-size:2.4rem;line-height:1;font-weight:650;color:var(--brand)}
+.ai2-ic{display:inline-flex;width:2.4rem;height:2.4rem;align-items:center;justify-content:center;border-radius:10px;background:var(--dk-b-6d28d90f,rgba(109,40,217,.08));color:var(--brand);font-size:1.05rem}
+.ai2-steps h3{font-size:1rem;font-weight:650;color:var(--ink);margin:.6rem 0 .15rem}
+.ai2-steps p{font-size:.875rem;color:var(--mute);margin:0}
+.ai2-cmp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin-top:1.25rem}
+@media(max-width:700px){.ai2-cmp{grid-template-columns:1fr}}
+.ai2-card{border:1px solid var(--rule);border-radius:14px;padding:1rem 1.1rem;background:var(--surface)}
+.ai2-hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:.6rem}
+.ai2-hd b{font-weight:650;color:var(--ink)}
+.ai2-delta{font-family:var(--font-title);font-weight:650;font-size:1.4rem;color:var(--dim)}
+.ai2-delta.up{color:var(--signal-green)}
+.ai2-row{display:grid;grid-template-columns:4rem minmax(0,1fr) 4.5rem;align-items:center;gap:.6rem;font-size:.8125rem;color:var(--mute);margin:.35rem 0}
+.ai2-row em{font-style:normal;font-weight:650;color:var(--ink);text-align:right}
+.ai2-bar{height:10px;border-radius:999px;background:var(--paper-cool,#f1f1f3);overflow:hidden}
+.ai2-bar i{display:block;height:100%;border-radius:999px;background:var(--faint,#a1a1aa)}
+.ai2-bar.on i{background:var(--signal-green)}
+.ev2{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem}
+@media(max-width:860px){.ev2{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ev2{grid-template-columns:1fr}}
+.ev2 li{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1rem 1.1rem}
+.ev2-ic{display:inline-flex;width:2.2rem;height:2.2rem;align-items:center;justify-content:center;border-radius:10px;background:var(--dk-b-6d28d90f,rgba(109,40,217,.08));color:var(--brand);font-size:1rem;margin-bottom:.55rem}
+.ev2 b{display:block;font-weight:650;color:var(--ink);font-size:.9375rem}
+.ev2 p{margin:.15rem 0 0;font-size:.875rem;color:var(--mute)}
+.ev2-chips{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:.5rem}
+.ev2-chips i{font-style:normal;font-size:.72rem;font-weight:650;padding:.1rem .5rem;border-radius:999px;background:var(--paper-cool,#f1f1f3);color:var(--ink-soft)}
+.ev2-chips i.sim{background:var(--dk-b-6d28d90f,rgba(109,40,217,.08));color:var(--brand)}
+</style>
 <link rel="stylesheet" href="assets/dark-theme.css">
 </head>
 <body class="grain doc">
@@ -2937,7 +3014,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
                         <span class="nav-dd-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
                         <span>
                             <span class="nav-dd-name">Accuracy</span>
-                            <span class="nav-dd-desc">473 sealed claims, 84% held up. Graded by you.</span>
+                            <span class="nav-dd-desc">473 sealed claims, 84% accurate. Graded by you.</span>
                         </span>
                     </a>
                     <a href="casestudy-ngrok.html" class="nav-dd-item" role="menuitem">
@@ -3175,63 +3252,49 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <tr><th>AI citations on category questions</th><td data-l="What it counts">Whether AI names you when the buyer names no vendor</td><td data-l="Type">Watched</td><td data-l="Who controls it">No one</td><td class="us" data-l="What we promise">Never promised</td></tr>
       </tbody>
     </table>
-    <p class="tnote">Weeks count from kickoff and assume answers go live by week 2; if publishing slips, later weeks slip too. Coverage is the only number we promise.</p>
+    <p class="tnote">Weeks count from kickoff and assume answers go live by week 2; if publishing slips, later weeks slip too.</p>
   </div></section>
 
   <!-- THE AI NUMBER -->
   <section class="section-rule" id="ai-number"><div class="wrap">
     <span class="section-eyebrow">The AI number</span>
     <h2 class="h2" style="margin-bottom:1rem">9 checks a question. Half the questions wait.</h2>
-    <p class="sec-lead">Buyers ask AI about you by name: &ldquo;Does Acme include SSO on the Team plan?&rdquo; AI reads your pages first, so once they say it, AI can quote you.</p>
-    <ol class="v3-rules">
-      <li><span class="ic" aria-hidden="true"><i class="fa-solid fa-repeat"></i></span><h3>9 checks a question</h3><p>ChatGPT, Perplexity and Google AI Overviews, 3 runs each, web search on, a new chat each time. AI answers vary from run to run, so we report counts, <strong>never a single answer</strong>.</p></li>
-      <li><span class="ic" aria-hidden="true"><i class="fa-solid fa-key"></i></span><h3>Marked against your answer key</h3><p>Your product and security leads write the right answer. Each AI answer is marked right, wrong or doesn&rsquo;t know, cites you or not, and saved with the date.</p></li>
-      <li><span class="ic" aria-hidden="true"><i class="fa-solid fa-code-compare"></i></span><h3>Half the questions are the control</h3><p>We split the questions AI gets wrong into two matched halves. You fix one now and one after week 4, and both are checked on the same day.</p></li>
-      <li><span class="ic" aria-hidden="true"><i class="fa-solid fa-scale-unbalanced"></i></span><h3>Only the gap between them counts</h3><p>If only the fixed half improves, your answers did it. If both rise together, something else changed, so <strong>we report no clear effect, not a win.</strong></p></li>
+    <p class="sec-lead">Buyers ask AI about you by name. We check what it says before and after you fix.</p>
+    <ol class="ai2-steps">
+      <li><b class="ai2-big">9</b><h3>checks a question</h3><p>3 assistants &times; 3 runs</p></li>
+      <li><span class="ai2-ic" aria-hidden="true"><i class="fa-solid fa-key"></i></span><h3>Your answer key</h3><p>Right, wrong or doesn&rsquo;t know</p></li>
+      <li><span class="ai2-ic" aria-hidden="true"><i class="fa-solid fa-code-compare"></i></span><h3>Half held back</h3><p>Fixed now vs. after week 4</p></li>
+      <li><span class="ai2-ic" aria-hidden="true"><i class="fa-solid fa-scale-unbalanced"></i></span><h3>Only the gap counts</h3><p>Both rise? No clear effect.</p></li>
     </ol>
-    <h3 class="acc-h3">An example, with made-up numbers</h3>
-    <div class="v3-pc acc-ctl">
-      <div class="v3-pc-row acct">
-        <div class="k"><b>Fixed now, week 0</b><span>4 questions, 36 checks</span></div>
-        <div class="bar" aria-hidden="true"><i style="width:27.8%"></i></div>
-        <div class="n"><b>10 of 36</b><span>AI got the facts right</span></div>
+    <div class="ai2-cmp" role="img" aria-label="Example with made-up numbers. Fixed questions: AI got the facts right in 10 of 36 answers at week 0 and 20 of 36 at week 4. Not-yet-fixed questions: 11 of 36, then 12 of 36.">
+      <div class="ai2-card">
+        <div class="ai2-hd"><b>Fixed</b><span class="ai2-delta up">+10</span></div>
+        <div class="ai2-row"><span>Week 0</span><div class="ai2-bar"><i style="width:27.8%"></i></div><em>10 of 36</em></div>
+        <div class="ai2-row"><span>Week 4</span><div class="ai2-bar on"><i style="width:55.6%"></i></div><em>20 of 36</em></div>
       </div>
-      <div class="v3-pc-row acct">
-        <div class="k"><b>Fixed now, week 4</b><span>After you published the answers</span></div>
-        <div class="bar" aria-hidden="true"><i style="width:55.6%"></i></div>
-        <div class="n"><b>20 of 36</b><span>AI got the facts right</span></div>
-      </div>
-      <div class="v3-pc-row acct ctl">
-        <div class="k"><b>Not yet fixed, week 0</b><span>4 matched questions, the control</span></div>
-        <div class="bar" aria-hidden="true"><i style="width:30.6%"></i></div>
-        <div class="n"><b>11 of 36</b><span>AI got the facts right</span></div>
-      </div>
-      <div class="v3-pc-row acct ctl">
-        <div class="k"><b>Not yet fixed, week 4</b><span>Same day as the fixed half</span></div>
-        <div class="bar" aria-hidden="true"><i style="width:33.3%"></i></div>
-        <div class="n"><b>12 of 36</b><span>AI got the facts right</span></div>
+      <div class="ai2-card ctl">
+        <div class="ai2-hd"><b>Not fixed yet</b><span class="ai2-delta">+1</span></div>
+        <div class="ai2-row"><span>Week 0</span><div class="ai2-bar"><i style="width:30.6%"></i></div><em>11 of 36</em></div>
+        <div class="ai2-row"><span>Week 4</span><div class="ai2-bar"><i style="width:33.3%"></i></div><em>12 of 36</em></div>
       </div>
     </div>
-    <p class="tnote"><strong>Illustrative only:</strong> a made-up company and numbers, and yours may be smaller. Paste &ldquo;On the 4 questions we fixed, AI got our facts right in 20 of 36 answers, up from 10; on the 4 we hadn&rsquo;t fixed, 11 to 12,&rdquo; not &ldquo;WhyUser raised our AI citations.&rdquo;</p>
-    <p class="tnote"><strong>Category questions</strong> name no vendor, and AI&rsquo;s list of brands changes almost every time. For those we count Google impressions on your new pages and watch AI mentions, without promising them.</p>
+    <p class="tnote"><strong>Example with made-up numbers.</strong> AI answers that get your facts right. The gap between the two cards is the result.</p>
+    <p class="tnote">Category questions name no vendor. For those we count Google impressions, and don&rsquo;t promise AI mentions.</p>
   </div></section>
 
   <!-- EVIDENCE YOU CAN OPEN -->
   <section class="section-rule" id="evidence"><div class="wrap">
     <span class="section-eyebrow">Evidence</span>
     <h2 class="h2" style="margin-bottom:1rem">Every number comes with something you can open</h2>
-    <p class="sec-lead">You decide which questions are real and whether our labels hold. Nothing rests on our word.</p>
-    <table class="v3-table">
-      <thead><tr><th>What</th><th class="us">The evidence you can open</th></tr></thead>
-      <tbody>
-        <tr><th>Each question</th><td class="us" data-l="The evidence">Its source: the buyer&rsquo;s words with the call and date, a public post, or your research. Labeled Asked, Searched, Public or Simulated.</td></tr>
-        <tr><th>Each answer label</th><td class="us" data-l="The evidence">The sentence on your page that answers it, with the link, or &ldquo;not found&rdquo;</td></tr>
-        <tr><th>Each gap</th><td class="us" data-l="The evidence">The competitors whose pages answer it, and our suggested fix</td></tr>
-        <tr><th>Each simulated finding</th><td class="us" data-l="The evidence">The simulated reader&rsquo;s own words, labeled simulated</td></tr>
-        <tr><th>Each AI check</th><td class="us" data-l="The evidence">The saved answer, the assistant, the date, and how we marked it</td></tr>
-        <tr><th>Each Google number</th><td class="us" data-l="The evidence">Your own Search Console</td></tr>
-      </tbody>
-    </table>
+    <p class="sec-lead">Nothing rests on our word.</p>
+    <ul class="ev2">
+      <li><span class="ev2-ic" aria-hidden="true"><i class="fa-solid fa-circle-question"></i></span><b>Each question</b><p>Its source, labeled</p><div class="ev2-chips"><i>Asked</i><i>Searched</i><i>Public</i><i class="sim">Simulated</i></div></li>
+      <li><span class="ev2-ic" aria-hidden="true"><i class="fa-solid fa-file-lines"></i></span><b>Each answer</b><p>The sentence on your page, or &ldquo;not found&rdquo;</p></li>
+      <li><span class="ev2-ic" aria-hidden="true"><i class="fa-solid fa-users"></i></span><b>Each gap</b><p>The competitor&rsquo;s page and quote</p></li>
+      <li><span class="ev2-ic" aria-hidden="true"><i class="fa-solid fa-flask"></i></span><b>Each simulated finding</b><p>The reader&rsquo;s own words, labeled simulated</p></li>
+      <li><span class="ev2-ic" aria-hidden="true"><i class="fa-solid fa-robot"></i></span><b>Each AI check</b><p>The saved answer, assistant and date</p></li>
+      <li><span class="ev2-ic" aria-hidden="true"><i class="fa-brands fa-google"></i></span><b>Each Google number</b><p>Your own Search Console</p></li>
+    </ul>
   </div></section>
 
   <!-- GRADED BY CUSTOMERS: two tests, one section -->
@@ -3318,48 +3381,35 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <section id="what-each-grade-means" class="section-rule"><div class="wrap">
     <span class="section-eyebrow">Definitions</span>
     <h2 class="h2" style="margin-bottom:1rem">What each grade means</h2>
-    <p class="sec-lead">Simulated claims get one of four grades, and only two count toward the hit rate. Buyer Questions uses its own marks, below.</p>
+    <p class="sec-lead">Four grades for simulated findings. Only two count.</p>
 
     <div class="v3-formula">
       <p class="eq" aria-label="Accuracy equals hits divided by hits plus misses: 84 percent"><span class="t hit">Hit</span><span class="op">&divide;</span><span class="op">(</span><span class="t hit">Hit</span><span class="op">+</span><span class="t miss">Miss</span><span class="op">)</span><span class="op">=</span><b>84%</b></p>
       <p class="out"><span class="t cant">Can&rsquo;t grade</span><span class="t nocall">No call</span>stay on the record, outside the rate.</p>
     </div>
-    <div class="gdefs">
-      <div class="gdef">
-        <span class="gdef-tag hit">Hit &middot; counts</span>
-        <p>What we said would happen, happened. The role we named did block, or the objection did come up.</p>
+    <div class="gr2">
+      <div class="gr2-grp in">
+        <span class="gr2-lab">In the hit rate</span>
+        <div class="gr2-cards">
+          <div class="gr2-card hit"><span class="gr2-ic" aria-hidden="true"><i class="fa-solid fa-check"></i></span><b>Hit</b><p>It happened.</p></div>
+          <div class="gr2-card miss"><span class="gr2-ic" aria-hidden="true"><i class="fa-solid fa-xmark"></i></span><b>Miss</b><p>We were wrong. It stays on the record.</p></div>
+        </div>
       </div>
-      <div class="gdef">
-        <span class="gdef-tag miss">Miss &middot; counts</span>
-        <p>We were wrong. It stays on the record with the original claim text and date, so you can read what we got wrong and when.</p>
-      </div>
-      <div class="gdef">
-        <span class="gdef-tag cant">Can&rsquo;t grade &middot; excluded</span>
-        <p>The evidence never arrived, because the campaign was pulled or the data was never captured. It stays out of the rate; 21 of the 473 fall here.</p>
-      </div>
-      <div class="gdef">
-        <span class="gdef-tag nocall">No call &middot; on the record</span>
-        <p>The evidence was too thin, so we made no claim, and we log that too. <strong>A tool that always has an answer is guessing.</strong></p>
+      <div class="gr2-grp out">
+        <span class="gr2-lab">On the record, outside the rate</span>
+        <div class="gr2-cards">
+          <div class="gr2-card cant"><span class="gr2-ic" aria-hidden="true"><i class="fa-solid fa-hourglass-half"></i></span><b>Can&rsquo;t grade</b><p>No evidence came back. 21 of 473.</p></div>
+          <div class="gr2-card nocall"><span class="gr2-ic" aria-hidden="true"><i class="fa-solid fa-ban"></i></span><b>No call</b><p>Too thin to call. Logged anyway.</p></div>
+        </div>
       </div>
     </div>
-    <h3 class="acc-h3">Buyer Questions marks</h3>
-    <div class="gdefs">
-      <div class="gdef">
-        <span class="gdef-tag hit">Answered &middot; covered</span>
-        <p>A sentence on your page answers the question. We show the sentence and the link, so you can check it.</p>
-      </div>
-      <div class="gdef">
-        <span class="gdef-tag cant">Partly answered &middot; a gap</span>
-        <p>Your page touches it, but a buyer role still needs a detail. It says &ldquo;SOC 2,&rdquo; and security asks for the audit date.</p>
-      </div>
-      <div class="gdef">
-        <span class="gdef-tag miss">Not answered &middot; a gap</span>
-        <p>&ldquo;Not found&rdquo; on your site. If a competitor&rsquo;s page answers it, it is a competitor-only gap, and we show the competitor&rsquo;s quote.</p>
-      </div>
-      <div class="gdef">
-        <span class="gdef-tag nocall">AI: right, wrong or doesn&rsquo;t know</span>
-        <p>Each AI answer is marked against your answer key, and we note whether it cites your site. If no AI Overview shows, it counts as &ldquo;doesn&rsquo;t know.&rdquo;</p>
-      </div>
+
+    <h3 class="acc-h3">Buyer-Question Gaps marks</h3>
+    <div class="bq2" role="table" aria-label="Example marks for buyer questions">
+      <div class="bq2-row" role="row"><span class="bq2-q" role="cell">&ldquo;Price per seat?&rdquo;</span><span class="bq2-t ok" role="cell">Answered</span><span class="bq2-n" role="cell">We link the sentence on your page.</span></div>
+      <div class="bq2-row" role="row"><span class="bq2-q" role="cell">&ldquo;SOC 2 audit date?&rdquo;</span><span class="bq2-t part" role="cell">Partly answered</span><span class="bq2-n" role="cell">Your page says SOC 2. Not the date.</span></div>
+      <div class="bq2-row" role="row"><span class="bq2-q" role="cell">&ldquo;Roll back on failure?&rdquo;</span><span class="bq2-t no" role="cell">Not answered</span><span class="bq2-n" role="cell">A competitor answers it. We show their quote.</span></div>
+      <div class="bq2-row" role="row"><span class="bq2-q" role="cell">AI&rsquo;s answer about you</span><span class="bq2-chips" role="cell"><i class="ok">Right</i><i class="no">Wrong</i><i>Doesn&rsquo;t know</i></span><span class="bq2-n" role="cell">Marked against your answer key.</span></div>
     </div>
   </div></section>
 
@@ -3368,16 +3418,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <span class="section-eyebrow">When it doesn&rsquo;t work</span>
     <h2 class="h2" style="margin-bottom:1rem">If the numbers don&rsquo;t move</h2>
     <p class="sec-lead">We say so, and we say why.</p>
-    <table class="v3-table">
-      <thead><tr><th>What you see</th><th>What it usually means</th><th class="us">What we do</th></tr></thead>
-      <tbody>
-        <tr><th>Coverage didn&rsquo;t move</th><td data-l="What it usually means">The answers didn&rsquo;t go live.</td><td class="us" data-l="What we do">Coverage moves the week you publish. We help unblock approvals.</td></tr>
-        <tr><th>The fixed half stayed flat</th><td data-l="What it usually means">The page isn&rsquo;t indexed, or the answer is buried.</td><td class="us" data-l="What we do">Check indexing, move the answer to the top, check again in 2 weeks.</td></tr>
-        <tr><th>Both halves rose together</th><td data-l="What it usually means">Something else changed, such as an AI model update.</td><td class="us" data-l="What we do">We report no clear effect, not a win.</td></tr>
-        <tr><th>AI was already right at week 0</th><td data-l="What it usually means">There is no room to improve.</td><td class="us" data-l="What we do">We tell you at week 0 and lead with coverage.</td></tr>
-        <tr><th>New pages show no impressions</th><td data-l="What it usually means">Too new, or not indexed.</td><td class="us" data-l="What we do">Check indexing. Read again at week 8.</td></tr>
-      </tbody>
-    </table>
+    <ul class="nm">
+      <li><div class="nm-viz" role="img" aria-label="Coverage flat"><i class="a" style="height:40%"></i><i class="f" style="height:40%"></i></div><span class="nm-cap">Coverage &middot; week 0 &rarr; 2</span><b>Coverage didn&rsquo;t move</b><p><span class="nm-k">Why</span><span>The answers didn&rsquo;t go live.</span></p><p><span class="nm-k us">We</span><span>We help unblock approvals.</span></p></li>
+      <li><div class="nm-viz" role="img" aria-label="Fixed half flat"><i class="a" style="height:30%"></i><i class="f" style="height:31%"></i><i class="a c" style="height:30%"></i><i class="f c" style="height:32%"></i></div><span class="nm-cap">Fixed half &middot; week 0 &rarr; 4</span><b>The fixed half stayed flat</b><p><span class="nm-k">Why</span><span>Not indexed, or the answer is buried.</span></p><p><span class="nm-k us">We</span><span>Move it up. Check again in 2 weeks.</span></p></li>
+      <li><div class="nm-viz" role="img" aria-label="Both halves rose together"><i class="a" style="height:30%"></i><i class="b" style="height:60%"></i><i class="a c" style="height:31%"></i><i class="b c" style="height:58%"></i></div><span class="nm-cap">Fixed &middot; not fixed</span><b>Both halves rose together</b><p><span class="nm-k">Why</span><span>Something else changed, like an AI update.</span></p><p><span class="nm-k us">We</span><span>We report no clear effect, not a win.</span></p></li>
+      <li><div class="nm-viz" role="img" aria-label="Already high at week 0"><i class="b" style="height:92%"></i><i class="b" style="height:94%"></i></div><span class="nm-cap">AI right &middot; week 0</span><b>AI was already right</b><p><span class="nm-k">Why</span><span>No room to improve.</span></p><p><span class="nm-k us">We</span><span>We tell you at week 0 and lead with coverage.</span></p></li>
+      <li><div class="nm-viz" role="img" aria-label="No impressions"><i class="a" style="height:4%"></i><i class="f" style="height:4%"></i><i class="f" style="height:4%"></i></div><span class="nm-cap">Impressions &middot; new pages</span><b>New pages show no impressions</b><p><span class="nm-k">Why</span><span>Too new, or not indexed.</span></p><p><span class="nm-k us">We</span><span>Check indexing. Read again at week 8.</span></p></li>
+    </ul>
   </div></section>
 
   <!-- WHAT WE DO NOT CLAIM -->

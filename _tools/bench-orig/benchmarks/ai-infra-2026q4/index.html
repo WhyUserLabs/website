@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buyer-Question Benchmark: 80 AI Infra Sites (2026) | WhyUser</title>
+<meta name="description" content="We counted what 80 AI and developer-infra companies tell buyers on their own pages. Only 11 of 80 price their top tier.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://whyuser.com/benchmarks/ai-infra-2026q4/">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WhyUser">
+<meta property="og:title" content="Buyer-Question Benchmark: 80 AI Infra Sites (2026) | WhyUser">
+<meta property="og:description" content="We counted what 80 AI and developer-infra companies tell buyers on their own pages. Only 11 of 80 price their top tier.">
+<meta property="og:url" content="https://whyuser.com/benchmarks/ai-infra-2026q4/">
+<meta property="og:image" content="https://whyuser.com/og-image.png?v=4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Buyer-Question Benchmark: 80 AI Infra Sites (2026) | WhyUser">
+<meta name="twitter:description" content="We counted what 80 AI and developer-infra companies tell buyers on their own pages. Only 11 of 80 price their top tier.">
+<meta name="twitter:image" content="https://whyuser.com/og-image.png?v=4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Dataset",
+      "@id": "https://whyuser.com/benchmarks/ai-infra-2026q4/#dataset",
+      "name": "Buyer-question benchmark: 80 AI and developer-infra companies, Q4 2026",
+      "description": "We counted what 80 AI and developer-infra companies tell buyers on their own pages. Only 11 of 80 price their top tier. Each company's public pages were checked for the same 32 buyer questions between 10 and 26 November 2026. A yes needs an exact quote on the page.",
+      "url": "https://whyuser.com/benchmarks/ai-infra-2026q4/",
+      "temporalCoverage": "2026-11-10/2026-11-26",
+      "creator": {
+        "@id": "https://whyuser.com/#organization"
+      },
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://whyuser.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Benchmarks",
+          "item": "https://whyuser.com/benchmarks/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI infra, Q4 2026",
+          "item": "https://whyuser.com/benchmarks/ai-infra-2026q4/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://whyuser.com/#organization",
+      "name": "WhyUser",
+      "url": "https://whyuser.com/",
+      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It drafts the answers and tests each one on buyers simulated from the company's calls and research.",
+      "sameAs": [
+        "https://www.linkedin.com/company/whyuser",
+        "https://github.com/whyuser"
+      ]
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600&display=swap">
+<style>
+/* Layout: findings first. Hero line, three tiles, then one card per checklist question (rarest first),
+   the distribution, a self-score and the report form. White page; one blue accent. */
+:root { --paper:#ffffff; --card:#f2f6fa; --ink:#15212c; --muted:#586776; --rule:#dbe2e9; --accent:#1a7fbf;
+  --track:#dfe8f0; --display:"Fraunces", Georgia, serif; --body:"Figtree", -apple-system, "Segoe UI", Arial, sans-serif; color-scheme: light; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--body); font-size:16px; line-height:1.55;
+  padding-left:max(16px, env(safe-area-inset-left, 0px)); padding-right:max(16px, env(safe-area-inset-right, 0px)); padding-block:32px 64px; }
+.wrap { max-width:1040px; margin:0 auto; display:grid; gap:32px; }
+.brand { font-weight:600; font-size:18px; letter-spacing:.02em } .brand b { color:var(--accent); font-weight:600 }
+.eyebrow { font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--muted); font-weight:600 }
+h1 { font-family:var(--display); font-weight:600; font-size:clamp(30px,5vw,48px); line-height:1.1; margin:6px 0 10px; text-wrap:balance; max-width:22ch }
+h2 { font-family:var(--display); font-weight:600; font-size:26px; margin:0 0 6px }
+.lead { max-width:64ch; margin:0 }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px }
+.tile { background:var(--card); border-radius:10px; padding:16px 18px }
+.tile .v { font-family:var(--display); font-size:34px; font-weight:600; font-variant-numeric:tabular-nums }
+.tile .k { color:var(--muted); font-size:14px }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr)); gap:16px }
+.card { background:var(--card); border-radius:10px; padding:18px 18px 14px; display:grid; gap:10px; min-width:0; scroll-margin-top:16px }
+.rolehead { grid-column:1/-1; margin:18px 0 0; font-size:15px; font-weight:600 }
+.rolehead small { display:block; font-weight:400; color:var(--muted); font-size:13px; margin-top:2px }
+.tag { font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); font-weight:600 }
+.card h3 { font-family:var(--display); font-weight:500; font-size:21px; line-height:1.25; margin:0 }
+.card h3 .num { font-weight:600; color:var(--accent); font-variant-numeric:tabular-nums }
+.bar { height:14px; background:var(--track); border-radius:7px; overflow:hidden } .bar span { display:block; height:100%; background:var(--accent) }
+.basis { font-size:13px; color:var(--muted) }
+.btns { display:flex; gap:8px; flex-wrap:wrap }
+button { font:inherit; font-size:14px; font-weight:600; border:1px solid var(--accent); background:#fff; color:var(--accent); border-radius:8px; padding:6px 14px; cursor:pointer }
+button:hover { background:var(--accent); color:#fff } button:focus-visible, input:focus-visible { outline:2px solid var(--accent); outline-offset:2px }
+.dist { display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr)); gap:clamp(1px,.8vw,6px); align-items:end; height:160px; padding-top:8px }
+.dist div { background:var(--accent); border-radius:4px 4px 0 0; position:relative; min-height:2px }
+@media (max-width:560px) { .axis span:nth-child(even) { visibility:hidden } .dist div em { font-size:10px } }
+.dist div em { position:absolute; top:-20px; left:0; right:0; text-align:center; font-style:normal; font-size:12px; color:var(--muted) }
+.axis { display:grid; grid-template-columns:repeat(var(--cols),minmax(0,1fr)); gap:clamp(1px,.8vw,6px); font-size:12px; color:var(--muted); text-align:center }
+.score { background:var(--card); border-radius:10px; padding:18px; display:grid; gap:10px }
+.score label { display:flex; gap:10px; align-items:flex-start } .score small { color:var(--muted) }
+.result { font-family:var(--display); font-size:20px }
+form { display:grid; gap:10px; max-width:520px } input[type=url], input[type=email] { font:inherit; padding:8px 10px; border:1px solid var(--rule); border-radius:8px; width:100% }
+.note { font-size:14px; color:var(--muted) } .method { font-size:14px; color:var(--muted); border-top:1px solid var(--rule); padding-top:16px }
+.method p { margin:0 0 6px; max-width:80ch }
+@media (prefers-reduced-motion: no-preference) { .bar span { transition: width .6s ease } }
+</style></head><body><div class="wrap">
+<header>
+  <div class="brand"><a href="../../" style="color:inherit;text-decoration:none">Why<b>User</b></a></div>
+  <div class="eyebrow" style="margin-top:14px">Benchmark · counted on public pages · 2026-11-26</div>
+  <h1>Only 11 of 80 price their top tier.</h1>
+  <p class="lead">We read the public pages of 80 AI and developer-infra companies retelling their story around AI and selling upmarket for the same 32 questions buyers ask before they talk to sales. Every number below is a count you can check.</p>
+</header>
+<section class="tiles" aria-label="Summary">
+  <div class="tile"><div class="v">80</div><div class="k">companies counted</div></div>
+  <div class="tile"><div class="v">22.5 of 32</div><div class="k">checks the median company passes</div></div>
+  <div class="tile"><div class="v">11 of 80</div><div class="k">price their top tier (the rarest)</div></div>
+</section>
+<section><h2>What buyers can find on their own</h2><p class="lead" style="margin-bottom:14px">One card per question, rarest first. Save a card as an image, or copy it as text.</p>
+<div class="grid" id="cards"></div></section>
+<section class="card" id="distribution" style="padding:22px"><div class="tag">Counted</div>
+<h3>How many of the 32 checks each company passes</h3><div class="dist" id="dist"></div><div class="axis" id="axis"></div>
+<div class="basis">80 companies. Bar height = number of companies passing that many checks.</div>
+<div class="btns"><button type="button" data-save="distribution">Save</button><button type="button" data-copy="distribution">Copy</button></div></section>
+<section class="score" id="score"><h2>Score your own site</h2><p class="note" style="margin:0">Tick what a buyer can find on your public pages today. Nothing is sent anywhere.</p>
+<div id="checks"></div><div class="result" id="result" aria-live="polite"></div></section>
+<section id="report"><h2>Get your company report</h2>
+<p class="lead">Which of these questions your site leaves open, and which competitors' pages answer them. Sent only to an address at your company's domain, within 24 hours.</p>
+<form id="ask" novalidate><label for="ask-site">Your company's homepage</label><input id="ask-site" type="url" placeholder="https://yourcompany.com" required>
+<label for="ask-email">Your work email</label><input id="ask-email" type="email" placeholder="you@yourcompany.com" required>
+<button type="submit">Send me the report</button><div class="note" id="ask-msg" aria-live="polite"></div></form></section>
+<footer class="method"><p><b>Method.</b></p><p>80 AI and developer-infra companies retelling their story around AI and selling upmarket.</p><p>Each company&#x27;s own public pages were read for the same 32 questions between 2026-11-10 and 2026-11-26. A yes needs an exact quote on the page.</p><p>A question that does not apply to a company (an AI question for a product without AI, a spend cap for flat pricing) is left out of that question&#x27;s count, so each card shows its own denominator.</p><p>Counted facts only: no surveys, no traffic data, no simulated buyers. Companies are not named.</p><p>Published by WhyUser · https://whyuser.com/benchmarks/ai-infra-2026q4/</p></footer>
+</div>
+<script>
+const P = {"plan": "whyuser-gtm-nov2026", "category": "AI and developer-infra companies retelling their story around AI and selling upmarket", "n": 80, "n_questions": 32, "checklist": {"source": "whyuser-content-gaps", "version": "proofs-v2", "sha": "6ec39ca841d0898d"}, "checked_from": "2026-11-10", "checked_to": "2026-11-26", "built": "2026-11-26", "questions": [{"id": "pricing_public", "q": "Publishes a price", "short": "publish a price", "yes": 61, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "pricing_top_tier", "q": "Prices the top tier (a number, not only 'contact us')", "short": "price their top tier", "yes": 11, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "pricing_cap", "q": "States a spend cap, usage ceiling or no-overage guarantee (an overage rate alone = no)", "short": "state a spend cap or overage protection", "yes": 44, "n": 78, "role": "eb", "role_label": "budget holder"}, {"id": "tco", "q": "Shows a dollar total at a stated size, or a TCO comparison in dollars", "short": "show total cost at a stated size", "yes": 37, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "roi", "q": "Has an ROI calculator, a third-party ROI study, or a stated payback period", "short": "show ROI or payback", "yes": 18, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "time_to_value", "q": "States the time from start to first result or production, as a number", "short": "state the time to a first result, as a number", "yes": 65, "n": 80, "role": "eb", "role_label": "budget holder · champion"}, {"id": "contract_terms", "q": "States a monthly option, the minimum commitment, or how to cancel", "short": "state contract terms", "yes": 56, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "marketplace", "q": "Says it can be bought on AWS, Azure or Google Cloud Marketplace", "short": "sell through a cloud marketplace", "yes": 40, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "viability", "q": "States funding raised, customer count or years in business, as a number", "short": "state funding, customer count or years in business", "yes": 73, "n": 80, "role": "eb", "role_label": "budget holder"}, {"id": "validation", "q": "Names an analyst placement or a review-site rating, with the placement or score", "short": "show an analyst placement or review-site rating", "yes": 29, "n": 80, "role": "eb", "role_label": "budget holder · champion"}, {"id": "integrations", "q": "Lists at least 10 named third-party integrations", "short": "list 10 or more named integrations", "yes": 73, "n": 80, "role": "td", "role_label": "technical decision maker · champion"}, {"id": "migration", "q": "Migration guide from a named rival", "short": "publish a migration guide from a named rival", "yes": 55, "n": 80, "role": "td", "role_label": "technical decision maker · champion"}, {"id": "scalability", "q": "States the largest scale it runs at, with a number (events/s, PB, nodes, users)", "short": "state their proven scale with a number", "yes": 70, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "performance", "q": "Performance number with its measured conditions", "short": "publish performance numbers with test conditions", "yes": 40, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "uptime_sla", "q": "Uptime % plus service credits", "short": "publish an uptime SLA with service credits", "yes": 24, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "deployment", "q": "Names its deployment models: SaaS, self-hosted, VPC/BYOC or air-gapped", "short": "offer a self-hosted, VPC or dedicated deployment", "yes": 74, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "compliance", "q": "Names a current certification (SOC 2 Type II, ISO 27001) or links a trust center", "short": "name SOC 2 or ISO 27001, or link a trust center", "yes": 75, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "data_handling", "q": "States where customer data is stored (regions) or how long it is kept", "short": "say where customer data is stored or how long it is kept", "yes": 71, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "ai_training", "q": "States whether customer data is used to train its AI models", "short": "say whether customer data trains their AI", "yes": 48, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "access_control", "q": "Offers SSO (SAML or OIDC) plus role-based access or audit logs", "short": "offer SSO plus role-based access or audit logs", "yes": 74, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "api_docs", "q": "Public API reference or SDK, readable without signing in", "short": "publish API docs anyone can read", "yes": 80, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "exit_path", "q": "States how to export your data, or names the open standard it uses (e.g. OpenTelemetry)", "short": "say how to export your data, or name the open standard", "yes": 75, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "support_sla", "q": "States support response times by severity or plan", "short": "publish support response times", "yes": 40, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "ai_accuracy", "q": "States an accuracy or eval number with the test or dataset named", "short": "publish an AI accuracy number with the test named", "yes": 25, "n": 80, "role": "td", "role_label": "technical decision maker"}, {"id": "customer_result", "q": "Customer result in dollars or time", "short": "name a customer result in dollars or time", "yes": 70, "n": 80, "role": "ch", "role_label": "champion · budget holder"}, {"id": "customer_size", "q": "A story that states the customer's size", "short": "show a customer story that states the customer's size", "yes": 48, "n": 80, "role": "ch", "role_label": "champion · budget holder"}, {"id": "head_to_head", "q": "Head-to-head page against one named rival", "short": "have a head-to-head page against a named rival", "yes": 72, "n": 80, "role": "ch", "role_label": "champion"}, {"id": "feature_table", "q": "A feature-by-feature table against a named rival", "short": "show a feature-by-feature table against a rival", "yes": 67, "n": 80, "role": "ch", "role_label": "champion"}, {"id": "free_start", "q": "Lets you start free or in a sandbox without talking to sales", "short": "let you start free without talking to sales", "yes": 77, "n": 80, "role": "ch", "role_label": "champion · technical decision maker"}, {"id": "business_case", "q": "Offers a forwardable ROI one-pager, buyer's guide or business-case template", "short": "give champions business-case material", "yes": 31, "n": 80, "role": "ch", "role_label": "champion"}, {"id": "peer_quote", "q": "A customer quote from a hands-on peer (engineer, SRE, platform lead) with title and company", "short": "quote a hands-on engineer by title and company", "yes": 73, "n": 80, "role": "ch", "role_label": "champion"}, {"id": "rollout", "q": "States onboarding steps with a timeline (days or weeks) or who does what", "short": "publish a rollout plan with a timeline", "yes": 29, "n": 80, "role": "ch", "role_label": "champion · budget holder"}], "distribution": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 1, "8": 0, "9": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 2, "15": 2, "16": 6, "17": 1, "18": 5, "19": 1, "20": 8, "21": 6, "22": 8, "23": 17, "24": 7, "25": 5, "26": 6, "27": 4, "28": 1, "29": 0, "30": 0, "31": 0, "32": 0}, "median": 22.5, "max": 28, "min": 7, "base_url": "https://whyuser.com/benchmarks/ai-infra-2026q4/", "ask_url": "", "roster": [], "label": "counted", "method": ["80 AI and developer-infra companies retelling their story around AI and selling upmarket.", "Each company's own public pages were read for the same 32 questions between 2026-11-10 and 2026-11-26. A yes needs an exact quote on the page.", "A question that does not apply to a company (an AI question for a product without AI, a spend cap for flat pricing) is left out of that question's count, so each card shows its own denominator.", "Counted facts only: no surveys, no traffic data, no simulated buyers. Companies are not named."]};
+const BASE = P.base_url || location.href.split('#')[0];
+const ROLES = {eb: ['What the budget holder can find', 'Price, cost, terms and how to buy'],
+  td: ['What the technical decision maker can find', 'Integration, reliability, security and docs'],
+  ch: ['What the champion can forward', 'Proof that makes the case inside the company']};
+const ORDER = ['eb', 'td', 'ch'];
+const qs = [...P.questions].sort((a,b) => (ORDER.indexOf(a.role) - ORDER.indexOf(b.role)) || (a.yes/a.n - b.yes/b.n));
+const cards = document.getElementById('cards');
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const dated = P.checked_from === P.checked_to ? `on ${P.checked_to}` : `${P.checked_from} to ${P.checked_to}`;
+const basis = q => `${q.n} companies, counted on their own public pages` + (q.n < P.n ? ` (it does not apply to the other ${P.n - q.n}).` : '.');
+let lastRole = null;
+qs.forEach(q => {
+  if (q.role && ROLES[q.role] && q.role !== lastRole) {
+    const h = document.createElement('h3'); h.className = 'rolehead';
+    h.innerHTML = `${esc(ROLES[q.role][0])}<small>${esc(ROLES[q.role][1])}</small>`; cards.appendChild(h); lastRole = q.role; }
+  const el = document.createElement('article'); el.className = 'card'; el.id = q.id;
+  el.innerHTML = `<div class="tag">${q.role_label ? esc(q.role_label) + ' · counted' : 'Counted'}</div><h3><span class="num">${q.yes} of ${q.n}</span> ${esc(q.short)}</h3>
+  <div class="bar" role="img" aria-label="${q.yes} of ${q.n}"><span style="width:${(100*q.yes/q.n).toFixed(1)}%"></span></div>
+  <div class="basis">${esc(q.q)}. ${esc(basis(q))}</div>
+  <div class="btns"><button type="button" data-save="${q.id}">Save</button><button type="button" data-copy="${q.id}">Copy</button></div>`;
+  cards.appendChild(el);
+});
+const D = P.distribution, ks = Object.keys(D).map(Number).sort((a,b)=>a-b), mx = Math.max(...ks.map(k=>D[k]), 1);
+document.getElementById('dist').style.setProperty('--cols', ks.length); document.getElementById('axis').style.setProperty('--cols', ks.length);
+document.getElementById('dist').innerHTML = ks.map(k => `<div style="height:${(100*D[k]/mx).toFixed(1)}%"><em>${D[k]}</em></div>`).join('');
+document.getElementById('axis').innerHTML = ks.map(k => `<span>${k}</span>`).join('');
+const checks = document.getElementById('checks');
+checks.innerHTML = P.questions.map(q => `<label><input type="checkbox" id="chk-${q.id}" value="${q.id}"> <span>${esc(q.q)} <small>(${q.yes} of ${q.n} do)</small></span></label>`).join('');
+function score() { const k = checks.querySelectorAll('input:checked').length;
+  document.getElementById('result').textContent = `You pass ${k} of ${P.n_questions}. The median of ${P.n} companies passes ${P.median}.`; }
+checks.addEventListener('change', score); score();
+function spec(id) {
+  if (id === 'distribution') return {head: `Median company: ${P.median} of ${P.n_questions}`, sub: `checks a buyer can answer from public pages`, frac: P.median / P.n_questions, link: BASE + '#distribution', n: P.n};
+  const q = P.questions.find(x => x.id === id);
+  return {head: `${q.yes} of ${q.n}`, sub: q.short, frac: q.yes / q.n, link: BASE + '#' + id, q: q.q, role: q.role_label || '', n: q.n};
+}
+function copyText(id) { const s = spec(id); return `${s.head} ${s.sub}. ${s.n} companies, counted on their own public pages ${dated}. ${s.link}`; }
+document.addEventListener('click', async e => {
+  const c = e.target.closest('[data-copy]'), v = e.target.closest('[data-save]');
+  if (c) { const t = copyText(c.dataset.copy);
+    try { await navigator.clipboard.writeText(t); c.textContent = 'Copied'; }
+    catch (_) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); c.textContent = 'Copied'; } catch (__) { c.textContent = 'Select and copy'; } ta.remove(); }
+    setTimeout(() => c.textContent = 'Copy', 1600); }
+  if (v) { await document.fonts.ready; const cv = draw(spec(v.dataset.save)); const a = document.createElement('a');
+    a.href = cv.toDataURL('image/png'); a.download = `whyuser-${v.dataset.save}.png`; document.body.appendChild(a); a.click(); a.remove(); }
+});
+function wrap(ctx, text, x, y, w, lh) { const words = text.split(' '); let line = '', yy = y;
+  for (const wd of words) { const t = line ? line + ' ' + wd : wd; if (ctx.measureText(t).width > w && line) { ctx.fillText(line, x, yy); line = wd; yy += lh; } else line = t; }
+  ctx.fillText(line, x, yy); return yy; }
+function draw(s) {
+  const cv = document.createElement('canvas'); cv.width = 1200; cv.height = 675; const x = cv.getContext('2d');
+  x.fillStyle = '#ffffff'; x.fillRect(0,0,1200,675);
+  x.font = '600 30px Figtree, Arial'; x.fillStyle = '#15212c'; x.fillText('Why', 72, 92); const w = x.measureText('Why').width; x.fillStyle = '#1a7fbf'; x.fillText('User', 72 + w, 92);
+  x.font = '600 18px Figtree, Arial'; x.fillStyle = '#586776'; x.fillText((s.role ? s.role.toUpperCase() + ' · ' : '') + 'COUNTED ON PUBLIC PAGES · ' + P.checked_to, 72, 140);
+  x.font = '600 112px Figtree, Arial'; x.fillStyle = '#1a7fbf'; x.fillText(s.head, 68, 288);
+  x.font = '500 52px Fraunces, Georgia'; x.fillStyle = '#15212c'; const yy = wrap(x, s.sub, 72, 360, 1050, 62);
+  const by = Math.max(yy + 50, 430); x.fillStyle = '#dfe8f0'; x.fillRect(72, by, 1056, 28); x.fillStyle = '#1a7fbf'; x.fillRect(72, by, Math.max(4, 1056 * s.frac), 28);
+  x.font = '400 22px Figtree, Arial'; x.fillStyle = '#586776'; wrap(x, (s.q ? s.q + '. ' : '') + basis(s), 72, by + 72, 1056, 30);
+  x.font = '600 22px Figtree, Arial'; x.fillStyle = '#1a7fbf'; x.fillText(s.link.replace(/^https?:\/\//, ''), 72, 630);
+  return cv; }
+document.getElementById('ask').addEventListener('submit', async e => { e.preventDefault();
+  const site = document.getElementById('ask-site').value.trim(), mail = document.getElementById('ask-email').value.trim(), msg = document.getElementById('ask-msg');
+  const host = (u => { try { return new URL(u).hostname.replace(/^www\./,''); } catch (_) { return ''; } })(site);
+  const dom = (mail.split('@')[1] || '').toLowerCase();
+  if (!host || !dom) { msg.textContent = 'Add your homepage and your work email.'; return; }
+  if (/^(gmail|yahoo|outlook|hotmail|icloud|proton|aol)\./.test(dom)) { msg.textContent = 'Use your work email, not a personal one.'; return; }
+  if (!(dom === host || dom.endsWith('.' + host) || host.endsWith('.' + dom))) { msg.textContent = `The email has to be at ${host}. Reports only go to the company itself.`; return; }
+  if (/(^|\.)whyuser\.com$/.test(location.hostname) && window.WhyUserHS) {
+    try { await window.WhyUserHS.submit({cta:'benchmark_report', email: mail, notes: 'Benchmark ' + P.base_url + ' report for ' + site});
+      msg.textContent = 'Thanks. Your report comes to that address within 24 hours.'; }
+    catch (_) { msg.textContent = 'That didn’t go through. Email hello@whyuser.com instead.'; }
+  } else { msg.textContent = 'Preview: on whyuser.com this sends your request. Nothing was sent from here.'; }
+});
+</script>
+<p class="note" style="max-width:1040px;margin:24px auto 0">WhyUser shows the buyer questions your competitors answer and you don&rsquo;t. <a href="../../question-coverage.html">See how it works</a>.</p>
+<script src="../../assets/whyuser-analytics.js" defer></script><script src="../../assets/whyuser-hubspot.js" defer></script></body></html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gravitee Side-by-Side</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap">
+<style>
+:root{--bg:#f6f5f2;--surface:#ffffff;--ink:#1d1b22;--muted:#5d5866;--line:#e2dfe6;--accent:#5b2bd6;--accent-soft:#efeafc;
+--display:"Source Serif 4",Georgia,"Times New Roman",serif;--text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151419;--surface:#1e1c24;--ink:#ecebf0;--muted:#a7a2b2;--line:#34313d;--accent:#a98bff;--accent-soft:#2a2340;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151419;--surface:#1e1c24;--ink:#ecebf0;--muted:#a7a2b2;--line:#34313d;--accent:#a98bff;--accent-soft:#2a2340;color-scheme:dark}
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;-webkit-text-size-adjust:100%;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.6vw,42px);line-height:1.12;margin:6px 0 0;text-wrap:balance}
+.lede{color:var(--muted);margin:10px 0 0;max-width:62ch}
+.card{display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--line);align-self:center}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:600}
+.rows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row.me{background:var(--accent-soft);padding-left:14px;padding-right:14px;border-radius:4px;border-bottom-color:transparent}
+.who{font-weight:600}.tag{display:inline-block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.row.me .tag{color:var(--accent);font-weight:600}
+blockquote{margin:0;font-family:var(--display);font-size:18px;line-height:1.45}
+.src{font-size:13px;color:var(--muted);word-break:break-all}.src a{color:var(--accent)}
+.note{font-size:14px;color:var(--muted);max-width:68ch;margin:0}
+footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><p class="eyebrow">Spotted on gravitee.io · for the Gravitee team</p>
+<h1>You promise free setup and implementation. Four rivals’ pages don’t.</h1>
+<p class="lede">Your pricing page gives free setup, onboarding and implementation with a 1:1 customer success manager. Below are the words from your page and from each rival's own page, with the link to each, so anyone can check them in seconds.</p></header>
+<img class="card" src="card.png" alt="Side-by-side card: Gravitee quote highlighted against the closest line on each rival's own page." width="1080" height="1350">
+<section><h2>The quotes and where they came from</h2><div class="rows"><div class="row me"><div><div class="who">Gravitee</div><span class="tag">free, on the pricing page</span></div><div><blockquote>“Get free setup, onboarding, and implementation.”</blockquote><div class="src"><a href="https://www.gravitee.io/pricing" target="_blank" rel="noopener">https://www.gravitee.io/pricing</a></div></div></div><div class="row"><div><div class="who">Kong</div><span class="tag">via Professional Services</span></div><div><blockquote>“migration services available through Kong Professional Services.”</blockquote><div class="src"><a href="https://konghq.com/llms.txt" target="_blank" rel="noopener">https://konghq.com/llms.txt</a></div></div></div><div class="row"><div><div class="who">Tyk</div><span class="tag">success plan, no setup</span></div><div><blockquote>“Enhanced success plan included.”</blockquote><div class="src"><a href="https://tyk.io/pricing/" target="_blank" rel="noopener">https://tyk.io/pricing/</a></div></div></div><div class="row"><div><div class="who">Apigee</div><span class="tag">sent to partners</span></div><div><blockquote>“Partner with trained consultants for help with implementation, migration &amp; more.”</blockquote><div class="src"><a href="https://cloud.google.com/pricing" target="_blank" rel="noopener">https://cloud.google.com/pricing</a></div></div></div><div class="row"><div><div class="who">Azure APIM</div><span class="tag">no setup offer</span></div><div><blockquote>“Request a pricing quote”</blockquote><div class="src"><a href="https://azure.microsoft.com/en-us/pricing/details/api-management/" target="_blank" rel="noopener">https://azure.microsoft.com/en-us/pricing/details/api-management/</a></div></div></div></div></section>
+<section><h2>Why it matters</h2><p class="note">the budget holder sees no services line on top of the licence, and an AI assistant can quote the offer when a buyer asks what implementation costs.</p></section>
+<p class="note">Homepages, pricing pages and llms.txt captured 11 Nov 2026. Rivals from Gravitee&#x27;s own comparison pages. Quotes are copied exactly from public pages. This is yours to keep or forward.</p>
+<footer>Durga · Founder, WhyUser</footer>
+</main>
+</body>
+</html>

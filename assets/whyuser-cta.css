@@ -1,0 +1,51 @@
+/* ═══════════════════════════════════════════════════════════════════
+   whyuser-cta.css  —  the home page's #access block ("Get your top 10
+   gaps") for pages that do not carry the home page's inline <style>.
+
+   Rules copied from index.html (inline block: request-access form,
+   APPLY / CTA, .t1-sub) so the form looks the same everywhere.
+   Uses only existing tokens. Load AFTER whyuser-v3.css and BEFORE
+   dark-theme.css, the same place the home page has them.
+   Used by: benchmarks/ai-infra-2026q4/, benchmarks/2026/cards/*/
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* Section and card: borderless, like the home page */
+#access.cta-section { position: relative; background: var(--paper); border-top: 0; padding: 4.25rem 0; }
+#access .cta-card { background: none; border: 0; border-radius: 0; box-shadow: none; padding: 3rem 0 0; text-align: start; }
+@media (min-width: 768px) { #access .cta-card { padding: 3.5rem 0 0; } }
+#access .cta-h {
+    font-family: 'Fraunces', Georgia, serif; font-weight: 600; letter-spacing: -0.04em;
+    line-height: 1.12; color: var(--ink); margin: 0 0 1.5rem;
+}
+#access .t1-sub { color: var(--mute); font-size: 1.0625rem; line-height: 1.55; max-width: 40rem; margin: .9rem 0 0; }
+
+/* Request-access form, inside the dark band */
+.wu-dp-form { display: grid; gap: 1.5rem; margin-top: 2.5rem; padding-top: 2.5rem; border-top: 1px solid var(--frame-rule); }
+@media (min-width: 1000px) { .wu-dp-form { grid-template-columns: 15rem 1fr; gap: 3.5rem; } }
+.wu-form { display: grid; gap: 1rem; max-width: 40rem; }
+@media (min-width: 1000px) { .wu-form, .wu-form-done { border-left: 1px solid var(--frame-rule); padding-left: 3rem; } }
+.wu-form label { display: grid; gap: .4rem; font-size: .8125rem; font-weight: 600; color: var(--frame-text); }
+.wu-form label em { font-style: normal; font-weight: 400; color: var(--frame-mute); }
+.wu-form input, .wu-form select, .wu-form textarea {
+    font: inherit; font-size: 1rem; font-weight: 400; color: var(--frame-text);
+    background: var(--frame-surface); border: 1px solid var(--frame-rule-strong);
+    border-radius: 10px; padding: .7rem .85rem; width: 100%; box-sizing: border-box;
+}
+.wu-form input::placeholder, .wu-form textarea::placeholder { color: var(--frame-dim); }
+.wu-form input:focus, .wu-form select:focus, .wu-form textarea:focus { outline: 2px solid #9fc0a9; outline-offset: 1px; border-color: transparent; }
+.wu-form-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 480px) { .wu-form-2 { grid-template-columns: 1fr; } }
+.wu-form-hint { margin: 0; min-height: 1.25em; font-size: .875rem; line-height: 1.45; color: var(--frame-mute); }
+.wu-form-hint.err { color: #fca5a5; }
+.wu-form-hint a { text-decoration: underline; text-underline-offset: 3px; }
+.wu-form .btn { justify-self: start; }
+/* !important: whyuser-readability.css forces .btn-primary to black. */
+.wu-form .btn-primary { background: var(--dk-b-fafafa, #fafafa) !important; color: var(--dk-t-131318, #131318) !important; border-color: var(--dk-l-fafafa, #fafafa) !important; }
+.wu-form .btn-primary:hover { background: var(--dk-b-e4e4e7, #e4e4e7) !important; border-color: var(--dk-l-e4e4e7, #e4e4e7) !important; }
+.wu-form .btn-primary:disabled { opacity: .6; cursor: wait; }
+.wu-form-done p { margin: 0 0 .5rem; color: rgba(255,255,255,.66); }
+.wu-form[hidden], .wu-form-done[hidden] { display: none !important; }
+
+/* Same per-page overrides the other pages carry */
+.nav, .masthead { border-bottom: 0 !important; }
+.cta-section, .wu-close, .close, .page-cta { border-top: 0 !important; }

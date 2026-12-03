@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<!-- WHYUSER:BENCH-SHELL v1 -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-T6Q5V2WZ');</script>
+<!-- End Google Tag Manager -->
+<!-- Google tag (gtag.js) — GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-2JWLP7NZVG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-2JWLP7NZVG');
+</script>
+<!-- End Google tag (gtag.js) -->
+<meta name="theme-color" content="#0b0d12" media="(not (prefers-color-scheme: light))">
+<meta name="theme-color" content="#08080b" media="(prefers-color-scheme: light)">
+<meta name="color-scheme" content="dark light">
+<title>Qdrant side-by-side | WhyUser</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../../../../favicon.ico?v=3" sizes="any">
+<link rel="icon" type="image/png" sizes="192x192" href="../../../../images/whyuser-favicon-192.png?v=3">
+<link rel="apple-touch-icon" href="../../../../apple-touch-icon.png?v=3">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Figtree:ital,wght@0,300..800;1,300..800&family=Geist+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<!-- Load order matters: shell, components, then the dark theme LAST so its tokens win. -->
+<link rel="stylesheet" href="../../../../assets/whyuser-shell.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-core.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-type-fix.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-readability.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-slides.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-r3.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-fonts.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-v3.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-viz.css">
+<link rel="stylesheet" href="../../../../assets/whyuser-cta.css">
+<style>
+
+/* Side-by-side card page. Site tokens only. */
+.sx-split{display:grid;grid-template-columns:1fr;gap:2.5rem;align-items:start}
+@media(min-width:980px){.sx-split{grid-template-columns:minmax(0,25rem) minmax(0,1fr);gap:3.5rem}.sx-fig{position:sticky;top:6rem}}
+.sx-fig{margin:0}
+.sx-fig img{display:block;width:100%;max-width:30rem;height:auto;border:1px solid var(--rule);border-radius:12px;background:var(--surface)}
+.sx-fig figcaption{margin-top:.75rem;font-size:.8125rem;color:var(--dim)}
+.sx-rows{border-top:1px solid var(--rule)}
+.sx-row{display:grid;grid-template-columns:minmax(0,1fr);gap:.4rem 1.5rem;padding:1.25rem 0;border-bottom:1px solid var(--rule)}
+@media(min-width:620px){.sx-row{grid-template-columns:10rem minmax(0,1fr)}}
+.sx-row.me{background:var(--brand-soft);border:1px solid var(--rule-strong);border-radius:12px;padding:1.25rem;margin:.75rem 0}
+.sx-who{font-weight:600;color:var(--ink)}
+.sx-tag{display:block;margin-top:.25rem;font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);line-height:1.4}
+.sx-row.me .sx-tag{color:var(--brand)}
+.sx-row blockquote{margin:0;font-family:'Fraunces',Georgia,serif;font-size:1.1875rem;line-height:1.45;color:var(--ink-soft)}
+.sx-src{margin-top:.5rem;font-size:.8125rem;word-break:break-all}
+.sx-src a{color:var(--brand)}
+.sx-src a:hover{text-decoration:underline;text-underline-offset:3px}
+.sx-why{font-family:'Fraunces',Georgia,serif;font-size:clamp(1.25rem,2.2vw,1.5rem);line-height:1.45;color:var(--ink);max-width:44rem;margin:0}
+.sx-fine{margin-top:2rem;max-width:44rem;color:var(--mute);font-size:.9375rem;line-height:1.6}
+.sx-sign{margin-top:1rem;font-weight:600;color:var(--ink)}
+
+</style>
+<script src="../../../../assets/whyuser-anchors.js" defer></script>
+<link rel="stylesheet" href="../../../../assets/dark-theme.css">
+</head>
+<body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-T6Q5V2WZ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- WHYUSER:NAV:START -->
+<!-- WHYUSER GLOBAL NAV · v3 (2026-11-06)
+     Product follows the three steps on the one-pager and first-call deck:
+     Know your buyer · Rehearse the launch · Ship the fix. Labels changed,
+     file names did not, so every existing URL keeps its rankings.
+     Same class names as v2, so the nav script needs no change. -->
+<nav class="nav" id="site-nav">
+    <div class="wrap nav-inner">
+        <a href="../../../../" class="nav-brand">
+            <span class="nav-mark"><img src="../../../../images/whyuser-dog-badge.png" alt=""></span>
+            <span class="wu-wordmark">Why<span class="wu-wordmark-user">User</span></span>
+        </a>
+
+        <div class="nav-links">
+            <div class="nav-dd" id="nav-dd-product">
+                <button type="button" class="nav-dd-trigger" id="nav-dd-product-trigger"
+                        aria-expanded="false" aria-controls="nav-dd-product-panel" aria-haspopup="true">
+                    Product
+                    <i class="fa-solid fa-chevron-down nav-dd-caret" aria-hidden="true"></i>
+                </button>
+                <div class="nav-dd-panel" id="nav-dd-product-panel" role="menu" aria-labelledby="nav-dd-product-trigger">
+                    <span class="nav-dd-label">Find missing answers</span>
+                    <a href="../../../../question-coverage.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Buyer-Question Gaps</span>
+                            <span class="nav-dd-desc">Is the answer there? Yours or a competitor&rsquo;s.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../question-coverage.html#turns" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">AI Follow-ups</span>
+                            <span class="nav-dd-desc">The next questions buyers ask AI.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../audience-discovery.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Audience Discovery</span>
+                            <span class="nav-dd-desc">The titles your content pulls, and why.</span>
+                        </span>
+                    </a>
+                    <span class="nav-dd-label">Optimize the answers</span>
+                    <a href="../../../../workflows.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Workflows &amp; MCP</span>
+                            <span class="nav-dd-desc">Draft the answers. Update once.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../whyuser-in-claude.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-plug" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Use in Claude</span>
+                            <span class="nav-dd-desc">Set up in 5 minutes.</span>
+                        </span>
+                    </a>
+                    <span class="nav-dd-label">Test every answer</span>
+                    <a href="../../../../buyer-personas.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-id-card" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Buyer Personas &amp; Committees</span>
+                            <span class="nav-dd-desc">Built from your calls and market research.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../committee-simulation.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Page &amp; Content Tests</span>
+                            <span class="nav-dd-desc">Does the answer work for every role?</span>
+                        </span>
+                    </a>
+                    <span class="nav-dd-label">More tests</span>
+                    <a href="../../../../ad-campaign-simulation.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-bullseye" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Ad Funnels</span>
+                            <span class="nav-dd-desc">LinkedIn and Google ads, feed to page.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../email-campaign-simulation.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Email Sequences</span>
+                            <span class="nav-dd-desc">Up to five emails, read in order.</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <div class="nav-dd" id="nav-dd-proof">
+                <button type="button" class="nav-dd-trigger" id="nav-dd-proof-trigger"
+                        aria-expanded="false" aria-controls="nav-dd-proof-panel" aria-haspopup="true">
+                    Proof
+                    <i class="fa-solid fa-chevron-down nav-dd-caret" aria-hidden="true"></i>
+                </button>
+                <div class="nav-dd-panel" id="nav-dd-proof-panel" role="menu" aria-labelledby="nav-dd-proof-trigger">
+                    <span class="nav-dd-label">Evidence</span>
+                    <a href="../../../../accuracy.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Accuracy</span>
+                            <span class="nav-dd-desc">473 sealed claims, 84% accurate. Graded by you.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../casestudy-ngrok.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-quote-left" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Customer Story: ngrok</span>
+                            <span class="nav-dd-desc">A missing buyer role and a HIPAA blocker.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../sample-report.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-file-lines" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Sample Reports</span>
+                            <span class="nav-dd-desc">Real runs, unedited. No login.</span>
+                        </span>
+                    </a>
+                    <span class="nav-dd-label">Compare</span>
+                    <a href="../../../../compare.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">All comparisons</span>
+                            <span class="nav-dd-desc">Tools and methods, side by side.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../whyuser-vs-hubspot-aeo.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">WhyUser vs HubSpot AEO</span>
+                            <span class="nav-dd-desc">What AI says, or what your pages answer.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../whyuser-vs-profound.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">WhyUser vs Profound</span>
+                            <span class="nav-dd-desc">AI tracking, or buyer question gaps.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../whyuser-vs-airops.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-pen-to-square" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">WhyUser vs AirOps</span>
+                            <span class="nav-dd-desc">Content at scale, or what your pages answer.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../whyuser-vs-wynter.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-users" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">WhyUser vs Wynter</span>
+                            <span class="nav-dd-desc">Real panels or a simulated committee.</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+            <a href="../../../../pricing.html">Pricing</a>
+            <div class="nav-dd" id="nav-dd-res">
+                <button type="button" class="nav-dd-trigger" id="nav-dd-res-trigger"
+                        aria-expanded="false" aria-controls="nav-dd-res-panel" aria-haspopup="true">
+                    Resources
+                    <i class="fa-solid fa-chevron-down nav-dd-caret" aria-hidden="true"></i>
+                </button>
+                <div class="nav-dd-panel" id="nav-dd-res-panel" role="menu" aria-labelledby="nav-dd-res-trigger">
+                    <span class="nav-dd-label">Learn</span>
+                    <a href="../../../../benchmarks/" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Benchmarks</span>
+                            <span class="nav-dd-desc">Every category we have measured.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../glossary.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-book" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Glossary</span>
+                            <span class="nav-dd-desc">Plain definitions for every term.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../faq.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-circle-question" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">FAQ</span>
+                            <span class="nav-dd-desc">Accuracy, data, pricing, limits.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../how-to-evaluate.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-flag" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">How to Evaluate It</span>
+                            <span class="nav-dd-desc">The test to run before you buy.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../roi.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">ROI Calculator</span>
+                            <span class="nav-dd-desc">The one-page case for your CFO.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../about.html#why" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-seedling" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Why We Built This</span>
+                            <span class="nav-dd-desc">Marketing still tests in production.</span>
+                        </span>
+                    </a>
+                    <span class="nav-dd-label">Docs &amp; security</span>
+                    <a href="../../../../docs/connect-claude.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-plug" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Connect to Claude</span>
+                            <span class="nav-dd-desc">Claude Code, desktop app, claude.ai.</span>
+                        </span>
+                    </a>
+                    <a href="../../../../security.html" class="nav-dd-item" role="menuitem">
+                        <span class="nav-dd-ico"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+                        <span>
+                            <span class="nav-dd-name">Security &amp; DPA</span>
+                            <span class="nav-dd-desc">Encryption, retention, the DPA.</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="nav-cta-row">
+            <a href="https://beta.whyuser.com/login" class="btn btn-ghost nav-roi">Log in</a>
+            <a href="#access" class="btn btn-primary">Free top 10 gaps</a>
+            <button type="button" class="nav-burger" id="nav-burger"
+                    aria-label="Open menu" aria-expanded="false" aria-controls="nav-mobile">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </div>
+
+    <div class="nav-mobile" id="nav-mobile">
+        <div class="nav-mobile-inner">
+            <div class="nav-m-group">
+                <span class="nav-m-label">Find missing answers</span>
+                <a href="../../../../question-coverage.html" class="nav-m-link">Buyer-Question Gaps</a>
+                <a href="../../../../question-coverage.html#turns" class="nav-m-link">AI Follow-ups</a>
+                <a href="../../../../audience-discovery.html" class="nav-m-link">Audience Discovery</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">Optimize the answers</span>
+                <a href="../../../../workflows.html" class="nav-m-link">Workflows &amp; MCP</a>
+                <a href="../../../../whyuser-in-claude.html" class="nav-m-link">Use in Claude</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">Test every answer</span>
+                <a href="../../../../buyer-personas.html" class="nav-m-link">Buyer Personas &amp; Committees</a>
+                <a href="../../../../committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">More tests</span>
+                <a href="../../../../ad-campaign-simulation.html" class="nav-m-link">Ad Funnels</a>
+                <a href="../../../../email-campaign-simulation.html" class="nav-m-link">Email Sequences</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">Pricing</span>
+                <a href="../../../../pricing.html" class="nav-m-link">Plans &amp; credits</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">Proof</span>
+                <span class="nav-m-label">Evidence</span>
+                <a href="../../../../accuracy.html" class="nav-m-link">Accuracy</a>
+                <a href="../../../../casestudy-ngrok.html" class="nav-m-link">Customer Story: ngrok</a>
+                <a href="../../../../sample-report.html" class="nav-m-link">Sample Reports</a>
+                <span class="nav-m-label">Compare</span>
+                <a href="../../../../compare.html" class="nav-m-link">All comparisons</a>
+                <a href="../../../../whyuser-vs-wynter.html" class="nav-m-link">WhyUser vs Wynter</a>
+                <a href="../../../../whyuser-vs-hubspot-aeo.html" class="nav-m-link">WhyUser vs HubSpot AEO</a>
+                <a href="../../../../whyuser-vs-profound.html" class="nav-m-link">WhyUser vs Profound</a>
+                <a href="../../../../whyuser-vs-airops.html" class="nav-m-link">WhyUser vs AirOps</a>
+            </div>
+            <div class="nav-m-group">
+                <span class="nav-m-label">Resources</span>
+                <span class="nav-m-label">Learn</span>
+                <a href="../../../../benchmarks/" class="nav-m-link">Benchmarks</a>
+                <a href="../../../../glossary.html" class="nav-m-link">Glossary</a>
+                <a href="../../../../faq.html" class="nav-m-link">FAQ</a>
+                <a href="../../../../how-to-evaluate.html" class="nav-m-link">How to Evaluate It</a>
+                <a href="../../../../roi.html" class="nav-m-link">ROI Calculator</a>
+                <a href="../../../../about.html#why" class="nav-m-link">Why We Built This</a>
+                <span class="nav-m-label">Docs &amp; security</span>
+                <a href="../../../../docs/connect-claude.html" class="nav-m-link">Connect to Claude</a>
+                <a href="../../../../security.html" class="nav-m-link">Security &amp; DPA</a>
+            </div>
+            <div class="nav-m-ctas">
+                <a href="#access" class="btn btn-primary btn-lg">Get your top 10 gaps</a>
+                <a href="../../../../sample-report.html" class="btn btn-ghost btn-lg">See sample reports</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!-- WHYUSER:NAV:END -->
+<main>
+<section id="top" class="page-head">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="../../../../">WhyUser</a> <span aria-hidden="true">/</span> <span>Side-by-side for Qdrant</span></nav>
+    <span class="section-eyebrow">Spotted on qdrant.tech · for the Qdrant team</span>
+    <h1 class="h1">Rivals mention migration. You name 15 sources, theirs included.</h1>
+    <p class="standfirst">Your migration hub lists a migration guide and CLI command for each of 15 source databases. Below are the words from your page and from each rival&#x27;s own page, with the link to each, so anyone can check them in seconds.</p>
+    <div class="microrow"><span>Quotes copied exactly</span><span class="sep">&middot;</span><span>Every quote links to its page</span><span class="sep">&middot;</span><span>Yours to keep or forward</span></div>
+  </div>
+</section>
+
+<section id="quotes" class="section-rule">
+  <div class="wrap">
+    <div class="sx-split">
+      <figure class="sx-fig">
+        <img src="card.png" alt="Side-by-side card: Qdrant quote highlighted against the closest line on each rival&#x27;s own page." width="1080" height="1350">
+        <figcaption><a href="card.png" download>Download the card</a> &middot; 1080&times;1350 PNG</figcaption>
+      </figure>
+      <div>
+        <div class="section-head" style="margin-bottom:1.5rem">
+          <span class="section-eyebrow">Side by side</span>
+          <h2 class="h2">The quotes and where they came from</h2>
+        </div>
+        <div class="sx-rows">
+      <div class="sx-row me">
+        <div><div class="sx-who">Qdrant</div><span class="sx-tag">a guide per rival, 15 sources</span></div>
+        <div><blockquote>“From Pinecone From Weaviate From Milvus From Elasticsearch From OpenSearch”</blockquote><div class="sx-src"><a href="https://qdrant.tech/documentation/migrate-to-qdrant/" target="_blank" rel="noopener">https://qdrant.tech/documentation/migrate-to-qdrant/ <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:10px" aria-hidden="true"></i></a></div></div>
+      </div><div class="sx-row">
+        <div><div class="sx-who">Pinecone</div><span class="sx-tag">one source, a blog post</span></div>
+        <div><blockquote>“How to Migrate from Chroma Cloud to Pinecone”</blockquote><div class="sx-src"><a href="https://www.pinecone.io/llms.txt" target="_blank" rel="noopener">https://www.pinecone.io/llms.txt <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:10px" aria-hidden="true"></i></a></div></div>
+      </div><div class="sx-row">
+        <div><div class="sx-who">Weaviate</div><span class="sx-tag">one source, footer link</span></div>
+        <div><blockquote>“Migrate from Chroma Cloud”</blockquote><div class="sx-src"><a href="https://weaviate.io/" target="_blank" rel="noopener">https://weaviate.io/ <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:10px" aria-hidden="true"></i></a></div></div>
+      </div><div class="sx-row">
+        <div><div class="sx-who">Milvus</div><span class="sx-tag">a tool, no source named</span></div>
+        <div><blockquote>“Vector Transport Service (VTS)”</blockquote><div class="sx-src"><a href="https://milvus.io/" target="_blank" rel="noopener">https://milvus.io/ <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:10px" aria-hidden="true"></i></a></div></div>
+      </div><div class="sx-row">
+        <div><div class="sx-who">Elasticsearch</div><span class="sx-tag">no source named</span></div>
+        <div><blockquote>“Platform migration”</blockquote><div class="sx-src"><a href="https://www.elastic.co/llms.txt" target="_blank" rel="noopener">https://www.elastic.co/llms.txt <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:10px" aria-hidden="true"></i></a></div></div>
+      </div><div class="sx-row">
+        <div><div class="sx-who">OpenSearch</div><span class="sx-tag">no source named</span></div>
+        <div><blockquote>“Begin your transition to OpenSearch with our migration toolkit”</blockquote><div class="sx-src"><a href="https://opensearch.org/" target="_blank" rel="noopener">https://opensearch.org/ <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:10px" aria-hidden="true"></i></a></div></div>
+      </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="section-rule">
+  <div class="wrap">
+    <div class="section-head" style="margin-bottom:1.25rem"><span class="section-eyebrow">Why it matters</span></div>
+    <p class="sx-why">The champion forwards the guide for the system the team runs, the architect sees a resumable CLI, and an AI assistant can quote the list.</p>
+    <p class="sx-fine">Home, pricing, security pages and llms.txt captured 11 Nov 2026. Rivals from Qdrant&#x27;s own migration guides. Quotes are copied exactly from public pages. This is yours to keep or forward.</p>
+    <p class="sx-sign">Durga · Founder, WhyUser</p>
+  </div>
+</section>
+
+<!-- FREE GAP LIST · same block as the home page (index.html#access). -->
+<section id="access" class="cta-section">
+        <div class="wrap">
+            <div class="cta-card">
+                <div style="text-align: center; max-width: 44rem; margin: 0 auto">
+                    <span class="section-eyebrow" style="justify-content: center">Free gap report</span>
+                    <h2 class="cta-h v3-fit" style="--fit:9.3">See your top 10 gaps<br><span class="v3-accent">in 24 hours.</span></h2>
+                    <p class="t1-sub" style="margin-left:auto;margin-right:auto">One product: the questions a competitor answers and you don&rsquo;t, with the competitor&rsquo;s quote on each.</p>
+                </div>
+                <div class="wu-band" style="margin-top:2rem">
+                <div class="wu-dp-form">
+                    <div>
+                        <span class="wu-collabel">Free for one product</span>
+                        <h3 class="wu-dp-h">Get your top 10 gaps</h3>
+                        <p class="wu-dp-p">A person reads every request. Your list comes back within 24 hours.</p>
+                    </div>
+                    <form id="accessForm" class="wu-form" novalidate>
+                        <div class="wu-form-2">
+                            <label for="aFirst">First name<input id="aFirst" name="firstname" type="text" autocomplete="given-name" required></label>
+                            <label for="aLast">Last name<input id="aLast" name="lastname" type="text" autocomplete="family-name" required></label>
+                        </div>
+                        <label for="aEmail">Work email<input id="aEmail" name="email" type="email" autocomplete="email" placeholder="you@yourcompany.com" required></label>
+                        <label for="aSite">Website<input id="aSite" name="website" type="text" autocomplete="url" placeholder="yourcompany.com" required></label>
+                        <label for="aRivals"><span>Your top 3 competitors <em>(optional)</em></span><input id="aRivals" name="rivals" type="text" placeholder="competitor-a.com, competitor-b.com"></label>
+                        <p class="wu-form-hint" id="aHint" aria-live="polite"></p>
+                        <button id="aSend" type="submit" class="btn btn-primary btn-lg">Get your top 10 gaps</button>
+                    </form>
+                    <div class="wu-form-done" id="accessDone" hidden tabindex="-1">
+                        <h3 class="wu-dp-h">Request received</h3>
+                        <p>Preview: nothing was sent. On whyuser.com this form sends to HubSpot and opens the thank-you page.</p>
+                    </div>
+                </div>
+                <script>
+                (function () {
+                    var form = document.getElementById('accessForm');
+                    if (!form) return;
+                    var hint = document.getElementById('aHint'), btn = document.getElementById('aSend'), TO = 'hello@whyuser.com';
+                    var LIVE = /(^|\.)whyuser\.com$/i.test(location.hostname);
+                    function val(id) { return document.getElementById(id).value.trim(); }
+                    function err(msg, id) { hint.textContent = msg; hint.className = 'wu-form-hint err'; if (id) document.getElementById(id).focus(); }
+                    function track(name, p) {
+                        p = p || {};
+                        try { if (typeof window.gtag === 'function') window.gtag('event', name, p); } catch (e) {}
+                        try { window.dataLayer = window.dataLayer || []; var d = { event: name }; for (var k in p) d[k] = p[k]; window.dataLayer.push(d); } catch (e) {}
+                    }
+                    form.addEventListener('submit', function (e) {
+                        e.preventDefault();
+                        var first = val('aFirst'), last = val('aLast'), email = val('aEmail'), site = val('aSite'), rivals = val('aRivals');
+                        if (!first) return err('Enter your first name.', 'aFirst');
+                        if (!last) return err('Enter your last name.', 'aLast');
+                        if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return err('Enter an email address, like you@yourcompany.com.', 'aEmail');
+                        if (!site) return err('Enter your website.', 'aSite');
+                        hint.textContent = ''; hint.className = 'wu-form-hint';
+                        var notes = 'Gap list request\nWebsite: ' + site + (rivals ? '\nRivals: ' + rivals : '') + '\nPage: ' + location.pathname;
+                        track('gap_list_form_submit');
+                        if (!LIVE) { form.hidden = true; var d = document.getElementById('accessDone'); d.hidden = false; d.focus(); return; }
+
+                        function failed() {
+                            // Never a dead end: the visitor can still email the request.
+                            var body = 'Gap list request\nName: ' + first + ' ' + last + '\nWork email: ' + email + '\nWebsite: ' + site + (rivals ? '\nRivals: ' + rivals : '');
+                            var a = document.createElement('a');
+                            a.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Gap list request') + '&body=' + encodeURIComponent(body.replace(/\n/g, '\r\n'));
+                            a.textContent = 'email it to ' + TO;
+                            hint.textContent = "We couldn't send your request. Please try again, or ";
+                            hint.appendChild(a); hint.appendChild(document.createTextNode('.'));
+                            hint.className = 'wu-form-hint err';
+                            btn.disabled = false; btn.textContent = 'Get your top 10 gaps';
+                        }
+                        btn.disabled = true; btn.textContent = 'Sending…';
+                        if (!window.WhyUserHS) { track('gap_list_form_failed'); failed(); return; }
+                        window.WhyUserHS.submit({ cta: 'gap_list_request', email: email, firstname: first, lastname: last, notes: notes, extra: [] })
+                            .then(function () { window.location.href = '../../../../success.html'; })   /* success.html fires generate_lead */
+                            .catch(function () { track('gap_list_form_failed'); failed(); });
+                    });
+                })();
+                </script>
+                </div>
+                <p class="v3-kicker"><span style="color: var(--signal-red)">Fail</span> in the test. <span style="color: var(--signal-green-bright)">Win</span> in the market.</p>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- WHYUSER:FOOTER:START -->
+<!-- WHYUSER GLOBAL FOOTER · v3 (2026-11-06). Mirrors the nav. -->
+<footer class="footer">
+    <div class="wrap">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-brand-mark">
+                    <span class="nav-mark"><img src="../../../../images/whyuser-dog-badge.png" alt=""></span>
+                    <span class="footer-brand-name">Why<span class="wu-wordmark-user">User</span> Inc.</span>
+                </div>
+                <p class="footer-tagline">When your site doesn&rsquo;t answer a buyer&rsquo;s question, AI guesses or quotes a competitor. WhyUser finds those questions, drafts your answers and tests each one on buyers simulated from your calls and research.</p>
+            </div>
+
+            <div><h4>Product</h4><ul>
+                <li><a href="../../../../question-coverage.html">Buyer-Question Gaps</a></li>
+                <li><a href="../../../../question-coverage.html#turns">AI Follow-ups</a></li>
+                <li><a href="../../../../audience-discovery.html">Audience Discovery</a></li>
+                <li><a href="../../../../workflows.html">Workflows &amp; MCP</a></li>
+                <li><a href="../../../../whyuser-in-claude.html">Use in Claude</a></li>
+                <li><a href="../../../../buyer-personas.html">Buyer Personas &amp; Committees</a></li>
+                <li><a href="../../../../committee-simulation.html">Page &amp; Content Tests</a></li>
+                <li><a href="../../../../ad-campaign-simulation.html">Ad Funnels</a></li>
+                <li><a href="../../../../email-campaign-simulation.html">Email Sequences</a></li>
+                <li><a href="../../../../pricing.html">Pricing</a></li>
+            </ul></div>
+
+            <div><h4>Proof</h4><ul>
+                <li><a href="../../../../accuracy.html">Accuracy</a></li>
+                <li><a href="../../../../casestudy-ngrok.html">Customer Story: ngrok</a></li>
+                <li><a href="../../../../sample-report.html">Sample Reports</a></li>
+                <li><a href="../../../../compare.html">All comparisons</a></li>
+            </ul></div>
+
+            <div><h4>Resources</h4><ul>
+                <li><a href="../../../../benchmarks/">Benchmarks</a></li>
+                <li><a href="../../../../glossary.html">Glossary</a></li>
+                <li><a href="../../../../why-ai-recommends-your-competitor.html">Why AI picks a competitor</a></li>
+                <li><a href="../../../../faq.html">FAQ</a></li>
+                <li><a href="../../../../how-to-evaluate.html">How to Evaluate It</a></li>
+                <li><a href="../../../../roi.html">ROI Calculator</a></li>
+                <li><a href="../../../../docs/connect-claude.html">Connect to Claude</a></li>
+            </ul></div>
+
+            <div><h4>Company</h4><ul>
+                <li><a href="../../../../about.html">About</a></li>
+                <li><a href="../../../../contact.html">Contact</a></li>
+                <li><a href="#access">Get your top 10 gaps</a></li>
+            </ul></div>
+        </div>
+
+        <div class="footer-compare">
+            <div><h4><a href="../../../../compare.html">Compare</a></h4><p>Every comparison, with each claim linked to its source.</p></div>
+            <ul>
+                <li><a href="../../../../best-aeo-tools.html">Best AEO tools</a></li>
+                <li><a href="../../../../best-ad-testing-tools.html">Best ad testing tools</a></li>
+                <li><a href="../../../../best-landing-page-testing-tools.html">Best landing page tools</a></li>
+                <li><a href="../../../../best-message-testing-tools.html">Best message testing tools</a></li>
+                <li><a href="../../../../best-ai-buyer-persona-tools.html">Best AI persona tools</a></li>
+                <li><a href="../../../../whyuser-vs-hubspot-aeo.html">vs HubSpot AEO</a></li>
+                <li><a href="../../../../whyuser-vs-profound.html">vs Profound</a></li>
+                <li><a href="../../../../whyuser-vs-airops.html">vs AirOps</a></li>
+                <li><a href="../../../../whyuser-vs-wynter.html">vs Wynter</a></li>
+                <li><a href="../../../../whyuser-vs-minds.html">vs Minds</a></li>
+                <li><a href="../../../../whyuser-vs-usertesting.html">vs UserTesting</a></li>
+                <li><a href="../../../../whyuser-vs-synthetic-users.html">vs Synthetic Users</a></li>
+                <li><a href="../../../../whyuser-vs-articos.html">vs Articos</a></li>
+                <li><a href="../../../../whyuser-vs-evidenza.html">vs Evidenza</a></li>
+                <li><a href="../../../../whyuser-vs-delve-ai.html">vs Delve AI</a></li>
+                <li><a href="../../../../whyuser-vs-buyertwin.html">vs BuyerTwin</a></li>
+                <li><a href="../../../../whyuser-vs-ai-sales-roleplay.html">vs AI sales roleplay</a></li>
+                <li><a href="../../../../whyuser-vs-chatgpt-and-claude.html">vs ChatGPT and Claude</a></li>
+                <li><a href="../../../../whyuser-vs-internal-review.html">vs Internal review</a></li>
+                <li><a href="../../../../whyuser-vs-building-it-yourself.html">vs Building it yourself</a></li>
+                <li><a href="../../../../synthetic-personas-vs-buyer-panels.html">Personas vs buyer panels</a></li>
+                <li><a href="../../../../pre-launch-testing-vs-ab-testing.html">Pre-launch vs A/B testing</a></li>
+                <li><a href="../../../../focus-group-alternatives.html">Focus group alternatives</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-bottom">
+            <span>&copy; 2026 WhyUser Inc. &middot; San Jose, CA</span>
+            <span class="footer-legal"><a href="../../../../security.html">Security</a> &middot; <a href="../../../../contact.html">Contact</a> &middot; <a href="../../../../privacy.html">Privacy</a> &middot; <a href="../../../../terms.html">Terms</a> &middot; <a href="../../../../dpa.html">DPA</a></span>
+            <span><a href="../../../../accuracy.html">473 claims graded, 84% accurate</a></span>
+        </div>
+    </div>
+</footer>
+
+<!-- WHYUSER:FOOTER:END -->
+
+<!-- Nav behaviour, identical to the rest of the site. -->
+<script>
+    (function () {
+        var burger  = document.getElementById('nav-burger');
+        var mobile  = document.getElementById('nav-mobile');
+        var dds     = [];
+        var desktop = window.matchMedia('(min-width: 1000px)');
+
+        function closeDd(dd) {
+            dd.classList.remove('open');
+            dd.ddTrigger.setAttribute('aria-expanded', 'false');
+        }
+        function closeAllDd(except) {
+            for (var i = 0; i < dds.length; i++) { if (dds[i] !== except) closeDd(dds[i]); }
+        }
+        function openDd(dd) {
+            closeAllDd(dd);
+            dd.classList.add('open');
+            dd.ddTrigger.setAttribute('aria-expanded', 'true');
+        }
+        function closeMobile() {
+            if (!mobile) return;
+            mobile.classList.remove('open');
+            burger.setAttribute('aria-expanded', 'false');
+            burger.setAttribute('aria-label', 'Open menu');
+        }
+
+        if (burger && mobile) {
+            burger.addEventListener('click', function (e) {
+                e.stopPropagation();
+                var open = mobile.classList.toggle('open');
+                burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+                burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+            });
+            mobile.addEventListener('click', function (e) {
+                if (e.target && e.target.closest && e.target.closest('a')) closeMobile();
+            });
+        }
+
+        Array.prototype.forEach.call(document.querySelectorAll('.nav-dd'), function (dd) {
+            var trigger = dd.querySelector('.nav-dd-trigger');
+            if (!trigger) return;
+            dd.ddTrigger = trigger;
+            dd.ddHoverTimer = null;
+            dd.ddLastPointerOpen = 0;
+            dds.push(dd);
+
+            trigger.addEventListener('click', function (e) {
+                e.stopPropagation();
+                // A hover or a touch-tap already opened it a moment ago, so a click
+                // here would close it immediately and read as broken. Leave it open.
+                if (Date.now() - dd.ddLastPointerOpen < 400) return;
+                if (dd.classList.contains('open')) { closeDd(dd); } else { openDd(dd); }
+            });
+            dd.addEventListener('mouseenter', function () {
+                if (desktop.matches) {
+                    clearTimeout(dd.ddHoverTimer);
+                    dd.ddLastPointerOpen = Date.now();
+                    openDd(dd);
+                }
+            });
+            dd.addEventListener('mouseleave', function () {
+                if (desktop.matches) {
+                    dd.ddHoverTimer = setTimeout(function () { closeDd(dd); }, 160);
+                }
+            });
+            dd.addEventListener('focusout', function (e) {
+                if (!dd.contains(e.relatedTarget)) closeDd(dd);
+            });
+        });
+
+        document.addEventListener('click', function (e) {
+            for (var i = 0; i < dds.length; i++) {
+                if (!dds[i].contains(e.target)) closeDd(dds[i]);
+            }
+            if (mobile && mobile.classList.contains('open') && !mobile.contains(e.target)) closeMobile();
+        });
+
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' || e.key === 'Esc') { closeAllDd(); closeMobile(); }
+        });
+
+        window.addEventListener('resize', function () {
+            if (desktop.matches) closeMobile();
+        });
+    })();
+    </script>
+
+<script src="../../../../assets/whyuser-hubspot.js" defer></script>
+
+<!-- WHYUSER:ANALYTICS:START -->
+<script src="../../../../assets/whyuser-analytics.js" defer></script>
+<!-- WHYUSER:ANALYTICS:END -->
+</body>
+</html>

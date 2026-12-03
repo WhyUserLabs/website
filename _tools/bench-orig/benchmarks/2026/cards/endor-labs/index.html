@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Endor Labs Side-by-Side</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap">
+<style>
+:root{--bg:#f6f5f2;--surface:#ffffff;--ink:#1d1b22;--muted:#5d5866;--line:#e2dfe6;--accent:#5b2bd6;--accent-soft:#efeafc;
+--display:"Source Serif 4",Georgia,"Times New Roman",serif;--text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151419;--surface:#1e1c24;--ink:#ecebf0;--muted:#a7a2b2;--line:#34313d;--accent:#a98bff;--accent-soft:#2a2340;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151419;--surface:#1e1c24;--ink:#ecebf0;--muted:#a7a2b2;--line:#34313d;--accent:#a98bff;--accent-soft:#2a2340;color-scheme:dark}
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;-webkit-text-size-adjust:100%;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.6vw,42px);line-height:1.12;margin:6px 0 0;text-wrap:balance}
+.lede{color:var(--muted);margin:10px 0 0;max-width:62ch}
+.card{display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--line);align-self:center}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:600}
+.rows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row.me{background:var(--accent-soft);padding-left:14px;padding-right:14px;border-radius:4px;border-bottom-color:transparent}
+.who{font-weight:600}.tag{display:inline-block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.row.me .tag{color:var(--accent);font-weight:600}
+blockquote{margin:0;font-family:var(--display);font-size:18px;line-height:1.45}
+.src{font-size:13px;color:var(--muted);word-break:break-all}.src a{color:var(--accent)}
+.note{font-size:14px;color:var(--muted);max-width:68ch;margin:0}
+footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><p class="eyebrow">Spotted on endorlabs.com · for the Endor Labs team</p>
+<h1>Five rivals run vs pages. Only you answer the contract.</h1>
+<p class="lede">Your vs Snyk page tells Snyk customers you work around their contract so they never pay for two tools. Below are the words from your page and from each rival's own page, with the link to each, so anyone can check them in seconds.</p></header>
+<img class="card" src="card.png" alt="Side-by-side card: Endor Labs quote highlighted against the closest line on each rival's own page." width="1080" height="1350">
+<section><h2>The quotes and where they came from</h2><div class="rows"><div class="row me"><div><div class="who">Endor Labs</div><span class="tag">answers the contract</span></div><div><blockquote>“Already on Snyk? We work around your contract so you&#x27;re never paying for two tools.”</blockquote><div class="src"><a href="https://www.endorlabs.com/lp/snyk" target="_blank" rel="noopener">https://www.endorlabs.com/lp/snyk</a></div></div></div><div class="row"><div><div class="who">Snyk</div><span class="tag">features, no contract</span></div><div><blockquote>“Why choose Snyk over Aikido for AppSec?”</blockquote><div class="src"><a href="https://snyk.io/comparison/snyk-vs-aikido/" target="_blank" rel="noopener">https://snyk.io/comparison/snyk-vs-aikido/</a></div></div></div><div class="row"><div><div class="who">Semgrep</div><span class="tag">switch, no contract</span></div><div><blockquote>“Switch to the leader of the pack”</blockquote><div class="src"><a href="https://semgrep.dev/resources/semgrep-vs-snyk/" target="_blank" rel="noopener">https://semgrep.dev/resources/semgrep-vs-snyk/</a></div></div></div><div class="row"><div><div class="who">Aikido</div><span class="tag">features, no contract</span></div><div><blockquote>“The better alternative to Snyk, without all the false positives.”</blockquote><div class="src"><a href="https://www.aikido.dev/comparison/snyk-alternative" target="_blank" rel="noopener">https://www.aikido.dev/comparison/snyk-alternative</a></div></div></div><div class="row"><div><div class="who">Checkmarx</div><span class="tag">features, no contract</span></div><div><blockquote>“Why Devs Switch to Snyk Alternatives and Competitors”</blockquote><div class="src"><a href="https://checkmarx.com/snyk/" target="_blank" rel="noopener">https://checkmarx.com/snyk/</a></div></div></div><div class="row"><div><div class="who">Black Duck</div><span class="tag">features, no contract</span></div><div><blockquote>“Read detailed comparisons between Black Duck and Veracode, Snyk, and Checkmarx.”</blockquote><div class="src"><a href="https://www.blackduck.com/compare.html" target="_blank" rel="noopener">https://www.blackduck.com/compare.html</a></div></div></div></div></section>
+<section><h2>Why it matters</h2><p class="note">the champion forwards one line that answers the CISO&#x27;s and CFO&#x27;s first question, and an AI assistant can quote it when a buyer asks about switching.</p></section>
+<p class="note">Each company&#x27;s own vs or compare page, captured 10 Nov 2026. Rivals from Endor Labs&#x27; own comparison pages. Quotes are copied exactly from public pages. This is yours to keep or forward.</p>
+<footer>Durga · Founder, WhyUser</footer>
+</main>
+</body>
+</html>

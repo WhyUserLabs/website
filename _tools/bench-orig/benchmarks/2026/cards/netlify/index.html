@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Netlify Side-by-Side</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,700&display=swap">
+<style>
+:root{--bg:#f6f5f2;--surface:#ffffff;--ink:#1d1b22;--muted:#5d5866;--line:#e2dfe6;--accent:#5b2bd6;--accent-soft:#efeafc;
+--display:"Source Serif 4",Georgia,"Times New Roman",serif;--text:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151419;--surface:#1e1c24;--ink:#ecebf0;--muted:#a7a2b2;--line:#34313d;--accent:#a98bff;--accent-soft:#2a2340;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151419;--surface:#1e1c24;--ink:#ecebf0;--muted:#a7a2b2;--line:#34313d;--accent:#a98bff;--accent-soft:#2a2340;color-scheme:dark}
+*{box-sizing:border-box}html{color-scheme:light}body{margin:0;-webkit-text-size-adjust:100%;background:var(--bg);color:var(--ink);font-family:var(--text);font-size:16px;line-height:1.55}
+.wrap{max-width:860px;margin:0 auto;padding-block:40px 64px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(28px,4.6vw,42px);line-height:1.12;margin:6px 0 0;text-wrap:balance}
+.lede{color:var(--muted);margin:10px 0 0;max-width:62ch}
+.card{display:block;width:100%;max-width:640px;height:auto;border-radius:6px;border:1px solid var(--line);align-self:center}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;font-weight:600}
+.rows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.row.me{background:var(--accent-soft);padding-left:14px;padding-right:14px;border-radius:4px;border-bottom-color:transparent}
+.who{font-weight:600}.tag{display:inline-block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.row.me .tag{color:var(--accent);font-weight:600}
+blockquote{margin:0;font-family:var(--display);font-size:18px;line-height:1.45}
+.src{font-size:13px;color:var(--muted);word-break:break-all}.src a{color:var(--accent)}
+.note{font-size:14px;color:var(--muted);max-width:68ch;margin:0}
+footer{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:16px}
+@media (max-width:560px){.row{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header><p class="eyebrow">Spotted on netlify.com · for the Netlify team</p>
+<h1>Vercel and GitHub charge per seat. Your Pro price covers unlimited members.</h1>
+<p class="lede">Your pricing page prices Pro at $20 a month with unlimited members. Below are the words from your page and from each rival's own page, with the link to each, so anyone can check them in seconds.</p></header>
+<img class="card" src="card.png" alt="Side-by-side card: Netlify quote highlighted against the closest line on each rival's own page." width="1080" height="1350">
+<section><h2>The quotes and where they came from</h2><div class="rows"><div class="row me"><div><div class="who">Netlify</div><span class="tag">unlimited members</span></div><div><blockquote>“Pro $20 /month with unlimited members”</blockquote><div class="src"><a href="https://www.netlify.com/pricing/" target="_blank" rel="noopener">https://www.netlify.com/pricing/</a></div></div></div><div class="row"><div><div class="who">Vercel</div><span class="tag">charges per seat</span></div><div><blockquote>“Pro $20/month per seat”</blockquote><div class="src"><a href="https://vercel.com/kb/guide/vercel-vs-netlify" target="_blank" rel="noopener">https://vercel.com/kb/guide/vercel-vs-netlify</a></div></div></div><div class="row"><div><div class="who">GitHub Pages</div><span class="tag">charges per user</span></div><div><blockquote>“Team $4 USD per user/month”</blockquote><div class="src"><a href="https://github.com/pricing" target="_blank" rel="noopener">https://github.com/pricing</a></div></div></div><div class="row"><div><div class="who">CloudFront</div><span class="tag">no seats shown</span></div><div><blockquote>“Monthly price per distribution”</blockquote><div class="src"><a href="https://www.cloudflare.com/products/pages/" target="_blank" rel="noopener">https://www.cloudflare.com/products/pages/</a></div></div></div><div class="row"><div><div class="who">Cloudflare</div><span class="tag">matches you</span></div><div><blockquote>“All plans come with unlimited sites, seats, requests, and bandwidth.”</blockquote><div class="src"><a href="https://www.cloudflare.com/products/pages/" target="_blank" rel="noopener">https://www.cloudflare.com/products/pages/</a></div></div></div></div></section>
+<section><h2>Why it matters</h2><p class="note">the budget holder prices the whole team from one line, and the champion can add every marketer and editor without a seat request.</p></section>
+<p class="note">Pricing pages and Vercel&#x27;s Netlify guide, captured 10 Nov 2026. Rivals from Netlify&#x27;s guides. Quotes are copied exactly from public pages. This is yours to keep or forward.</p>
+<footer>Durga · Founder, WhyUser</footer>
+</main>
+</body>
+</html>

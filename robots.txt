@@ -6,10 +6,12 @@
 # meta tag by that name. Access is declared here or it is not declared.
 
 # ─────────────────────────────────────────────────────────────────────
-# Default: everything is open.
+# Default: everything is open. Except the private side-by-side cards (/benchmarks/2026/cards/),
+# which are emailed to one team each and also carry noindex.
 # ─────────────────────────────────────────────────────────────────────
 User-agent: *
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # ─────────────────────────────────────────────────────────────────────
 # Answer engines and AI assistants.
@@ -20,37 +22,47 @@ Allow: /
 # OpenAI. ChatGPT search / browsing (the one that drives referrals)
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # OpenAI. user-triggered fetch when someone asks ChatGPT about a URL
 User-agent: ChatGPT-User
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # OpenAI. training crawler
 User-agent: GPTBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Anthropic. Claude search and browsing
 User-agent: ClaudeBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: Claude-Web
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: Claude-User
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: Claude-SearchBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: anthropic-ai
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Perplexity
 User-agent: PerplexityBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: Perplexity-User
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Google. Gemini apps, Vertex grounding, AI Overviews training signal.
 # Note: Google AI Overviews itself is served from the regular Googlebot
@@ -58,47 +70,59 @@ Allow: /
 # Overviews. It only controls Gemini / Vertex use.
 User-agent: Google-Extended
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Microsoft Copilot / Bing generative
 User-agent: Bingbot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Meta
 User-agent: meta-externalagent
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Common Crawl. feeds many downstream models
 User-agent: CCBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Apple Intelligence
 User-agent: Applebot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: Applebot-Extended
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Amazon
 User-agent: Amazonbot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Bytespider
 User-agent: Bytespider
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # Diffbot / Timpi / You.com
 User-agent: Diffbot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: YouBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # AEO monitoring tools. these check whether you are cited. Let them in.
 User-agent: ProfoundBot
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 User-agent: Awario
 Allow: /
+Disallow: /benchmarks/2026/cards/
 
 # ─────────────────────────────────────────────────────────────────────
 # Retired paths

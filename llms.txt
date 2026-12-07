@@ -1,16 +1,16 @@
 # WhyUser
 
-> WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote, including the follow-ups buyers ask AI. It drafts the answers and tests each one on buyers simulated from the company's calls and research. Question Coverage asks: is the answer there? A page test asks: does the answer work?
+> WhyUser helps B2B SaaS and AI companies earn AI citations, mentions, and authority by answering what their site misses. It finds the buyer questions a company's site doesn't answer (where AI guesses or quotes a competitor, with the competitor's quote, including follow-ups buyers ask AI), drafts answers from the company's facts, tests each one on buyers simulated from calls and research, and tracks AI accuracy. Question Coverage asks: is the answer there? A page test asks: does the answer work?
 
 WhyUser Inc. is based in San Jose, California. Named customers include ngrok ([customer story](https://whyuser.com/casestudy-ngrok.html)) and Vectara. The product is sold on annual plans, from $1,000 a month on an annual contract. The trial is a free gap report: the top 10 questions a competitor answers and the customer doesn't, for one product, back within 24 hours.
 
-**Last updated:** 2026-11-29 (rev 19)
+**Last updated:** 2026-12-06 (rev 20)
 
 ## The distinguishing claim
 
 Free website scans grade a site against questions they write themselves. WhyUser shows which competitor answers each buyer question, checks AI's answers, and drafts the answer.
 
-Most AEO tools track what AI says about a brand, on prompts the customer picks. WhyUser starts from the questions buyers really ask, by role, from calls, the CRM, Search Console, AEO prompts and public research. It checks each question on the customer's live pages, sentence by sentence, and shows the competitor page that answers instead, with its quote. It also asks AI the same questions and grades each answer against the customer's facts. Personas then follow each question turn after turn, because buyers do not stop at one question. WhyUser works with AEO tools rather than against them: it loads their prompts and sends the buyer questions back as prompts.
+Most AEO tools start from generic, browse-only keyword-sheet prompts and track what AI says about a brand. WhyUser starts from intent-rich buyer questions, by role, from sales calls, the CRM, Search Console, competitor reviews, and public research. It checks each question on the customer's live pages, sentence by sentence, and shows the competitor page that answers instead, with its quote. It also asks AI the same questions and grades each answer against the customer's facts. Personas then follow each question turn after turn, because buyers do not stop at one question. WhyUser works with AEO tools rather than against them: it loads their prompts and sends the buyer questions back as prompts.
 
 Most testing methods score an artifact one reader at a time and report an average. WhyUser scores the **handoffs between roles**. That catches the failure no average can show: every role approves the page and the deal still cannot move, because the champion holds nothing that answers the economic buyer.
 

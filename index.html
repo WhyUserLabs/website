@@ -26,15 +26,15 @@
     <meta name="format-detection" content="telephone=no">
     <meta name="author" content="WhyUser Inc.">
 
-    <title>WhyUser: buyer questions competitors answer and you don't</title>
-    <meta name="description" content="Buyers ask AI first. When your site doesn't answer, AI guesses or quotes a competitor. See your top 10 gaps, free for one product.">
-    <meta name="keywords" content="buyer question gap analysis, competitor content gap analysis, buyer questions for AEO, AI visibility, question coverage, AI follow-up questions, page testing by buyer role">
+    <title>WhyUser: AI citations &amp; authority from buyer questions</title>
+    <meta name="description" content="Buyers ask AI first. Find &amp; ship what your site misses. WhyUser finds unanswered buyer questions, drafts answers from your facts, tests them on simulated buyers, and tracks AI accuracy.">
+    <meta name="keywords" content="AI citations, AI mentions, AI authority, buyer question gap analysis, competitor content gap analysis, buyer questions for AEO, AI visibility, question coverage, AI follow-up questions, page testing by buyer role">
     <link rel="canonical" href="https://whyuser.com/">
 
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="WhyUser">
-    <meta property="og:title" content="WhyUser: buyer questions competitors answer and you don't">
-    <meta property="og:description" content="Buyers ask AI first. When your site doesn't answer, AI guesses or quotes a competitor. See your top 10 gaps, free for one product.">
+    <meta property="og:title" content="WhyUser: AI citations &amp; authority from buyer questions">
+    <meta property="og:description" content="Buyers ask AI first. Find &amp; ship what your site misses. WhyUser finds unanswered buyer questions, drafts answers from your facts, tests them on simulated buyers, and tracks AI accuracy.">
     <meta property="og:url" content="https://whyuser.com/">
     <meta property="og:locale" content="en_US">
     <meta property="og:image" content="https://whyuser.com/og-image.png?v=4">
@@ -42,8 +42,8 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="WhyUser: see which buyer questions your competitors answer and you don&#39;t.">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="WhyUser: buyer questions competitors answer and you don't">
-    <meta name="twitter:description" content="Buyers ask AI first. When your site doesn't answer, AI guesses or quotes a competitor. See your top 10 gaps, free for one product.">
+    <meta name="twitter:title" content="WhyUser: AI citations &amp; authority from buyer questions">
+    <meta name="twitter:description" content="Buyers ask AI first. Find &amp; ship what your site misses. WhyUser finds unanswered buyer questions, drafts answers from your facts, tests them on simulated buyers, and tracks AI accuracy.">
     <meta name="twitter:image" content="https://whyuser.com/og-image.png?v=4">
     <meta name="twitter:image:alt" content="WhyUser: see which buyer questions your competitors answer and you don&#39;t.">
 
@@ -3946,6 +3946,38 @@ body { background-image: none; }
 .hm-ev-aeo i{color:var(--brand);margin-right:.35rem}
 @media (max-width:640px){.hm-vp li{grid-template-columns:1fr auto}.hm-vp p{grid-column:1 / -1;order:3}}
 </style>
+<style id="hero-cmp-css">
+/* Hero two-column layout + Keyword-prompts vs. Buyer-questions comparison card */
+.hero-copy{min-width:0}
+.hero-copy .hero-eyebrow{margin:0 0 1.15rem;text-align:left}
+.hero-copy .h1{margin:0 0 1.25rem;text-align:left}
+.hero-copy .hero-sub{max-width:36rem;margin:0 0 1.65rem;text-align:left;text-wrap:pretty}
+.hero-copy .hero-ctas{justify-content:flex-start}
+.hero-copy .t1-assure{justify-content:flex-start;margin-top:1rem}
+.hero-copy .hero-proof{justify-content:flex-start;margin-top:1.15rem}
+@media (min-width:1024px){
+  header.hero.v3-hero-text .hero-grid{grid-template-columns:minmax(0,0.96fr) minmax(0,1.04fr);gap:3rem;align-items:center}
+  header.hero.v3-hero-text .h1.v3-fit{font-size:min(clamp(2.125rem,3.6vw,3.35rem),max(1.625rem,calc(97cqi / var(--fit))))}
+}
+.wu-hero-cmp{background:var(--surface);border:1px solid var(--rule);border-radius:16px;padding:1.15rem;box-shadow:0 1px 2px rgba(9,9,11,.04),0 18px 40px -20px rgba(9,9,11,.2)}
+.wu-hero-cmp-grid{display:grid;grid-template-columns:1fr;gap:.75rem}
+@media (min-width:560px){
+  .wu-hero-cmp-grid{grid-template-columns:0.84fr 1.16fr;gap:.75rem;align-items:stretch}
+}
+.wu-hc-col{display:flex;flex-direction:column;gap:.65rem;padding:.9rem;border-radius:12px;border:1px solid var(--rule);background:var(--paper-cool)}
+.wu-hc-col.bq{border:1.5px solid var(--brand);background:color-mix(in srgb,var(--brand-soft) 32%,var(--surface))}
+.wu-hc-hd{display:flex;align-items:center;justify-content:space-between;gap:.4rem;flex-wrap:wrap}
+.wu-hc-hd b{font-size:.8125rem;font-weight:700;color:var(--ink);letter-spacing:-.01em}
+.wu-hc-col.kw .wu-hc-hd b{color:var(--mute)}
+.wu-hc-pill{font-family:'Geist Mono',ui-monospace,monospace;font-size:10.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:.14rem .48rem;border-radius:999px;white-space:nowrap}
+.wu-hc-pill.kw{color:var(--dim);background:var(--surface);border:1px solid var(--rule)}
+.wu-hc-pill.bq{color:var(--dk-t-065f46,#065f46);background:rgba(16,185,129,.14)}
+.wu-hc-list{list-style:none;margin:0;padding:0;display:grid;gap:.45rem}
+.wu-hc-col.kw .wu-hc-list li{font-size:.8125rem;line-height:1.35;color:var(--dim);padding:.5rem .65rem;border-radius:8px;background:var(--surface);border:1px solid var(--rule);text-decoration:line-through;text-decoration-color:var(--faint)}
+.wu-hc-col.bq .wu-hc-list li{display:flex;flex-direction:column;align-items:flex-start;gap:.3rem;font-size:.8125rem;line-height:1.35;font-weight:500;color:var(--ink);padding:.55rem .65rem;border-radius:8px;background:var(--surface);border:1px solid var(--rule)}
+.wu-hc-foot{margin:auto 0 0;padding-top:.55rem;border-top:1px dashed var(--rule-strong);font-size:11.5px;line-height:1.4;color:var(--dim)}
+.wu-hc-col.bq .wu-hc-foot{color:var(--ink-soft)}
+</style>
 </head>
 <body class="grain">
     <!-- Google Tag Manager (noscript) -->
@@ -4261,18 +4293,42 @@ body { background-image: none; }
          eyebrow; the headline asks the question a marketer checks on their own pages. -->
     <header class="hero dotgrid v3-hero-text">
         <div class="wrap">
-            <div class="v3-hero-c">
-                <p class="hero-eyebrow">Buyer-question gaps for AI&nbsp;search</p>
-                <h1 class="h1 v3-fit" style="--fit:9.8">Buyers ask AI first.<br><span class="v3-accent">Will it find you or your&nbsp;rival?</span></h1>
-                <p class="hero-sub">When your site doesn&rsquo;t answer a buyer&rsquo;s question, AI guesses or quotes a competitor. WhyUser finds those questions, drafts your answers and tests each one on buyers <strong>simulated from your calls and&nbsp;research.</strong></p>
-                <div class="hero-ctas">
-                    <a href="#access" class="btn btn-primary btn-lg">Get your top 10 gaps <i class="fa-solid fa-arrow-right" style="font-size:12.5px"></i></a>
-                    <a href="reports/buyer-questions-whyuser-sample.html" class="btn btn-ghost btn-lg"><i class="fa-solid fa-file-lines" style="font-size:13px;color:var(--brand)"></i> See a sample</a>
+            <div class="hero-grid">
+                <div class="hero-copy">
+                    <p class="hero-eyebrow">AI citations, mentions &amp; authority</p>
+                    <h1 class="h1 v3-fit" style="--fit:10.4">Buyers ask AI first.<br><span class="v3-accent">Answer what your site&nbsp;misses.</span></h1>
+                    <p class="hero-sub">AI cites and recommends the vendor whose pages answer every buyer question. WhyUser finds the questions your site misses, drafts answers from your facts, <strong>tests them on buyers simulated from your calls and&nbsp;research</strong>, and tracks your AI&nbsp;accuracy.</p>
+                    <div class="hero-ctas">
+                        <a href="#access" class="btn btn-primary btn-lg">Get your top 10 gaps <i class="fa-solid fa-arrow-right" style="font-size:12.5px"></i></a>
+                        <a href="reports/buyer-questions-whyuser-sample.html" class="btn btn-ghost btn-lg"><i class="fa-solid fa-file-lines" style="font-size:13px;color:var(--brand)"></i> See a sample</a>
+                    </div>
+                    <ul class="t1-assure"><li><i class="fa-solid fa-check" aria-hidden="true"></i>10 free gaps for one product</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Works with your AEO tool</li></ul>
+                    <p class="hero-proof">
+                        <a href="accuracy.html" class="hero-proof-k hero-proof-one" aria-label="84% accurate across 473 graded claims. How we measure"><span class="hero-proof-dot" aria-hidden="true"></span><strong>84%</strong> accurate &middot; 473 graded claims <span class="hero-proof-arr" aria-hidden="true">&rarr;</span></a>
+                    </p>
                 </div>
-                <ul class="t1-assure"><li><i class="fa-solid fa-check" aria-hidden="true"></i>10 free gaps for one product</li><li><i class="fa-solid fa-check" aria-hidden="true"></i>Works with your AEO tool</li></ul>
-                <p class="hero-proof">
-                    <a href="accuracy.html" class="hero-proof-k hero-proof-one" aria-label="84% accurate across 473 graded claims. How we measure"><span class="hero-proof-dot" aria-hidden="true"></span><strong>84%</strong> accurate &middot; 473 graded claims <span class="hero-proof-arr" aria-hidden="true">&rarr;</span></a>
-                </p>
+                <aside class="wu-hero-cmp" aria-label="Keyword prompts compared with real buyer questions">
+                    <p class="wu-sc-bar"><i class="fa-solid fa-code-compare" aria-hidden="true"></i>Prompts from keywords vs. real buyer questions <span class="t1-ex">Example</span></p>
+                    <div class="wu-hero-cmp-grid">
+                        <div class="wu-hc-col kw">
+                            <div class="wu-hc-hd"><b>Keyword-sheet prompts</b><span class="wu-hc-pill kw">Browse-only</span></div>
+                            <ul class="wu-hc-list">
+                                <li>&ldquo;What is [your category]?&rdquo;</li>
+                                <li>&ldquo;Best [category] tools 2026&rdquo;</li>
+                            </ul>
+                            <p class="wu-hc-foot">Generic. Everyone tracks these.</p>
+                        </div>
+                        <div class="wu-hc-col bq">
+                            <div class="wu-hc-hd"><b>Real buyer questions</b><span class="wu-hc-pill bq">Intent-rich</span></div>
+                            <ul class="wu-hc-list">
+                                <li><span>Does it work with GitHub Actions?</span><span class="t1-tag no">Missing</span></li>
+                                <li><span>How long does setup really take?</span><span class="t1-tag no">Competitor cited</span></li>
+                                <li><span>How do I justify this price to my VP?</span><span class="t1-tag ok">Drafted &amp; tested</span></li>
+                            </ul>
+                            <p class="wu-hc-foot">From sales calls, reviews, Search Console &amp; AI follow-ups.</p>
+                        </div>
+                    </div>
+                </aside>
             </div>
         </div>
     </header>
@@ -4536,9 +4592,9 @@ body { background-image: none; }
                     <li class="wu-story-step" id="story-ai-1">
                         <span class="wu-story-n" aria-hidden="true">1</span>
                         <div class="wu-story-txt">
-                            <span class="wu-story-k">01 &middot; Find</span>
-                            <h4>Dana starts from what buyers ask.</h4>
-                            <p>Buyer-Question Gaps pulls what buyers ask from search, AEO prompts, reviews, calls and the CRM. Competitors answer the price and the setup. CodeDeploy answers neither.</p>
+                            <span class="wu-story-k">01 &middot; Question Set</span>
+                            <h4>Dana builds a question set.</h4>
+                            <p>She creates a new question set&mdash;combining buyer questions from calls and reviews with questions generated from SEO keywords&mdash;or clones an existing set and edits it.</p>
                             <ul class="wu-story-tags">
                                 <li><a href="question-coverage.html">Buyer-Question Gaps</a></li>
                                 <li><a href="#evidence">Where questions come from</a></li>
@@ -4546,24 +4602,24 @@ body { background-image: none; }
                         </div>
                         <div class="wu-story-fig" aria-hidden="true">
                             <div class="wu-sc">
-                                <p class="wu-sc-bar"><i class="fa-solid fa-circle-question"></i>Buyer-Question Gaps <span>codedeploy.com</span></p>
+                                <p class="wu-sc-bar"><i class="fa-solid fa-layer-group"></i>Question Set &middot; Q4 Launch <span>35 questions</span></p>
                                 <ul class="wu-sc-ev wu-sc-q">
-                                    <li><small>Pricing</small><b>What does it cost per seat?</b><em>Budget owner</em><span class="no">Competitor only</span></li>
-                                    <li><small>Setup</small><b>Does it work with GitHub Actions?</b><em>Technical lead</em><span class="no">Competitor only</span></li>
-                                    <li><small>Proof</small><b>Who like us uses it?</b><em>Champion</em><span class="part">Partly</span></li>
-                                    <li><small>Trust</small><b>Is it SOC 2 Type II?</b><em>Security</em><span class="ok">Answered</span></li>
+                                    <li><small>Pricing &middot; Sales calls</small><b>What does it cost per seat?</b><em>Budget owner</em><span class="ok">In set</span></li>
+                                    <li><small>Setup &middot; SEO keyword</small><b>Does it work with GitHub Actions?</b><em>Technical lead</em><span class="ok">In set</span></li>
+                                    <li><small>Proof &middot; Competitor reviews</small><b>Who like us uses it?</b><em>Champion</em><span class="ok">In set</span></li>
+                                    <li><small>Trust &middot; Checklist</small><b>Is it SOC 2 Type II?</b><em>Security</em><span class="ok">In set</span></li>
                                 </ul>
                             </div>
                         </div>
-                        <p class="sr-only">Example Buyer-Question Gaps check of codedeploy.com. Budget owners ask what it costs per seat, and only competitors answer. Technical leads ask whether it works with GitHub Actions, and only competitors answer. Champions ask who like them uses it, and the site answers it partly. Security asks whether it is SOC 2 Type II, and the site answers it.</p>
+                        <p class="sr-only">Example Question Set for codedeploy.com combining buyer questions from sales calls, questions generated from SEO keywords, competitor reviews, and the security checklist.</p>
                     </li>
 
                     <li class="wu-story-step" id="story-ai-2">
                         <span class="wu-story-n" aria-hidden="true">2</span>
                         <div class="wu-story-txt">
-                            <span class="wu-story-k">02 &middot; Find the next question</span>
-                            <h4>Then she asks what buyers ask next.</h4>
-                            <p>Personas ask ChatGPT, then ask again. A competitor takes over at turn 2, so that answer goes on her list.</p>
+                            <span class="wu-story-k">02 &middot; Track baseline</span>
+                            <h4>She triggers Track to see AI&rsquo;s answers.</h4>
+                            <p>Track checks ChatGPT, Google AI and Perplexity on the question set&mdash;showing current citations, mentions, and which questions are wrong or partly answered.</p>
                             <ul class="wu-story-tags">
                                 <li><a href="#turns">Follow-ups, turn after turn</a></li>
                                 <li><a href="accuracy.html">How accurate it is</a></li>
@@ -4571,26 +4627,26 @@ body { background-image: none; }
                         </div>
                         <div class="wu-story-fig" aria-hidden="true">
                             <div class="wu-sc">
-                                <p class="wu-sc-bar"><i class="fa-solid fa-comments"></i>Champion persona asks ChatGPT <span>3 turns</span></p>
+                                <p class="wu-sc-bar"><i class="fa-solid fa-radar"></i>Track &middot; Baseline AI check <span>3 engines</span></p>
                                 <div class="wu-sc-pages">
-                                    <span>Turn 1</span><span class="no">Turn 2</span><span class="no">Turn 3</span><span>Re-run</span>
+                                    <span>ChatGPT</span><span class="no">Google AI</span><span class="no">Perplexity</span><span class="warn">Follow-ups</span>
                                 </div>
                                 <ul class="wu-sc-finds">
-                                    <li><em>Turn 2 &middot; Competitor A</em>How long does setup take? AI cites Competitor A&rsquo;s guide.</li>
-                                    <li><em>Turn 3 &middot; Competitor A</em>How do I pitch this to my VP? AI quotes Competitor A.</li>
+                                    <li><em>Wrong &middot; Competitor A cited</em>What does CodeDeploy cost per seat? AI guesses and quotes Competitor A.</li>
+                                    <li><em>Partly answered &middot; No mention</em>Does it work with GitHub Actions? AI cites Competitor A&rsquo;s guide.</li>
                                 </ul>
-                                <p class="wu-sc-done"><i class="fa-solid fa-circle-check"></i> Next questions on her site: 6 of 15, then 13 of 15 after changes.</p>
+                                <p class="wu-sc-done"><i class="fa-solid fa-circle-check"></i> Baseline logged: 10 of 35 right, 8 partly, 17 wrong or competitor-cited.</p>
                             </div>
                         </div>
-                        <p class="sr-only">Example: a champion persona asks ChatGPT three questions in a row. At turn 1, AI cites CodeDeploy's docs. At turn 2, on setup time, AI cites Competitor A's guide. At turn 3, on pitching it to a VP, AI quotes Competitor A. Her site answered 6 of the 15 next questions, and 13 of 15 after changes. AI answers are real; persona questions are simulated.</p>
+                        <p class="sr-only">Example: Dana triggers Track on the question set across ChatGPT, Google AI, and Perplexity. Ten of 35 questions are answered right, 8 partly, and 17 wrong or citing a competitor.</p>
                     </li>
 
                     <li class="wu-story-step" id="story-ai-3">
                         <span class="wu-story-n" aria-hidden="true">3</span>
                         <div class="wu-story-txt">
-                            <span class="wu-story-k">03 &middot; Optimize</span>
-                            <h4>She asks. WhyUser drafts the answers.</h4>
-                            <p>WhyUser drafts each answer from CodeDeploy&rsquo;s facts, on the right page. Her writer edits, and Dana approves.</p>
+                            <span class="wu-story-k">03 &middot; Generate content</span>
+                            <h4>She triggers a workflow to fill the gaps.</h4>
+                            <p>WhyUser drafts content from CodeDeploy&rsquo;s facts for every question AI answered wrong or missed, placed on the right page.</p>
                             <ul class="wu-story-tags">
                                 <li><a href="workflows.html#revise-content">Revise Content</a></li>
                                 <li><a href="#tools">Works in Claude, Cursor or Codex</a></li>
@@ -4598,28 +4654,28 @@ body { background-image: none; }
                         </div>
                         <div class="wu-story-fig" aria-hidden="true">
                             <div class="wu-sc">
-                                <p class="wu-sc-ask"><span>Dana asks</span>WhyUser: answer our competitor-only buyer questions on the pages they belong to</p>
+                                <p class="wu-sc-ask"><span>Dana triggers</span>Workflow: generate answers for wrong and partly answered questions in Q4 Launch</p>
                                 <div class="v3-diff">
                                     <p class="v3-del">Talk to sales for pricing</p>
                                     <p class="v3-ins">What does CodeDeploy cost? From $40 a seat a month.</p>
                                 </div>
                                 <ul class="wu-sc-checks">
-                                    <li><i class="fa-solid fa-check"></i>Price per seat answered on Pricing<em>Budget owner</em></li>
-                                    <li><i class="fa-solid fa-check"></i>GitHub Actions setup answered in Docs<em>Technical lead</em></li>
-                                    <li><i class="fa-solid fa-check"></i>Two named customers on Customers<em>Champion</em></li>
+                                    <li><i class="fa-solid fa-check"></i>Price per seat drafted for Pricing<em>Budget owner</em></li>
+                                    <li><i class="fa-solid fa-check"></i>GitHub Actions setup drafted for Docs<em>Technical lead</em></li>
+                                    <li><i class="fa-solid fa-check"></i>Two named customers drafted for Customers<em>Champion</em></li>
                                 </ul>
-                                <p class="wu-sc-done"><i class="fa-solid fa-circle-check"></i> 7 gaps answered across 3 pages, 3 of them competitor-only. Saved for her team.</p>
+                                <p class="wu-sc-done"><i class="fa-solid fa-circle-check"></i> Content drafted for 17 gaps across 3 pages. Ready for staging.</p>
                             </div>
                         </div>
-                        <p class="sr-only">Example: Dana asks WhyUser in Claude to answer the competitor-only buyer questions on the pages they belong to. The pricing line changes from Talk to sales for pricing to What does CodeDeploy cost? From $40 a seat a month. The price per seat is answered on Pricing for the budget owner, the GitHub Actions setup in Docs for the technical lead, and two named customers on Customers for the champion. Seven gaps are answered across three pages, three of them competitor-only.</p>
+                        <p class="sr-only">Example: Dana triggers a workflow to generate content for the wrong and partly answered questions in her set. Pricing, docs, and customer proof drafts are generated from CodeDeploy's facts.</p>
                     </li>
 
                     <li class="wu-story-step" id="story-ai-4">
                         <span class="wu-story-n" aria-hidden="true">4</span>
                         <div class="wu-story-txt">
-                            <span class="wu-story-k">04 &middot; Test</span>
-                            <h4>Then she checks each answer works.</h4>
-                            <p>The trust page says SOC 2 Type II. A page test shows security still wants the audit date and the report.</p>
+                            <span class="wu-story-k">04 &middot; Persona Simulations</span>
+                            <h4>She tests the staged pages before publishing.</h4>
+                            <p>Persona Simulations read the staged content by buyer role and catch any remaining doubts so her team can fix them before launch.</p>
                             <ul class="wu-story-tags">
                                 <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
                                 <li><a href="workflows.html">Update once, every page gets it</a></li>
@@ -4642,9 +4698,9 @@ body { background-image: none; }
                     <li class="wu-story-step" id="story-ai-5">
                         <span class="wu-story-n" aria-hidden="true">5</span>
                         <div class="wu-story-txt">
-                            <span class="wu-story-k">05 &middot; Track</span>
-                            <h4>She counts the gaps, then checks AI.</h4>
-                            <p>Gaps closed by week 2, and AI accuracy by week 4, updated vs not yet updated. Her AEO tool can run the same checks.</p>
+                            <span class="wu-story-k">05 &middot; Publish, index &amp; re-track</span>
+                            <h4>She publishes, indexes, and tracks weekly.</h4>
+                            <p>Dana publishes the pages, indexes them with Google and Bing Search, and runs Track again&mdash;or watches weekly tracking on the question set&mdash;to see citations, mentions and accuracy climb.</p>
                             <ul class="wu-story-tags">
                                 <li><a href="#show">What you can show your VP</a></li>
                                 <li><a href="#why">Works with your AEO tool</a></li>
@@ -4652,16 +4708,16 @@ body { background-image: none; }
                         </div>
                         <div class="wu-story-fig" aria-hidden="true">
                             <div class="wu-sc">
-                                <p class="wu-sc-bar"><i class="fa-solid fa-code-compare"></i>Week 0 to week 4 <span>42 questions</span></p>
+                                <p class="wu-sc-bar"><i class="fa-solid fa-code-compare"></i>Weekly tracking &middot; Q4 Launch <span>35 questions</span></p>
                                 <ul class="v3-cmp">
-                                    <li><b>Answered</b><span class="tr" style="--a:43%;--b:60%"><i class="a"></i><i class="b"></i></span><em>18 &rarr; 25</em></li>
-                                    <li class="down"><b>Competitor-only</b><span class="tr" style="--a:10%;--b:2%"><i class="a"></i><i class="b"></i></span><em>4 &rarr; 1</em></li>
-                                    <li><b>AI right</b><span class="tr" style="--a:28%;--b:56%"><i class="a"></i><i class="b"></i></span><em>10 &rarr; 20</em></li>
+                                    <li><b>Citations</b><span class="tr" style="--a:25%;--b:62%"><i class="a"></i><i class="b"></i></span><em>9 &rarr; 22</em></li>
+                                    <li class="down"><b>Competitor-cited</b><span class="tr" style="--a:31%;--b:8%"><i class="a"></i><i class="b"></i></span><em>11 &rarr; 3</em></li>
+                                    <li><b>AI right</b><span class="tr" style="--a:28%;--b:68%"><i class="a"></i><i class="b"></i></span><em>10 &rarr; 24</em></li>
                                 </ul>
-                                <p class="wu-sc-done"><i class="fa-solid fa-circle-check"></i> Not updated yet: 11 &rarr; 12 of 36. Only the updated half moved.</p>
+                                <p class="wu-sc-done"><i class="fa-solid fa-circle-check"></i> Indexed on Google &amp; Bing. Weekly tracking shows +14 answers accurate.</p>
                             </div>
                         </div>
-                        <p class="sr-only">Example: at week 2 the site answers 25 of 42 buyer questions, up from 18, and questions only a competitor answers drop from 4 to 1. At week 4, on the questions Dana updated, AI gets her facts right in 20 of 36 answers, up from 10. On the questions not updated yet, it moves only from 11 to 12.</p>
+                        <p class="sr-only">Example: after publishing and indexing with Google and Bing Search, Dana re-runs Track and checks weekly tracking on her question set. Citations rise from 9 to 22, competitor-cited gaps drop from 11 to 3, and AI accuracy rises from 10 to 24 of 35.</p>
                     </li>
                 </ol>
 

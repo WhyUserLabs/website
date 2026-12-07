@@ -114,3 +114,15 @@
   to = "/about.html#why"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/benchmarks/api_management/*"
+  to = "/benchmarks/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/benchmarks/b2b_startups/*"
+  to = "/benchmarks/"
+  status = 301
+  force = true

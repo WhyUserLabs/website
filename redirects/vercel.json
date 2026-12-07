@@ -94,6 +94,16 @@
       "source": "/manifesto.html",
       "destination": "/about.html#why",
       "permanent": true
+    },
+    {
+      "source": "/benchmarks/api_management/:path*",
+      "destination": "/benchmarks/",
+      "permanent": true
+    },
+    {
+      "source": "/benchmarks/b2b_startups/:path*",
+      "destination": "/benchmarks/",
+      "permanent": true
     }
   ]
 }

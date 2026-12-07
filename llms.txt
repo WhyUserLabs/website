@@ -107,27 +107,9 @@ The single most common error this corrects: quoting 82% distracted as a fact abo
 
 Every benchmark follows the same rules. Every yes rests on a line copied word for word from the page. Nothing is simulated or estimated. Quote each figure with its denominator and the capture date.
 
-The two homepage benchmarks (API tooling and B2B startups) use one method. A real browser captures each homepage on one day. Each page is checked for 11 things a buyer looks for: what the product is, who it's for, what it replaces, why it's better, and seven kinds of proof (social, value, ROI, trust, technical, third-party, risk reversal). Code confirms each quoted line is on the page. "First screen" means the top 900 pixels. Every company has its own public row with the quote behind each yes. WhyUser's own customers and design partners are left out.
-
-The AI and developer-infra benchmark uses a different method. It reads each company's own public pages, not only the homepage, for the same 32 buyer questions, grouped by who asks them: the budget holder, the technical decision maker and the champion. Pages were read between 1 and 7 December 2026. A question that does not apply to a company is left out of that question's count, so each figure has its own denominator. Companies are not named.
+The AI and developer-infra benchmark reads each company's own public pages, not only the homepage, for the same 32 buyer questions, grouped by who asks them: the budget holder, the technical decision maker and the champion. Pages were read between 1 and 7 December 2026. A question that does not apply to a company is left out of that question's count, so each figure has its own denominator. Companies are not named.
 
 - [AI and developer-infra buyer-question benchmark, 7 December 2026](https://whyuser.com/benchmarks/ai-infra-2026q4/): 80 companies, each checked on its own public pages for the same 32 buyer questions. Only 11 of 80 price their top tier; 24 of 80 show ROI proof; the median company passes 25 of 32. Companies are not named.
-- [API tooling homepage benchmark, 9 October 2026](https://whyuser.com/benchmarks/api_management/): 53 API tooling homepages, including Kong, Postman, Apollo GraphQL, Mintlify, Hasura and Zuplo. Headline counts:
-  - 18 of 53 say who they're for on the first screen. 45 of 53 say what the product is there.
-  - 47 of 53 show social proof, but 17 of 53 put a number on money or time saved, and 27 of 53 show no ROI proof and no third-party proof.
-  - 18 of 53 show logos or quotes and nothing more: no named customer's result, no money or time saved.
-  - 42 of 53 link to a trust page and 24 of 53 mention SOC 2, but 6 of 53 have a section written for security review or procurement.
-  - 32 of 53 show proof an engineer can check without a sales call: code, a repo, a benchmark or a sandbox.
-  - 36 of 53 answer all four positioning questions. 17 of 53 name the tool or competitor they replace.
-  - 21 of 53 offer both a free start and a demo, 12 only a free start, 11 only a demo, and 9 neither. 45 of 53 link to pricing.
-- [B2B startup homepage benchmark, 9 October 2026](https://whyuser.com/benchmarks/b2b_startups/): 50 B2B startup homepages, including Clay, Attio, Common Room, Navattic, Linear and PostHog. Headline counts:
-  - 16 of 50 say who they're for on the first screen. 45 of 50 say what the product is there.
-  - 49 of 50 show social proof, but 24 of 50 put a number on money or time saved, and 20 of 50 show no ROI proof and no third-party proof.
-  - 13 of 50 show logos or quotes and nothing more: no named customer's result, no money or time saved.
-  - 37 of 50 link to a trust page and 17 of 50 mention SOC 2, but 0 of 50 have a section written for security review or procurement.
-  - 16 of 50 show proof an engineer can check without a sales call: code, a repo, a benchmark or a sandbox.
-  - 39 of 50 answer all four positioning questions. 18 of 50 name the tool or competitor they replace.
-  - 22 of 50 offer both a free start and a demo, 10 only a free start, 9 only a demo, and 9 neither. 46 of 50 link to pricing.
 
 ## Use WhyUser in Claude
 

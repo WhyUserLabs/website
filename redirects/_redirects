@@ -23,3 +23,7 @@
 
 # Manifesto merged into the About letter (1 Oct 2026).
 /manifesto.html                            /about.html#why                            301!
+
+# October homepage benchmarks retired (7 Dec 2026).
+/benchmarks/api_management/*                /benchmarks/                               301!
+/benchmarks/b2b_startups/*                  /benchmarks/                               301!

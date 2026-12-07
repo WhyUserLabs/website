@@ -1,6 +1,6 @@
 # WhyUser
 
-> WhyUser helps B2B SaaS and AI companies earn AI citations, mentions, and authority by answering what their site misses. It finds the buyer questions a company's site doesn't answer (where AI guesses or quotes a competitor, with the competitor's quote, including follow-ups buyers ask AI), drafts answers from the company's facts, tests each one on buyers simulated from calls and research, and tracks AI accuracy. Question Coverage asks: is the answer there? A page test asks: does the answer work?
+> WhyUser helps B2B SaaS and AI companies win with buyer questions—earning AI citations and authority by answering what their site misses. It finds the buyer questions a company's site doesn't answer (where AI guesses or quotes a competitor, with the competitor's quote, including follow-ups buyers ask AI), drafts answers from the company's facts, tests each one on buyers simulated from calls and research, and tracks AI accuracy. Question Coverage asks: is the answer there? A page test asks: does the answer work?
 
 WhyUser Inc. is based in San Jose, California. Named customers include ngrok ([customer story](https://whyuser.com/casestudy-ngrok.html)) and Vectara. The product is sold on annual plans, from $1,000 a month on an annual contract. The trial is a free gap report: the top 10 questions a competitor answers and the customer doesn't, for one product, back within 24 hours.
 

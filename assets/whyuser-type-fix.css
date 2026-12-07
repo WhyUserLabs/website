@@ -334,7 +334,7 @@
 }
 @media (min-width: 1024px) {
   .footer-compare { grid-template-columns: 1.7fr repeat(4, 1fr); }
-  .footer .footer-compare ul { grid-column: 2 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: repeat(5, auto); grid-auto-flow: column; column-gap: 2.5rem; }
+  .footer .footer-compare ul { grid-column: 2 / -1; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-template-rows: auto; grid-auto-flow: row; column-gap: 2.5rem; }
 }
 
 /* type_floor.py applied (Nov 2026). Do not run it again. Smallest text size: 12px. */

@@ -337,21 +337,21 @@
           "@type": "ListItem",
           "position": 1,
           "name": "Buyer-Question Gaps",
-          "description": "Is the answer there? See who answers each buyer question: you, a competitor or no one.",
+          "description": "Find the questions your site misses. See who answers each buyer question: you, a competitor or no one.",
           "url": "https://whyuser.com/question-coverage.html"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Page & Content Tests",
-          "description": "Does the answer work? Each buyer role lists what it still doubts.",
+          "description": "Test the content with personas. Each buyer role lists what it still doubts.",
           "url": "https://whyuser.com/committee-simulation.html"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Update Once",
-          "description": "One change to a weak spot that shows up on many pages.",
+          "name": "Workflows",
+          "description": "Generate content for missing answers. Update a weak spot once, and every page gets it.",
           "url": "https://whyuser.com/workflows.html"
         }
       ]
@@ -3780,6 +3780,9 @@ body { background-image: none; }
 .t1-thread .nx{background:rgba(248,113,113,.07);border:1px solid rgba(248,113,113,.22);color:#f4f4f5;font-weight:500}
 .t1-thread .nx em{color:#fca5a5;background:rgba(248,113,113,.16)}
 .t1-thread .nx::before{border-color:#f87171}
+.t1-roles{display:grid;gap:.4rem}
+.t1-roles div{display:flex;align-items:center;gap:.6rem;font-size:.8125rem;padding:.45rem .65rem;border-radius:9px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.06);color:rgba(255,255,255,.85)}
+.t1-roles em{font-style:normal;font-size:11.5px;font-weight:700;padding:.08rem .5rem;border-radius:999px;white-space:nowrap;color:#93c5fd;background:rgba(147,197,253,.14)}
 .t1-assure{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.5rem;margin:1.1rem 0 0;padding:0;font-size:.875rem;color:var(--mute)}
 .t1-assure li{list-style:none;display:inline-flex;align-items:center;gap:.45rem}
 .t1-assure i{color:var(--signal-green);font-size:.8rem}
@@ -4425,7 +4428,7 @@ body { background-image: none; }
                         <p class="sr-only">Buyers research with AI first. AI reads your page before anyone asks, then shortlists you or a competitor, and only then does a buyer read your page. 94% of buyers rank vendors before first contact, and 77% buy their first pick.</p>
                     </div>
                     <div class="wu-prob-card t1-pc">
-                        <span class="wu-prob-k">02 &middot; The next question goes to a competitor</span>
+                        <span class="wu-prob-k">02 &middot; Buyers ask AI in turns, not once</span>
                         <p class="wu-prob-claim">Your page answers the first question. Buyers ask the next one, a competitor&rsquo;s page answers it, and AI quotes the competitor.</p>
                         <div class="t1-thread" aria-hidden="true">
                             <div class="ok"><span>Works with GitHub Actions?</span><em>Your site</em></div>
@@ -4437,22 +4440,23 @@ body { background-image: none; }
                         <p class="sr-only">Example: your site answers whether it works with GitHub Actions. Competitor A answers which runners, and Competitor B answers whether it rolls back on failure. Across 7 sites, competitors' own pages answered 58 of 82 open buyer questions.</p>
                     </div>
                     <div class="wu-prob-card t1-pc">
-                        <span class="wu-prob-k">03 &middot; You can&rsquo;t prove what changed</span>
-                        <p class="wu-prob-claim">You ship pages, but no number moves. AI scores jump on every run, so your boss doesn&rsquo;t trust them.</p>
-                        <div class="t1-spark" aria-hidden="true">
-                            <small>Visibility score &middot; same prompt, 6 runs &middot; example</small>
-                            <svg viewBox="0 0 260 64" preserveAspectRatio="none"><polyline points="8,40 55,14 102,50 149,22 196,46 252,18"/><circle cx="8" cy="40" r="3"/><circle cx="55" cy="14" r="3"/><circle cx="102" cy="50" r="3"/><circle cx="149" cy="22" r="3"/><circle cx="196" cy="46" r="3"/><circle cx="252" cy="18" r="3"/></svg>
+                        <span class="wu-prob-k">03 &middot; Each role asks its own questions</span>
+                        <p class="wu-prob-claim">A buying group says yes together. The champion, budget holder and tech decision maker each ask AI something different, and each needs its own answer.</p>
+                        <div class="t1-roles" aria-hidden="true">
+                            <div><em>Champion</em><span>Will my team use it?</span></div>
+                            <div><em>Budget holder</em><span>What does it cost per seat?</span></div>
+                            <div><em>Tech decision maker</em><span>Does it fit our stack?</span></div>
                         </div>
-                        <p class="t1-pstat"><b>23%</b> of marketing leaders feel sure they can measure AI search. <em>AirOps, Marketing Leaders Reality Index, 2026</em></p>
-                        <a class="t1-solved" href="#show">Solved by Track &rarr;</a>
-                        <p class="sr-only">Example: the same prompt, run six times, gives a visibility score that jumps up and down. Only 23% of marketing leaders feel sure they can measure AI search.</p>
+                        <p class="t1-pstat"><b>6 to 10</b> decision makers in a typical buying group for a complex B2B purchase. <em>Gartner, The New B2B Buying Journey</em></p>
+                        <a class="t1-solved" href="#story">Solved by Test &rarr;</a>
+                        <p class="sr-only">Example: the champion asks whether the team will use it, the budget holder asks the cost per seat, and the tech decision maker asks whether it fits the stack. Gartner puts a typical buying group for a complex B2B purchase at 6 to 10 decision makers.</p>
                     </div>
                 </div>
 
                 <!-- THE FUNNEL · one-pager row 2 and deck slide 4 -->
                 <div class="v3-funnel-row">
-                    <p class="v3-means">What this means <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></p>
-                    <h3 class="v3-funnel-h v3-fit" style="--fit:16.04">Buyers skip the top of your funnel.<br><span class="v3-accent">Your reports still start there.</span></h3>
+                    <p class="v3-means">Where buyers enter now <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></p>
+                    <h3 class="v3-funnel-h v3-fit" style="--fit:15.6">Your visitors arrive mid-funnel.<br><span class="v3-accent">Your reports still start at the top.</span></h3>
                     <div class="v3-funnels">
                         <figure class="v3-funnel">
                             <figcaption class="v3-funnel-k">You plan for</figcaption>
@@ -4500,7 +4504,7 @@ body { background-image: none; }
                 <div class="t1-fan t1-fan-out" aria-hidden="true"><i class="d1"></i><i class="d2"></i><i class="d3"></i></div>
                 <div class="t1-cards">
                     <article class="t1-card t1-c1">
-                        <div class="t1-card-hd"><span class="t1-start">Start here</span><b>Buyer-Question Gaps</b><span>Is the answer there?</span></div>
+                        <div class="t1-card-hd"><span class="t1-start">Start here</span><b>Buyer-Question Gaps</b><span>Find the questions your site misses</span></div>
                         <p>Every buyer question by role, and who answers it: you, a competitor or no one. It checks the follow-ups too. <a href="question-coverage.html">How it works &rarr;</a></p>
                         <div class="t1-mock t1-fu" aria-hidden="true">
                             <div class="a"><small>codedeploy.com &middot; 42 buyer questions</small>Who answers each one</div>
@@ -4514,7 +4518,7 @@ body { background-image: none; }
                         <p class="sr-only">Example: codedeploy.com has 42 buyer questions. A competitor answers what it costs per seat, no one answers whether it rolls back on failure, and CodeDeploy answers whether it works with GitHub Actions.</p>
                     </article>
                     <article class="t1-card t1-c2">
-                        <div class="t1-card-hd"><span class="t1-start">Then optimize</span><b>Workflows</b><span>Write the missing answer</span></div>
+                        <div class="t1-card-hd"><span class="t1-start">Then optimize</span><b>Workflows</b><span>Generate content for missing answers</span></div>
                         <p>Workflows draft each answer from your facts. Update a weak spot once, and every page gets it. <a href="workflows.html">How it works &rarr;</a></p>
                         <div class="t1-mock t1-fu" aria-hidden="true">
                             <div class="a"><small>codedeploy.com &middot; 3 gaps</small>Draft answers from your facts</div>
@@ -4528,7 +4532,7 @@ body { background-image: none; }
                         <p class="sr-only">Example: a workflow drafts the per-seat price for the pricing page and the rollback answer for the docs. One change adds the SOC 2 audit date to the trust page, and the 10 pages that mention security link to it.</p>
                     </article>
                     <article class="t1-card t1-c3">
-                        <div class="t1-card-hd"><span class="t1-start">Then test</span><b>Page &amp; Content Tests</b><span>Does the answer work?</span></div>
+                        <div class="t1-card-hd"><span class="t1-start">Then test</span><b>Page &amp; Content Tests</b><span>Test the content with personas</span></div>
                         <p>Each buyer role reads the new page and lists what it still doubts. <a href="committee-simulation.html">How it works &rarr;</a></p>
                         <div class="t1-mock t1-fu" aria-hidden="true">
                             <div class="a"><small>codedeploy.com/trust &middot; 5 roles</small>&ldquo;SOC 2 Type II, audited March 2026.&rdquo;</div>
@@ -4546,11 +4550,11 @@ body { background-image: none; }
                 <div class="t1-result">
                     <span class="section-eyebrow" style="justify-content:center">Then track</span>
                     <h2 class="h2">Your pages answer.<br><span class="v3-accent">You have the number.</span></h2>
-                    <p class="t1-sub">Gaps closed when pages go live. AI accuracy by week 4. Impressions by week 8.</p>
+                    <p class="t1-sub">Gaps closed when pages go live. AI accuracy and impressions by week 4.</p>
                     <div class="t1-rtiles" aria-label="Example results">
                         <div><span class="wk">Pages live</span><b>43% <span class="up">&rarr; 60%</span></b><span>Coverage of your buyer questions</span></div>
                         <div><span class="wk">Week 4</span><b>10 <span class="up">&rarr; 20</span> of 36</b><span>AI accuracy on branded questions</span></div>
-                        <div><span class="wk">Week 8</span><b>0 <span class="up">&rarr; 410</span></b><span>Google impressions on new pages</span></div>
+                        <div><span class="wk">Week 4</span><b>0 <span class="up">&rarr; 410</span></b><span>Google impressions on new pages</span></div>
                     </div>
                     <p class="t1-note">Example</p>
                     <p class="t1-loop"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Next month: the next question set, same loop.</p>
@@ -5146,12 +5150,12 @@ body { background-image: none; }
                     <p class="sr-only">Week 4, tracked: on the 4 questions we updated, AI got our facts right in 20 of 36 answers, up from 10, and cited our site 14 times, up from 5. On the questions not updated yet, it went from 11 to 12.</p>
                 </li>
                 <li>
-                    <div class="vp2-hd"><span class="vp2-wk">Week 8</span><span class="vp2-t">Tracked</span></div>
+                    <div class="vp2-hd"><span class="vp2-wk">Week 4</span><span class="vp2-t">Tracked</span></div>
                     <b class="vp2-n">135</b>
                     <span class="vp2-l">Google views on 3 new pages</span>
                     <div class="vp2-cols" aria-hidden="true"><i style="--h:100%"></i><i style="--h:77%"></i><i style="--h:41%"></i></div>
                     <span class="vp2-c">Next: AI citations.</span>
-                    <p class="sr-only">Week 8, tracked: our 3 new category pages showed up in Google searches 135 times. We are watching for AI citations.</p>
+                    <p class="sr-only">Week 4, tracked: our 3 new category pages showed up in Google searches 135 times. We are watching for AI citations.</p>
                 </li>
             </ol>
             <p class="v3-cap">Example numbers. We never claim a dollar value or that WhyUser alone caused a change. <a href="roi.html">ROI guide &rarr;</a></p>

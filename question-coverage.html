@@ -3552,6 +3552,9 @@ body { background-image: none; }
 .t1-thread .nx{background:rgba(248,113,113,.07);border:1px solid rgba(248,113,113,.22);color:#f4f4f5;font-weight:500}
 .t1-thread .nx em{color:#fca5a5;background:rgba(248,113,113,.16)}
 .t1-thread .nx::before{border-color:#f87171}
+.t1-roles{display:grid;gap:.4rem}
+.t1-roles div{display:flex;align-items:center;gap:.6rem;font-size:.8125rem;padding:.45rem .65rem;border-radius:9px;border:1px solid rgba(255,255,255,.08);background:rgba(255,255,255,.06);color:rgba(255,255,255,.85)}
+.t1-roles em{font-style:normal;font-size:11.5px;font-weight:700;padding:.08rem .5rem;border-radius:999px;white-space:nowrap;color:#93c5fd;background:rgba(147,197,253,.14)}
 .t1-assure{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.5rem;margin:1.1rem 0 0;padding:0;font-size:.875rem;color:var(--mute)}
 .t1-assure li{list-style:none;display:inline-flex;align-items:center;gap:.45rem}
 .t1-assure i{color:var(--signal-green);font-size:.8rem}
@@ -4097,7 +4100,7 @@ body { background-image: none; }
                     <p class="sr-only">You wrote about AI-powered deploys and your vision. Buyers asked whether they can pay monthly and how to pitch it to their VP. 82% of buyers buy from the vendor they favored before talking to sales.</p>
                 </div>
                 <div class="wu-prob-card t1-pc">
-                    <span class="wu-prob-k">02 &middot; The next question goes to a competitor</span>
+                    <span class="wu-prob-k">02 &middot; Buyers ask AI in turns, not once</span>
                     <p class="wu-prob-claim">Your page answers the first question. Buyers ask the next one, a competitor&rsquo;s page answers it, and AI quotes the competitor.</p>
                     <div class="t1-thread" aria-hidden="true">
                         <div class="ok"><span>Works with GitHub Actions?</span><em>Your site</em></div>
@@ -4109,15 +4112,16 @@ body { background-image: none; }
                     <p class="sr-only">Example: your site answers whether it works with GitHub Actions. Competitor A answers which runners, and Competitor B answers whether it rolls back on failure. Across 7 sites, competitors' own pages answered 58 of 82 open buyer questions.</p>
                 </div>
                 <div class="wu-prob-card t1-pc">
-                    <span class="wu-prob-k">03 &middot; You can&rsquo;t prove what changed</span>
-                    <p class="wu-prob-claim">You ship pages, but no number moves. AI scores jump on every run, so your boss doesn&rsquo;t trust them.</p>
-                    <div class="t1-spark" aria-hidden="true">
-                        <small>Visibility score &middot; same prompt, 6 runs &middot; example</small>
-                        <svg viewBox="0 0 260 64" preserveAspectRatio="none"><polyline points="8,40 55,14 102,50 149,22 196,46 252,18"/><circle cx="8" cy="40" r="3"/><circle cx="55" cy="14" r="3"/><circle cx="102" cy="50" r="3"/><circle cx="149" cy="22" r="3"/><circle cx="196" cy="46" r="3"/><circle cx="252" cy="18" r="3"/></svg>
+                    <span class="wu-prob-k">03 &middot; Each role asks its own questions</span>
+                    <p class="wu-prob-claim">A buying group says yes together. The champion, budget holder and tech decision maker each ask AI something different, and each needs its own answer.</p>
+                    <div class="t1-roles" aria-hidden="true">
+                        <div><em>Champion</em><span>Will my team use it?</span></div>
+                        <div><em>Budget holder</em><span>What does it cost per seat?</span></div>
+                        <div><em>Tech decision maker</em><span>Does it fit our stack?</span></div>
                     </div>
-                    <p class="t1-pstat"><b>23%</b> of marketing leaders feel sure they can measure AI search. <em>AirOps, Marketing Leaders Reality Index, 2026</em></p>
-                    <a class="t1-solved" href="#kinds">Solved by Track &rarr;</a>
-                    <p class="sr-only">Example: the same prompt, run six times, gives a visibility score that jumps up and down. Only 23% of marketing leaders feel sure they can measure AI search.</p>
+                    <p class="t1-pstat"><b>6 to 10</b> decision makers in a typical buying group for a complex B2B purchase. <em>Gartner, The New B2B Buying Journey</em></p>
+                    <a class="t1-solved" href="committee-simulation.html">Solved by Test &rarr;</a>
+                    <p class="sr-only">Example: the champion asks whether the team will use it, the budget holder asks the cost per seat, and the tech decision maker asks whether it fits the stack. Gartner puts a typical buying group for a complex B2B purchase at 6 to 10 decision makers.</p>
                 </div>
             </div>
             </div>

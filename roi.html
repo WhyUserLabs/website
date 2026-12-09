@@ -4409,8 +4409,8 @@ body {
     <div class="setup-row">
       <div class="setup-k">Plan</div>
       <div class="seg" id="seg-plan">
-        <button type="button" class="seg-btn" data-plan="standard">Standard &middot; $12k/yr</button>
-        <button type="button" class="seg-btn active" data-plan="scale">Scale &middot; $24k/yr</button>
+        <button type="button" class="seg-btn" data-plan="standard">Standard &middot; $11,988/yr</button>
+        <button type="button" class="seg-btn active" data-plan="scale">Pro &middot; $23,988/yr</button>
         <button type="button" class="seg-btn" data-plan="enterprise">Enterprise</button>
         <div class="input-wrap input-wrap-dollar seg-price hidden" id="f-custom-price">
           <label class="sr-only" for="in-price">Annual price</label>
@@ -4649,7 +4649,7 @@ body {
   var roiStr = function (r) { return (r >= 10 ? Math.floor(r) : Math.floor(r * 10) / 10).toLocaleString('en-US', { minimumFractionDigits: r >= 10 ? 0 : 1 }) + '×'; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
 
-  var PLANS = { standard: { name: 'Standard', annual: 12000 }, scale: { name: 'Scale', annual: 24000 } };
+  var PLANS = { standard: { name: 'Standard', annual: 11988 }, scale: { name: 'Pro', annual: 23988 } };
   var PERIODS = { month: { m: 1, word: 'month', short: 'mo' }, quarter: { m: 3, word: 'quarter', short: 'qtr' }, year: { m: 12, word: 'year', short: 'yr' } };
   var ORDER = ['bag', 'ads'];
   var NAMES = { bag: 'Buyer Questions for AI Visibility', ads: 'Ad Funnel Test' };

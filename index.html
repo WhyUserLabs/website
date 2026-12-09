@@ -102,7 +102,7 @@
         "Competitor content gap analysis",
         "AI follow-up questions",
         "AI visibility for B2B SaaS",
-        "AI accuracy on questions that name a vendor",
+        "AI accuracy on branded questions",
         "Page testing by buyer role",
         "Answer engine optimization for B2B SaaS"
       ]
@@ -141,7 +141,7 @@
         "Content changes: answers drafted from your facts and placed on the right page",
         "Update once: one change to a weak spot that shows up on many pages",
         "Page tests: each buyer role reads the page and lists what it still doubts",
-        "AI accuracy tracking: how often AI assistants get your facts right on questions that name you, updated vs not yet updated",
+        "AI Tracking: how often AI assistants get your facts right on branded questions, updated vs not yet updated",
         "Workflows & MCP: run WhyUser from Claude, Cursor or Codex",
         "Integrations: Search Console, Gong, Chorus and HubSpot in; changes out to Claude, Cursor or Codex, and a daily Slack digest",
         "Ad Funnel Test: LinkedIn and Google ads from feed to landing page; who clicks, who stays, who leaves"
@@ -163,11 +163,11 @@
           "@id": "https://whyuser.com/#offer-standard",
           "name": "Standard",
           "category": "SaaS",
-          "price": "1000",
+          "price": "999",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "1000",
+            "price": "999",
             "priceCurrency": "USD",
             "referenceQuantity": {
               "@type": "QuantitativeValue",
@@ -180,18 +180,18 @@
           },
           "availability": "https://schema.org/InStock",
           "url": "https://whyuser.com/pricing.html",
-          "description": "$1,000 per month on an annual contract with 200 credits per month ($5 per credit). Buyer-Question Gaps and Buyer Intelligence (4 runs per month each), Page & Content Tests, Workflows with Update Once, and Buyer Personas & Committees."
+          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). Buyer-Question Gaps and Buyer Context (4 runs per month each), Buyer Questions, Page & Content Tests, Page & Content Optimizations, Buyer Personas & Committees, and AI Tracking."
         },
         {
           "@type": "Offer",
-          "@id": "https://whyuser.com/#offer-standard-plus",
-          "name": "Standard Plus",
+          "@id": "https://whyuser.com/#offer-pro",
+          "name": "Pro",
           "category": "SaaS",
-          "price": "2000",
+          "price": "1999",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "UnitPriceSpecification",
-            "price": "2000",
+            "price": "1999",
             "priceCurrency": "USD",
             "referenceQuantity": {
               "@type": "QuantitativeValue",
@@ -204,7 +204,7 @@
           },
           "availability": "https://schema.org/InStock",
           "url": "https://whyuser.com/pricing.html",
-          "description": "$2,000 per month on an annual contract with 400 credits per month. Everything in Standard, plus Buyer-Question Gaps Plus, AI Follow-ups, AI accuracy tracking, Audience Discovery, Ad Funnel Tests and Email Sequence Tests."
+          "description": "$1,999 per month on an annual contract with 400 credits per month. Everything in Standard, plus Buyer-Question Gaps Plus, AI Follow-ups, Audience Discovery, Ad Funnel Tests and Email Sequence Tests."
         }
       ],
       "keywords": "buyer question gap analysis, competitor content gap analysis, buyer questions for AEO, AI visibility, question coverage, AI follow-up questions, page testing by buyer role",
@@ -378,7 +378,7 @@
           "name": "We already use an AEO tool.",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Keep it. Load the questions that name you as its prompts. It runs the checks, and WhyUser tells you what to change."
+            "text": "Keep it. Load the branded questions as its prompts. It runs the checks, and WhyUser tells you what to change."
           }
         },
         {
@@ -402,7 +402,7 @@
           "name": "Will this raise our AI citations?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On questions that name you, likely: AI reads your own pages first. We show it on updated vs not yet updated questions by week 4. On questions that name no vendor, no one can promise it. We track it with you."
+            "text": "On branded questions, likely: AI reads your own pages first. We show it on updated vs not yet updated questions by week 4. On questions that name no vendor, no one can promise it. We track it with you."
           }
         },
         {
@@ -442,7 +442,7 @@
           "name": "What does it cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The gap list is free: the top 10 questions a competitor answers and you don’t, for one product. Plans start at $1,000 a month on an annual contract. Pricing · ROI calculator."
+            "text": "The gap list is free: the top 10 questions a competitor answers and you don’t, for one product. Plans start at $999 a month on an annual contract. Pricing · ROI calculator."
           }
         }
       ]
@@ -3716,6 +3716,8 @@ body { background-image: none; }
 .t1-loop b{color:var(--ink);font-weight:600}
 .t1-loop i{color:var(--brand);margin-right:.4rem}
 .t1-note{font-size:12.5px;color:var(--faint);margin:.6rem 0 0}
+.t1-loop{display:inline-flex;align-items:center;gap:.45rem;margin:1rem auto 0;padding:.4rem .85rem;border:1px dashed color-mix(in srgb,var(--brand) 45%,var(--rule));border-radius:999px;font-size:.8125rem;color:var(--mute)}
+.t1-loop i{color:var(--brand);font-size:12px}
 .t1-proof{display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));margin-bottom:2.5rem}
 .t1-proof div{border-top:2px solid var(--brand);padding-top:.85rem}
 .t1-proof b{display:block;font-family:'Fraunces',Georgia,serif;font-size:2.75rem;font-weight:600;letter-spacing:-.04em;line-height:1;color:var(--ink);margin-bottom:.4rem}
@@ -4484,7 +4486,7 @@ body { background-image: none; }
         </div>
     </section>
 
-    <!-- PLATFORM · tree (23 Nov 2026): one platform, three products, one number.
+    <!-- PLATFORM · tree (23 Nov 2026; Then track + loop 8 Dec 2026): one platform, three products, tracked number.
          Question Coverage is the front door; Page &amp; Content Tests test the page;
          Audience Discovery finds who it reaches (24 Nov 2026). -->
     <section id="platform" class="section-rule">
@@ -4493,7 +4495,7 @@ body { background-image: none; }
                 <div class="t1-root">
                     <span class="section-eyebrow" style="justify-content:center">WhyUser platform</span>
                     <h2 class="h2">From buyer question<br><span class="v3-accent">to answer on your pages.</span></h2>
-                    <p class="t1-sub">Find missing answers. Optimize them. Test them for every role.</p>
+                    <p class="t1-sub">Find missing answers. Optimize them. Test them for every role. Track what changes.</p>
                 </div>
                 <div class="t1-fan t1-fan-out" aria-hidden="true"><i class="d1"></i><i class="d2"></i><i class="d3"></i></div>
                 <div class="t1-cards">
@@ -4542,15 +4544,16 @@ body { background-image: none; }
                 </div>
                 <div class="t1-fan t1-fan-in" aria-hidden="true"><i class="d1"></i><i class="d2"></i><i class="d3"></i></div>
                 <div class="t1-result">
-                    <span class="section-eyebrow" style="justify-content:center">Result</span>
+                    <span class="section-eyebrow" style="justify-content:center">Then track</span>
                     <h2 class="h2">Your pages answer.<br><span class="v3-accent">You have the number.</span></h2>
-                    <p class="t1-sub">Gaps closed by week 2. AI accuracy by week 4.</p>
+                    <p class="t1-sub">Gaps closed when pages go live. AI accuracy by week 4. Impressions by week 8.</p>
                     <div class="t1-rtiles" aria-label="Example results">
-                        <div><span class="wk">Week 2</span><b>43% <span class="up">&rarr; 60%</span></b><span>Coverage</span></div>
-                        <div><span class="wk">Week 2</span><b>7 gaps, 5 details</b><span>Closed and added</span></div>
-                        <div><span class="wk">Week 4</span><b>10 <span class="up">&rarr; 20</span> of 36</b><span>AI gets your facts right</span></div>
+                        <div><span class="wk">Pages live</span><b>43% <span class="up">&rarr; 60%</span></b><span>Coverage of your buyer questions</span></div>
+                        <div><span class="wk">Week 4</span><b>10 <span class="up">&rarr; 20</span> of 36</b><span>AI accuracy on branded questions</span></div>
+                        <div><span class="wk">Week 8</span><b>0 <span class="up">&rarr; 410</span></b><span>Google impressions on new pages</span></div>
                     </div>
                     <p class="t1-note">Example</p>
+                    <p class="t1-loop"><i class="fa-solid fa-rotate-right" aria-hidden="true"></i> Next month: the next question set, same loop.</p>
                     <div class="hero-ctas" style="justify-content:center;margin:1.25rem 0 0">
                         <a href="#access" class="btn btn-primary btn-lg">Get your top 10 gaps <i class="fa-solid fa-arrow-right" style="font-size:12.5px"></i></a>
                         <a href="reports/buyer-questions-whyuser-sample.html" class="btn btn-ghost btn-lg">See a sample</a>
@@ -5295,7 +5298,7 @@ body { background-image: none; }
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">We already use an AEO tool.<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">Keep it. Load the questions that name you as its prompts. It runs the checks, and WhyUser tells you what to change.</p>
+                    <p class="wu-faq-a">Keep it. Load the branded questions as its prompts. It runs the checks, and WhyUser tells you what to change.</p>
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">How is Question Coverage different from a page test?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
@@ -5307,7 +5310,7 @@ body { background-image: none; }
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">Will this raise our AI citations?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">On questions that name you, likely: AI reads your own pages first. We show it on updated vs not yet updated questions by week 4. On questions that name no vendor, no one can promise it. We track it with you.</p>
+                    <p class="wu-faq-a">On branded questions, likely: AI reads your own pages first. We show it on updated vs not yet updated questions by week 4. On questions that name no vendor, no one can promise it. We track it with you.</p>
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">Can&rsquo;t I just ask ChatGPT?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
@@ -5327,7 +5330,7 @@ body { background-image: none; }
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">What does it cost?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">The gap list is free: the top 10 questions a competitor answers and you don&rsquo;t, for one product. Plans start at $1,000 a month on an annual contract. <a href="pricing.html">Pricing</a> &middot; <a href="roi.html">ROI calculator</a>.</p>
+                    <p class="wu-faq-a">The gap list is free: the top 10 questions a competitor answers and you don&rsquo;t, for one product. Plans start at $999 a month on an annual contract. <a href="pricing.html">Pricing</a> &middot; <a href="roi.html">ROI calculator</a>.</p>
                 </details>
             </div>
             <p class="wu-faq-foot">More on data, accuracy and what we will not do &mdash; <a href="faq.html">the full FAQ</a>.</p>

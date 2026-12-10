@@ -48,7 +48,7 @@
     <meta name="twitter:image:alt" content="WhyUser: see which buyer questions your competitors answer and you don&#39;t.">
 
     <meta property="article:published_time" content="2026-11-06T00:00:00+00:00">
-    <meta property="article:modified_time" content="2026-11-23T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-10T00:00:00+00:00">
     <!-- AI crawler access is declared in /robots.txt. GPTBot, ClaudeBot, PerplexityBot and Google-Extended are robots.txt user-agent tokens, not meta names. -->
 
     <link rel="icon" href="favicon.ico?v=3" sizes="any">
@@ -81,7 +81,7 @@
         "@id": "https://whyuser.com/#organization"
       },
       "datePublished": "2026-11-06",
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-10",
       "inLanguage": "en",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -124,7 +124,7 @@
           "name": "Where do the questions come from?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "From before buyers talk to you: Search Console, AEO prompts, market research, competitor reviews and trends. And from after: sales calls and your CRM. Each question is labeled Asked, Searched, Public or Simulated, with its source and date."
+            "text": "From before buyers talk to you: Search Console, AEO prompts, market research, competitor reviews and trends. And from after: sales calls and your CRM. Each question is labeled Asked, Searched, Checklist or Compiled, with its source and date."
           }
         },
         {
@@ -140,7 +140,7 @@
           "name": "What happens after the first answer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Personas keep asking AI, for up to 5 turns. WhyUser checks your site at every turn."
+            "text": "On Pro and Enterprise, personas keep asking AI, for up to 5 turns. WhyUser checks your site at every turn."
           }
         },
         {
@@ -148,7 +148,7 @@
           "name": "Are the follow-ups real?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The AI answers are real. The persona questions are simulated and labeled, until a buyer asks one."
+            "text": "The AI answers are real. The follow-up questions are written by WhyUser personas and marked as ours."
           }
         },
         {
@@ -156,7 +156,7 @@
           "name": "Will this raise our AI citations?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "On branded questions, likely: AI reads your own pages first. We show it on updated vs not yet updated questions by week 4. On questions that name no vendor, no one can promise it. We track it with you."
+            "text": "On branded questions, likely: AI reads your own pages first. We show it before and after your fixes, by week 4. On questions that name no vendor, no one can promise it. We track it with you."
           }
         },
         {
@@ -192,7 +192,7 @@
           }
         }
       ],
-      "dateModified": "2026-11-23",
+      "dateModified": "2026-12-10",
       "inLanguage": "en"
     },
     {
@@ -3824,7 +3824,7 @@ body { background-image: none; }
                                 <span class="nav-dd-ico"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
                                 <span>
                                     <span class="nav-dd-name">Accuracy</span>
-                                    <span class="nav-dd-desc">473 sealed claims, 84% accurate. Graded by you.</span>
+                                    <span class="nav-dd-desc">473 sealed claims. 84% of those graded held up.</span>
                                 </span>
                             </a>
                             <a href="casestudy-ngrok.html" class="nav-dd-item" role="menuitem">
@@ -4160,17 +4160,17 @@ body { background-image: none; }
                         <rect class="pill" x="20" y="308" width="160" height="24" rx="12"/><text class="pt" x="100" y="324">AEO Prompts</text>
                         <rect class="pill" x="20" y="338" width="160" height="24" rx="12"/><text class="pt" x="100" y="354">Checklists</text>
                         <path class="ln" d="M90 248V214" marker-end="url(#t1a)"/>
-                        <rect class="box" x="208" y="248" width="124" height="56" rx="10"/><text class="bt" x="270" y="272">Committee</text><text class="bt" x="270" y="289">Simulations</text>
+                        <rect class="box" x="208" y="248" width="124" height="56" rx="10"/><text class="bt" x="270" y="272">Page &amp;</text><text class="bt" x="270" y="289">Content Tests</text>
                         <path class="ln" d="M290 212V246" marker-end="url(#t1a)"/>
                         <path class="ln" d="M228 248V230H130V214" marker-end="url(#t1a)"/>
                     </svg>
                 </figure>
                 <div>
                     <ul class="hm-ev-labels">
-                        <li><span class="hm-ev-k">Asked</span><p><b>Your sales calls and CRM.</b> The buyer&rsquo;s own words, with the call and the date.</p></li>
-                        <li><span class="hm-ev-k">Searched</span><p><b>Your Search Console &amp; SEO keywords.</b> What buyers type into Google, plus questions generated from your SEO keywords.</p></li>
-                        <li><span class="hm-ev-k">Public</span><p><b>Market research, competitor reviews and trends.</b> What buyers ask in the open, counted, never republished.</p></li>
-                        <li><span class="hm-ev-k sim">Simulated</span><p><b>Personas and committee simulations.</b> Labeled simulated until a real buyer asks it.</p></li>
+                        <li><span class="hm-ev-k">Asked</span><p><b>Your sales calls, CRM and public threads.</b> A real buyer&rsquo;s own words, with the source and the date.</p></li>
+                        <li><span class="hm-ev-k">Searched</span><p><b>Your Search Console.</b> What buyers type into Google, read-only.</p></li>
+                        <li><span class="hm-ev-k">Checklist</span><p><b>Fixed proof questions.</b> The 32 questions buyers check on every site, from pricing to security.</p></li>
+                        <li><span class="hm-ev-k sim">Compiled</span><p><b>Written by WhyUser from your calls, research or keywords.</b> Labeled with its source, never counted as asked.</p></li>
                     </ul>
                     <p class="hm-ev-aeo"><i class="fa-solid fa-plug" aria-hidden="true"></i> Already track prompts in an AEO tool? WhyUser loads them too, and sends your buyer questions back as prompts.</p>
                 </div>
@@ -4243,9 +4243,9 @@ body { background-image: none; }
                     <li class="t1-step">
                         <span class="t1-node" aria-hidden="true"><i class="fa-solid fa-users"></i></span>
                         <div>
-                            <span class="t1-step-k">04 &middot; Persona Simulations</span>
+                            <span class="t1-step-k">04 &middot; Page &amp; Content Tests</span>
                             <h3>Test staged pages before publishing</h3>
-                            <p>Run Persona Simulations on your staged content by buyer role and make any final fixes before going live.</p>
+                            <p>Run Page &amp; Content Tests on your staged content by buyer role and make any final fixes before going live.</p>
                         </div>
                     </li>
                     <li class="t1-step">
@@ -4262,13 +4262,13 @@ body { background-image: none; }
     </section>
 
     <!-- FOLLOW-UPS · multi-turn chat with AI (23 Nov 2026). A differentiator: AEO tools
-         track one prompt; WhyUser follows the path. AI answers are real; persona questions are simulated. -->
+         track one prompt; WhyUser follows the path. AI answers are real; follow-up questions are written by personas. -->
     <section id="turns" class="section-rule">
         <div class="wrap">
             <div class="section-head" style="max-width: 52rem">
                 <span class="section-eyebrow">Follow-ups</span>
                 <h2 class="h2 v3-fit" style="--fit:15.6">Buyers don&rsquo;t stop at one question.<br><span class="v3-accent">WhyUser doesn&rsquo;t either.</span></h2>
-                <p class="t1-sub">A persona asks AI, reads the answer and asks again, for 3 to 5 turns, and WhyUser checks your site at each turn. Your AEO tool tracks one prompt; WhyUser follows the whole path.</p>
+                <p class="t1-sub">On Pro and Enterprise, a persona asks AI, reads the answer and asks again, for 3 to 5 turns, and WhyUser checks your site at each turn. Your AEO tool tracks one prompt; WhyUser follows the whole path.</p>
             </div>
             <div class="t1-conv">
                 <div class="t1-conv-top">
@@ -4304,7 +4304,7 @@ body { background-image: none; }
                         <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
                         <span class="bar"><i class="after" style="width:87%"></i></span><b>13 of 15</b><span class="lbl">after changes</span>
                     </div>
-                    <p class="t1-note">AI answers are real. Persona questions are simulated.</p>
+                    <p class="t1-note">AI answers are real. Follow-up questions are written by WhyUser personas and marked as ours.</p>
                 </div>
             </div>
         </div>
@@ -4368,9 +4368,9 @@ body { background-image: none; }
                 <h2 class="h2">Check our work.</h2>
             </div>
             <div class="t1-proof">
-                <div><b>84%</b><span>of 473 findings held up when customers graded them.</span></div>
+                <div><b>84%</b><span>of graded findings held up, from 473 sealed.</span></div>
                 <div><b>58 of 82</b><span>open buyer questions on 7 sites had a competitor&rsquo;s answer.</span></div>
-                                <div><b>87.5%</b><span>of simulated gaps came up on 42 real sales calls.</span></div>
+                                <div><b>87.5%</b><span>of predicted proof needs confirmed on 42 real sales calls.</span></div>
             </div>
             <p class="t1-note"><a href="accuracy.html">How we measure &rarr;</a></p>
         </div>
@@ -4387,11 +4387,11 @@ body { background-image: none; }
                 <details class="wu-faq-item"><summary class="wu-faq-q">We already use an AEO tool.<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">Keep it. WhyUser loads its prompts, adds the questions your buyers really ask, and shows what to change. Then load the branded questions back into it as prompts.</p></details>
                 <details class="wu-faq-item"><summary class="wu-faq-q">How is Question Coverage different from a page test?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">Question Coverage asks if the answer is there; a page test asks if it works. Your page says SOC 2, so Coverage marks it answered, but a page test shows security still wants the audit date and the report.</p></details>
                 <details class="wu-faq-item"><summary class="wu-faq-q">How is this different from a content gap analysis in Ahrefs or Semrush?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">Ahrefs and Semrush show the keywords your competitors rank for. WhyUser shows the questions they answer on their pages, with the quote.</p></details>
-                <details class="wu-faq-item"><summary class="wu-faq-q">Where do the questions come from?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">From before buyers talk to you: Search Console, AEO prompts, market research, competitor reviews and trends. And from after: sales calls and your CRM. Each question is labeled Asked, Searched, Public or Simulated, with its source and date.</p></details>
+                <details class="wu-faq-item"><summary class="wu-faq-q">Where do the questions come from?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">From before buyers talk to you: Search Console, AEO prompts, market research, competitor reviews and trends. And from after: sales calls and your CRM. Each question is labeled Asked, Searched, Checklist or Compiled, with its source and date.</p></details>
                 <details class="wu-faq-item"><summary class="wu-faq-q">How does WhyUser know if my pages answer a question?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">It reads your pages and marks each question answered, partly answered or not answered, with the sentence from your page that answers it. It also shows which competitors&rsquo; pages answer it, with the quote, and one change.</p></details>
-                <details class="wu-faq-item"><summary class="wu-faq-q">What happens after the first answer?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">Personas keep asking AI, for up to 5 turns. WhyUser checks your site at every turn.</p></details>
-                <details class="wu-faq-item"><summary class="wu-faq-q">Are the follow-ups real?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">The AI answers are real. The persona questions are simulated and labeled, until a buyer asks one.</p></details>
-                <details class="wu-faq-item"><summary class="wu-faq-q">Will this raise our AI citations?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">On branded questions, likely: AI reads your own pages first. We show it on updated vs not yet updated questions by week 4. On questions that name no vendor, no one can promise it. We track it with you.</p></details>
+                <details class="wu-faq-item"><summary class="wu-faq-q">What happens after the first answer?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">On Pro and Enterprise, personas keep asking AI, for up to 5 turns. WhyUser checks your site at every turn.</p></details>
+                <details class="wu-faq-item"><summary class="wu-faq-q">Are the follow-ups real?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">The AI answers are real. The follow-up questions are written by WhyUser personas and marked as ours.</p></details>
+                <details class="wu-faq-item"><summary class="wu-faq-q">Will this raise our AI citations?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">On branded questions, likely: AI reads your own pages first. We show it before and after your fixes, by week 4. On questions that name no vendor, no one can promise it. We track it with you.</p></details>
                 <details class="wu-faq-item"><summary class="wu-faq-q">Can&rsquo;t I just ask ChatGPT?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">You&rsquo;ll get a list. Not what your pages miss, or who answers instead.</p></details>
                 <details class="wu-faq-item"><summary class="wu-faq-q">We have no one to write.<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">WhyUser drafts each answer from your facts. Your writer edits, and you approve.</p></details>
                 <details class="wu-faq-item"><summary class="wu-faq-q">Are quotes from my calls shared?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary><p class="wu-faq-a">No. Quotes from your calls stay in your workspace. Public quotes are counted, never republished.</p></details>
@@ -4553,7 +4553,7 @@ body { background-image: none; }
         <div class="footer-bottom">
             <span>&copy; 2026 WhyUser Inc. &middot; San Jose, CA</span>
             <span class="footer-legal"><a href="security.html">Security</a> &middot; <a href="contact.html">Contact</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a> &middot; <a href="dpa.html">DPA</a></span>
-            <span><a href="accuracy.html">473 claims graded, 84% accurate</a></span>
+            <span><a href="accuracy.html">84% of graded claims held up</a></span>
         </div>
     </div>
 </footer>

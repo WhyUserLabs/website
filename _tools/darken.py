@@ -20,7 +20,7 @@ import re, sys, glob, os, colorsys, collections
 
 ROOT = sys.argv[1]
 WRITE = '--write' in sys.argv
-PAGE = (0x0b, 0x0d, 0x12)          # dark page colour all contrast is measured against
+PAGE = (0x0f, 0x11, 0x16)          # dark page colour all contrast is measured against
 
 # ── colour maths ──────────────────────────────────────────────────────
 def parse_hex(h):
@@ -44,6 +44,33 @@ def contrast(a, b):
     la, lb = sorted((lum(a), lum(b)), reverse=True)
     return (la + 0.05) / (lb + 0.05)
 
+def apca_lc(txt, bg=None):
+    """APCA lightness contrast (absolute) of txt on bg. Dark-mode text aims for
+    Lc 60-90: above 90 halates, below 75 is too dim for reading."""
+    bg = bg or PAGE
+    def y(c):
+        r, g, b = [(v / 255) ** 2.4 for v in c]
+        v = 0.2126729 * r + 0.7151522 * g + 0.0721750 * b
+        return v if v > 0.022 else v + (0.022 - v) ** 1.414
+    yt, yb = y(txt), y(bg)
+    if yb > yt:
+        sapc = (yb ** 0.56 - yt ** 0.57) * 1.14
+        return 0 if sapc < 0.1 else (sapc - 0.027) * 100
+    sapc = (yb ** 0.65 - yt ** 0.62) * 1.14
+    return 0 if sapc > -0.1 else -(sapc + 0.027) * 100
+
+# Dark text ladder (Dec 2026). Every grey text colour lands on one of three
+# tones, so a page never mixes a dozen greys:
+#   TITLE  #dfe3ea  Lc ~89  headings, bold, emphasis (stays under the Lc 90 halation ceiling)
+#   BODY   #d1d6df  Lc ~81  paragraphs, lists, answers
+#   SECOND #b0b6c4  Lc ~62  captions, labels, meta (14px and up)
+TEXT_TONES = ((85, '#dfe3ea'), (70, '#d1d6df'), (0, '#b0b6c4'))
+
+def snap_text(rgb):
+    lc = apca_lc(rgb)
+    for floor, tone in TEXT_TONES:
+        if lc >= floor: return tone
+
 def hls(rgb):
     return colorsys.rgb_to_hls(*(c / 255 for c in rgb))
 
@@ -59,7 +86,7 @@ def map_text(rgb):
     h, l, s = hls(rgb)
     if neutral(rgb):
         if l >= 0.55: return None                     # already light: sits on a dark element
-        return to_hex(from_hls(h, 1 - l * 0.82, 0.05, gray=True))
+        return snap_text(from_hls(h, 1 - l * 0.82, 0.05, gray=True))
     if contrast(rgb, PAGE) >= 5.2: return None
     if l > 0.8:                                       # pale tint used as text: leave
         return None
@@ -72,7 +99,7 @@ def map_bg(rgb):
     h, l, s = hls(rgb)
     if l < 0.78: return None                          # mid/dark fills (buttons, bars, bands) stay
     if not neutral(rgb) and s > 0.25 and l < 0.86: return None   # saturated mid tones stay
-    nl = 0.07 + (1 - l) * 1.6
+    nl = 0.085 + (1 - l) * 1.6
     ns = 0.06 if neutral(rgb) else min(s, 0.45)
     return to_hex(from_hls(h, min(nl, 0.32), ns, gray=neutral(rgb)))
 
@@ -130,16 +157,18 @@ ROLE_FN = {'t': cobalt_role(map_text), 'b': cobalt_role(map_bg, fill=True),
 
 # ── curated core palette (only for tokens declared on :root / html / body) ──
 CORE = {
-    'paper': '#0b0d12', 'paper-cool': '#10131a', 'paper-warm': '#171b24', 'paper-light': '#12151d',
-    'surface': '#13161e', 'card': '#13161e',
-    'ink': '#f2f4f8', 'ink-soft': '#e3e7ee', 'ink-muted': '#d1d6df', 'ink-faint': '#9ca3b4',
-    'mute': '#b0b6c4', 'dim': '#9ca3b4', 'faint': '#7d8496', 'quote-ink': '#d1d6df',
+    # Dec 2026: page lifted off near-black; text on the three-tone ladder (see TEXT_TONES)
+    'paper': '#0f1116', 'paper-cool': '#13161d', 'paper-warm': '#1b1f28', 'paper-light': '#161921',
+    'surface': '#171a22', 'card': '#171a22',
+    'ink': '#dfe3ea', 'ink-soft': '#d1d6df', 'ink-muted': '#d1d6df', 'ink-faint': '#b0b6c4',
+    'mute': '#d1d6df', 'dim': '#b0b6c4', 'faint': '#b0b6c4', 'quote-ink': '#d1d6df',
     'rule': 'rgba(255,255,255,.10)', 'rule-strong': 'rgba(255,255,255,.16)', 'rule-bold': 'rgba(255,255,255,.24)',
     'line': 'rgba(255,255,255,.10)', 'line-soft': 'rgba(255,255,255,.06)',
-    'brand': '#8aa8ff', 'brand-soft': 'rgba(61,107,224,.22)', 'lp-brand': '#8aa8ff',
-    'frame': '#12151d', 'frame-surface': '#191d27', 'frame-elevated': '#212632',
+    # brand as TEXT is a step lighter (Lc ~65); filled buttons keep #8aa8ff (brand-fill)
+    'brand': '#a0b8ff', 'brand-soft': 'rgba(61,107,224,.22)', 'lp-brand': '#a0b8ff',
+    'frame': '#161921', 'frame-surface': '#1d212b', 'frame-elevated': '#252a36',
     'frame-rule': 'rgba(255,255,255,.09)', 'frame-rule-strong': 'rgba(255,255,255,.18)',
-    'frame-text': '#f5f7fb', 'frame-mute': '#a7aebd', 'frame-dim': '#7f8798',
+    'frame-text': '#dfe3ea', 'frame-mute': '#b0b6c4', 'frame-dim': '#b0b6c4',
     'signal-green': '#34d399', 'signal-green-bright': '#34d399', 'signal-red': '#f87171',
     'signal-red-bright': '#fb7185', 'signal-amber': '#fbbf24', 'signal-amber-bright': '#fbbf24',
     # signal-blue is teal in dark, so charts do not blur with the cobalt brand
@@ -431,7 +460,8 @@ def targets():
         if os.path.basename(p) in ('dark-theme.css',): continue
         yield p
     for p in sorted(glob.glob(ROOT + '/**/*.html', recursive=True)):
-        if '/reports/' in p or '/.git/' in p: continue
+        rel = os.path.relpath(p, ROOT)
+        if '/reports/' in p or '/.git/' in p or rel.split(os.sep)[0] in ('_tools', '_drafts', 'Claude outputs'): continue
         s = open(p, encoding='utf-8').read()
         if 'http-equiv="refresh"' in s and len(s) < 3000: continue
         yield p
@@ -452,7 +482,7 @@ for p in targets():
 # ── rebuild dark-theme.css from every --dk-* token the site references ──
 FIXED = {'ink-hover': '#dbe3ff', 'brand-hover': '#a9c1ff', 'brand-fill': '#8aa8ff',
          'ov': '255, 255, 255', 'ovs': '255 255 255', 'on-ink': '#0b0d12',
-         'on-brand': '#0b0d12', 'band': '#12151d'}   # light cobalt fills, dark text (8.5:1)
+         'on-brand': '#0b0d12', 'band': '#161921'}   # light cobalt fills, dark text (8.5:1)
 def value_for(name):
     if name in FIXED: return FIXED[name]
     if name in CORE: return CORE[name]

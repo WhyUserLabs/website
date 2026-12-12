@@ -46,42 +46,42 @@
     --dk-ovs: 255 255 255;
     --dk-on-ink: #0b0d12;
     --dk-on-brand: #0b0d12;
-    --dk-band: #12151d;
+    --dk-band: #161921;
     --dk-ink-hover: #dbe3ff;
     --dk-brand-hover: #a9c1ff;
     --dk-brand-fill: #8aa8ff;
 
     /* core palette, hand-picked */
     --dk-amber: #fbbf24;
-    --dk-brand: #8aa8ff;
+    --dk-brand: #a0b8ff;
     --dk-brand-soft: rgba(61,107,224,.22);
-    --dk-card: #13161e;
-    --dk-dim: #9ca3b4;
+    --dk-card: #171a22;
+    --dk-dim: #b0b6c4;
     --dk-emerald: #34d399;
-    --dk-faint: #7d8496;
-    --dk-frame: #12151d;
-    --dk-frame-dim: #7f8798;
-    --dk-frame-elevated: #212632;
-    --dk-frame-mute: #a7aebd;
+    --dk-faint: #b0b6c4;
+    --dk-frame: #161921;
+    --dk-frame-dim: #b0b6c4;
+    --dk-frame-elevated: #252a36;
+    --dk-frame-mute: #b0b6c4;
     --dk-frame-rule: rgba(255,255,255,.09);
     --dk-frame-rule-strong: rgba(255,255,255,.18);
-    --dk-frame-surface: #191d27;
-    --dk-frame-text: #f5f7fb;
+    --dk-frame-surface: #1d212b;
+    --dk-frame-text: #dfe3ea;
     --dk-gold: #fbbf24;
     --dk-green: #34d399;
     --dk-green-b: #34d399;
-    --dk-ink: #f2f4f8;
-    --dk-ink-faint: #9ca3b4;
+    --dk-ink: #dfe3ea;
+    --dk-ink-faint: #b0b6c4;
     --dk-ink-muted: #d1d6df;
-    --dk-ink-soft: #e3e7ee;
+    --dk-ink-soft: #d1d6df;
     --dk-line: rgba(255,255,255,.10);
     --dk-line-soft: rgba(255,255,255,.06);
-    --dk-lp-brand: #8aa8ff;
-    --dk-mute: #b0b6c4;
-    --dk-paper: #0b0d12;
-    --dk-paper-cool: #10131a;
-    --dk-paper-light: #12151d;
-    --dk-paper-warm: #171b24;
+    --dk-lp-brand: #a0b8ff;
+    --dk-mute: #d1d6df;
+    --dk-paper: #0f1116;
+    --dk-paper-cool: #13161d;
+    --dk-paper-light: #161921;
+    --dk-paper-warm: #1b1f28;
     --dk-quote-ink: #d1d6df;
     --dk-red: #f87171;
     --dk-rule: rgba(255,255,255,.10);
@@ -94,32 +94,27 @@
     --dk-signal-green-bright: #34d399;
     --dk-signal-red: #f87171;
     --dk-signal-red-bright: #fb7185;
-    --dk-surface: #13161e;
+    --dk-surface: #171a22;
 
     /* derived: one per original colour and role */
     --dk-a-047857: #0c9871;
     --dk-a-059669: #0c996d;
-    --dk-a-0a0a0c: #f6f6f6;
+    --dk-a-0a0a0c: #dfe3ea;
     --dk-a-0d9488: #0e9d91;
     --dk-a-0e7490: #1292b5;
     --dk-a-2563eb: #5484ef;
-    --dk-a-32632d: #4b9443;
-    --dk-a-4f46e5: #5881e8;
-    --dk-a-5f4a8c: #7385b5;
+    --dk-a-4f46e5: #6187e9;
     --dk-a-64748b: #79899f;
-    --dk-a-668e60: #6a9464;
-    --dk-a-6d28d9: #5c82e2;
+    --dk-a-6d28d9: #6589e4;
     --dk-a-6d47d9: #6084de;
     --dk-a-6d47d952: rgba(96,132,222,0.32);
     --dk-a-7c3aed: #5682f0;
     --dk-a-8b7cf6: #7c9ff6;
     --dk-a-9c4f2c: #cb6f45;
-    --dk-a-9d3535: #cd6b6b;
     --dk-a-a78bfa: #8baafa;
     --dk-a-b45309: #d56611;
     --dk-a-be123c: #ee4871;
     --dk-a-c2410c: #ec5415;
-    --dk-a-c9d2ce: #4d5056;
     --dk-a-dc2626: #e55b5b;
     --dk-a-ef4444: #f04d4d;
     --dk-b-4c1d95: #1d3f95;
@@ -151,65 +146,58 @@
     --dk-b-7c5cff: #2462ff;
     --dk-b-7c5cff12: rgba(36,98,255,0.07);
     --dk-b-8b5cf6: #2c64f3;
-    --dk-b-907ab5: #5d71a5;
     --dk-b-a78bfa: #2e67f6;
     --dk-b-a78bfa24: rgba(46,103,246,0.14);
     --dk-b-c4b5fd: #2a65f9;
+    --dk-b-c4b5fd1a: rgba(42,101,249,0.10);
     --dk-b-c4b5fd24: rgba(42,101,249,0.14);
     --dk-b-c9c6d6: #4d5056;
     --dk-b-c9c9cf: #4d5056;
-    --dk-b-d1fae5: #20553a;
+    --dk-b-d1fae5: #225b3e;
     --dk-b-d4d4d8: #4d5056;
     --dk-b-d8b4fe: #2763fc;
-    --dk-b-dce3df: #404348;
-    --dk-b-ddd6fe: #1c294b;
-    --dk-b-e1e7e4: #393c41;
-    --dk-b-e3ece1: #36383c;
-    --dk-b-e3f4ec: #2e3034;
-    --dk-b-e4e4e7: #37393e;
-    --dk-b-e4f3f7: #2b2d31;
-    --dk-b-e6e6e3: #393b40;
-    --dk-b-e7f4ee: #2b2d31;
-    --dk-b-e8f6f0: #292a2e;
-    --dk-b-ecfdf5: #212225;
-    --dk-b-ede9fe: #222326;
-    --dk-b-edf0ee: #2a2b2f;
-    --dk-b-eee9f5: #292a2e;
-    --dk-b-efeafc: #232427;
-    --dk-b-eff6ff: #1d1e20;
-    --dk-b-f1f1f0: #27282c;
-    --dk-b-f2f1ee: #27292c;
-    --dk-b-f3eedd: #4f441e;
-    --dk-b-f4f2ee: #26272b;
-    --dk-b-f4f4f5: #212225;
-    --dk-b-f6f3fe: #1b1c1e;
-    --dk-b-f7f7f6: #1e1f21;
-    --dk-b-faf9f7: #1b1c1e;
-    --dk-b-faf9f78c: rgba(27,28,30,0.55);
-    --dk-b-fafafa: #18191b;
-    --dk-b-fdecec: #212225;
-    --dk-b-fdeee7: #382015;
-    --dk-b-fdf4e3: #3d3017;
-    --dk-b-fdf7f7: #18191b;
-    --dk-b-fdfdfdd1: rgba(20,21,22,0.82);
-    --dk-b-fee2e2: #3d1717;
-    --dk-b-fef2f2: #1b1c1f;
-    --dk-b-fef3c7: #5c5123;
-    --dk-b-fff1f3: #1b1c1f;
-    --dk-b-ffffff: #111113;
-    --dk-b-ffffff80: rgba(17,17,19,0.50);
-    --dk-b-ffffff8c: rgba(17,17,19,0.55);
-    --dk-b-ffffff99: rgba(17,17,19,0.60);
+    --dk-b-ddd6fe: #1e2c50;
+    --dk-b-e3f4ec: #323438;
+    --dk-b-e4e4e7: #3b3d42;
+    --dk-b-e4f3f7: #2f3035;
+    --dk-b-e6e6e3: #3c3f44;
+    --dk-b-e7f4ee: #2f3035;
+    --dk-b-e8f6f0: #2c2e32;
+    --dk-b-ecfdf5: #242629;
+    --dk-b-ede9fe: #26272a;
+    --dk-b-efeafc: #26282b;
+    --dk-b-eff6ff: #202225;
+    --dk-b-f1f1f0: #2a2c30;
+    --dk-b-f1f1f3: #28292d;
+    --dk-b-f2f1ee: #2b2d30;
+    --dk-b-f4f2ee: #292b2f;
+    --dk-b-f4f4f5: #242629;
+    --dk-b-f6f3fe: #1e1f22;
+    --dk-b-f7f7f6: #212225;
+    --dk-b-faf9f7: #1e1f22;
+    --dk-b-faf9f78c: rgba(30,31,34,0.55);
+    --dk-b-fafafa: #1c1d1f;
+    --dk-b-fdecec: #242629;
+    --dk-b-fdeee7: #3e2417;
+    --dk-b-fdf4e3: #423419;
+    --dk-b-fdf7f7: #1c1d1f;
+    --dk-b-fdfdfdd1: rgba(23,24,26,0.82);
+    --dk-b-fee2e2: #421919;
+    --dk-b-fef2f2: #1f2023;
+    --dk-b-fef3c7: #625525;
+    --dk-b-fff1f3: #1f2023;
+    --dk-b-ffffff: #141517;
+    --dk-b-ffffff80: rgba(20,21,23,0.50);
+    --dk-b-ffffff8c: rgba(20,21,23,0.55);
+    --dk-b-ffffff99: rgba(20,21,23,0.60);
+    --dk-b-ffffffeb: rgba(20,21,23,0.92);
     --dk-l-000000: #9a9da2;
     --dk-l-0e7490: #1292b5;
     --dk-l-18181b: #9a9da2;
     --dk-l-2a2a2f: #9a9da2;
-    --dk-l-2a3334: #9a9da2;
-    --dk-l-3d4a4c: #9a9da2;
-    --dk-l-3f6b52: #569270;
+    --dk-l-3f6b52: #599874;
     --dk-l-5b4bd6: #6486dc;
-    --dk-l-668e60: #6a9464;
-    --dk-l-6d28d9: #5c82e2;
+    --dk-l-6d28d9: #6589e4;
     --dk-l-6d47d9: #6084de;
     --dk-l-6d47d91f: rgba(96,132,222,0.12);
     --dk-l-6d47d940: rgba(96,132,222,0.25);
@@ -221,52 +209,49 @@
     --dk-l-7c3aed: #5682f0;
     --dk-l-8b5cf6: #5c88f6;
     --dk-l-c4b5fd: #223565;
+    --dk-l-c4b5fd47: rgba(34,53,101,0.28);
     --dk-l-c4b5fd4c: rgba(34,53,101,0.30);
     --dk-l-c4b5fd52: rgba(34,53,101,0.32);
     --dk-l-c9c9cf: #4b4d53;
     --dk-l-d6d3ce: #46484d;
     --dk-l-dc2626: #e55b5b;
     --dk-l-dddddd: #3d3e43;
-    --dk-l-e2e8e5: #36373b;
     --dk-l-e3e1dd: #3a3c40;
     --dk-l-e4e4e7: #35373b;
     --dk-l-fafafa: #242528;
     --dk-l-ffffff: #1f2023;
-    --dk-t-000000: #ffffff;
+    --dk-t-000000: #dfe3ea;
     --dk-t-0284c7: #118dcd;
     --dk-t-047857: #0c9871;
     --dk-t-059669: #0c996d;
-    --dk-t-065f46: #0c966f;
-    --dk-t-09090b: #f6f7f7;
-    --dk-t-0a66c2: #1d85ed;
-    --dk-t-131318: #ecedee;
-    --dk-t-131a1b: #ebeced;
-    --dk-t-16151a: #ebebed;
-    --dk-t-18181b: #e9eaeb;
+    --dk-t-065f46: #0d9f76;
+    --dk-t-09090b: #dfe3ea;
+    --dk-t-0a66c2: #268aed;
+    --dk-t-131318: #dfe3ea;
+    --dk-t-16151a: #dfe3ea;
+    --dk-t-18181b: #dfe3ea;
     --dk-t-1d4ed8: #5d82e9;
-    --dk-t-243030: #dbdcde;
-    --dk-t-27272a: #dcdddf;
+    --dk-t-1e1b4b: #718acc;
+    --dk-t-27272a: #dfe3ea;
     --dk-t-2e1065: #5c83e5;
     --dk-t-2e1065b8: rgba(92,131,229,0.72);
-    --dk-t-3a3840: #cbcdd0;
-    --dk-t-3f3f46: #c6c7cb;
-    --dk-t-3f4b48: #c4c5c9;
-    --dk-t-52525b: #b5b7bc;
-    --dk-t-5b21b6: #5c82e1;
+    --dk-t-3a3840: #d1d6df;
+    --dk-t-3f3f46: #d1d6df;
+    --dk-t-52525b: #b0b6c4;
+    --dk-t-5b21b6: #6488e3;
     --dk-t-5b4bd6: #6486dc;
     --dk-t-5b6b86: #7a8aa4;
-    --dk-t-66636e: #a5a8ae;
+    --dk-t-66636e: #b0b6c4;
     --dk-t-6b5510: #a98619;
-    --dk-t-6b6b75: #9fa1a8;
-    --dk-t-6c550e: #a28015;
-    --dk-t-6d28d9: #5c82e2;
+    --dk-t-6b6b75: #b0b6c4;
+    --dk-t-6d28d9: #6589e4;
     --dk-t-6d47d929: rgba(96,132,222,0.16);
     --dk-t-6d47d973: rgba(96,132,222,0.45);
-    --dk-t-71717a: #9a9da3;
-    --dk-t-78350f: #dc611b;
+    --dk-t-71717a: #b0b6c4;
+    --dk-t-78350f: #e3661e;
     --dk-t-8b7cf6: #7c9ff6;
-    --dk-t-92400e: #dc6115;
-    --dk-t-991b1b: #e15757;
+    --dk-t-92400e: #e66516;
+    --dk-t-991b1b: #e36060;
     --dk-t-9c4f2c: #cb6f45;
     --dk-t-a78bfa: #8baafa;
     --dk-t-b45309: #d56611;
@@ -289,8 +274,8 @@
 
   /* one-page-two-answers.html draws its committee graph in JavaScript
      with fill attributes, so it is styled here instead of in the page. */
-  #m2-graph-svg text[fill="#27272a"] { fill: #e3e7ee; }
-  #m2-graph-svg circle[fill="#fff"]  { fill: #13161e; }
+  #m2-graph-svg text[fill="#27272a"] { fill: #d1d6df; }
+  #m2-graph-svg circle[fill="#fff"]  { fill: #171a22; }
 
   /* Homepage story tabs. In light the selected tab is a black tile; in
      dark that colour (--frame) almost matches the row, so the tabs stop
@@ -342,4 +327,121 @@
     border-color: #a9c1ff !important;
     color: #0b0d12 !important;
   }
+
+  /* ═══ Readability pass, Dec 2026 ═════════════════════════════════════
+     Why: measured on every page, 0.2% of text sat in the comfortable
+     dark-mode band (APCA Lc 75-90). Text was either glaring (Lc ~100) or
+     too dim to read (Lc ~62 for most paragraphs). The colour half of the
+     fix is the three-tone ladder in darken.py (CORE + TEXT_TONES); the
+     rules below do weight, size, eyebrows, line length, footer and the
+     HubSpot cookie banner. Dark mode only: light mode is untouched. */
+
+  /* Titles one notch lighter. Light text on dark looks heavier than the
+     same weight on white (irradiation), so Fraunces 600 read as bold. */
+  html body :is(
+    h1, h2, h3, h4, .h1, .h2,
+    .h3, .cta-h, .lp-h2, .wu-team-h, .wu-vs-k, .wu-box-h,
+    .wu-guard-h, .wu-auto-h, .wu-dp-h, .wu-runfact-h, .wu-out-h, .anti-item-h,
+    .spec-h, .flow-card-h, .cta-pill-h, .wu-digest-find, .wu-gr-n, .wu-sol-plat-n,
+    .wu-prob-claim, .wu-faq-q, .wu-cmp-card-h, .tech2-h, .ps-engine-name, .wu-sol-item
+  ):not(.editorial):not(.section-quote-text) { font-weight: 550 !important; }
+
+  /* Size floor: 14px for anything a buyer reads. 12-13px stays only for
+     mono labels and the small UI inside product mock-ups. Odd sizes
+     (14.4, 15.5, 16.32 ...) snap to the scale 14 / 15 / 16 / 18.
+     Selector list generated from a crawl of every page (Dec 2026). */
+  html body :is(
+    .gl-card-desc, .vz-job > p, .bt-best, .lose > td,
+    .gl-card-alt, button.nav-dd-trigger, .nav-links > a, .loop-quote,
+    .rate-sub, .lclaim, .bt-ev-buyer > small, .vz-time-note,
+    .acc-foot, .hint, .sim-hyp, .vz-jobs-note,
+    .fix > span, .learn-foot, .mk-p, .vz-time-note > a,
+    .sq-out-s, label.field-label, .outlier-note, .bt-fig > figcaption,
+    .outlier-q, .acc-note, .gl-term-eyebrow, .wu-hc-foot,
+    .v3-ring > span, .t1-pq > figcaption, .hub > span, .acc-cap,
+    .t1-loop, li.out, .wu-gr-orb-s, .acc-note > b,
+    .t1-note > a, .warn, label.setup-k, .acc-cap > span,
+    small, figcaption
+  ) { font-size: 14px !important; }
+  html body :is(
+    .plan-list > li, .wu-sub
+  ) { font-size: 15px !important; }
+  html body :is(
+    .legal > p, .legal-doc > p, .term-group > p, .all-caps,
+    .nested-term > p, .gl-card-name
+  ) { font-size: 16px !important; }
+  html body :is(
+    .honesty > b
+  ) { font-size: 18px !important; }
+
+  /* Eyebrows and kicker labels: fewer shouting caps. Smaller tracking,
+     13px, and the secondary grey instead of cobalt, so they label the
+     section instead of competing with the headline. */
+  html body :is(
+    .hero-eyebrow, .lp-eyebrow, .wu-eyebrow, .section-eyebrow, .eyebrow, .faqcat,
+    .col-label, .t1-step-k, .wu-story-k, .defn-label, .lp-card-k, .eg-label,
+    .react-label, .learn-head, .wu-prob-k, .lp-k, .lp-crumb, .lp-crumb a,
+    .lp-more span, .last-updated, .fix-label, .wu-gr-lab, .vz-lane-hd,
+    .hero-proof-k, .ab-step, .ab-meta, .ab-by, .wu-collabel
+  ) {
+    font-size: 13px !important;
+    letter-spacing: 0.08em !important;
+    color: #b0b6c4 !important;
+  }
+
+  /* Line length: about 75 characters. Figtree's "0" is wide (1ch is about
+     1.5 average letters), so the cap is in em, not ch. */
+  /* Only text blocks: list items in classed lists are often layout rows. */
+  html body :is(p, dd, .faq-a, .wu-faq-a, :is(ul, ol):not([class]) > li):not(nav *):not(footer *):not(.footer *):not(#hs-banner-parent *) {
+    max-width: 32em !important;
+  }
+  /* Centred paragraphs in wide boxes keep their centre. */
+  html body :is(.hint, .v3-moods-h, .v3-moods-foot, .t1-note, .t1-loop, .wu-kicker,
+    .hero-sub[style*="center"], .cta-sub) { margin-inline: auto !important; }
+
+  /* Footer: rgba(255,255,255,.4-.7) on the footer band came out as four
+     greys between Lc 36 and 70. One secondary tone, title tone on hover. */
+  .footer h4, .footer h5          { color: #b0b6c4 !important; font-size: 13px !important; }
+  .footer ul a, .footer-tagline,
+  .footer-bottom, .footer-bottom a { color: #b0b6c4 !important; }
+  .footer ul a:hover,
+  .footer-bottom a:hover          { color: #dfe3ea !important; }
+  .footer-brand-name              { color: #dfe3ea !important; }
+
+  /* HubSpot cookie banner: was a white card in IBM Plex Mono 12px with
+     violet buttons. Same variables HubSpot reads, set to the dark palette.
+     (Light mode keeps the HubSpot settings.) */
+  #hs-banner-parent {
+    --hs-banner-color: #1b1f28 !important;
+    --hs-banner-text-color: #d1d6df !important;
+    --hs-banner-settings-text-color: #a0b8ff !important;
+    --hs-banner-accept-color: #8aa8ff !important;
+    --hs-banner-accept-text-color: #0b0d12 !important;
+    --hs-banner-accept-border-color: #8aa8ff !important;
+    --hs-banner-decline-color: transparent !important;
+    --hs-banner-decline-text-color: #d1d6df !important;
+    --hs-banner-decline-border-color: rgba(255,255,255,.24) !important;
+    --hs-banner-modal-color: #1b1f28 !important;
+    --hs-banner-modal-text-color: #d1d6df !important;
+    --hs-banner-modal-accept-color: #8aa8ff !important;
+    --hs-banner-modal-accept-text-color: #0b0d12 !important;
+    --hs-banner-modal-accept-border-color: #8aa8ff !important;
+    --hs-banner-modal-decline-color: transparent !important;
+    --hs-banner-modal-decline-text-color: #d1d6df !important;
+    --hs-banner-modal-decline-border-color: rgba(255,255,255,.24) !important;
+    --hs-banner-modal-save-color: #8aa8ff !important;
+    --hs-banner-modal-save-text-color: #0b0d12 !important;
+    --hs-banner-modal-save-border-color: #8aa8ff !important;
+    --hs-banner-modal-cateogry-color: #171a22 !important;
+    --hs-banner-modal-category-text-color: #a0b8ff !important;
+    --hs-banner-font-family: Figtree !important;
+    --hs-banner-font-size: 14px !important;
+    --hs-banner-width: 52em !important;
+  }
+  #hs-banner-parent #hs-eu-cookie-confirmation {
+    border: 1px solid rgba(255,255,255,.10) !important;
+    box-shadow: 0 12px 32px rgba(0,0,0,.5) !important;
+    line-height: 1.6;
+  }
+  #hs-banner-parent #hs-eu-close-button svg { color: #b0b6c4 !important; }
 }

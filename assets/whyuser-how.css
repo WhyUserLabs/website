@@ -12,7 +12,7 @@
 .t1-step::before{content:"";position:absolute;left:calc(1.625rem - 1px);top:3.25rem;bottom:0;width:2px;background:color-mix(in srgb,var(--brand) 40%,transparent)}
 .t1-step:last-child::before{display:none}
 .t1-node{width:3.25rem;height:3.25rem;border-radius:50%;display:grid;place-items:center;background:var(--surface);border:2px solid var(--brand);color:var(--brand);font-size:1.05rem;box-shadow:0 0 0 6px color-mix(in srgb,var(--brand) 9%,transparent);position:relative;z-index:1}
-.t1-step:first-child .t1-node{background:var(--brand);color:var(--paper)}
+.t1-step:first-child .t1-node{background:var(--dk-brand-fill, var(--brand));color:var(--paper)}
 .t1-step-k{display:block;margin:.2rem 0 .35rem;font-family:'Geist Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
 .t1-step h3{margin:0 0 .45rem;font-family:'Fraunces',Georgia,serif;font-size:clamp(1.5rem,2.4vw,1.875rem);font-weight:600;letter-spacing:-.025em;line-height:1.1;color:var(--ink)}
 .t1-step p{margin:0;color:var(--mute);font-size:1.0625rem;line-height:1.6;max-width:36rem}

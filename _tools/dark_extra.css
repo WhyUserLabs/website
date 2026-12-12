@@ -12,8 +12,8 @@
 
   /* one-page-two-answers.html draws its committee graph in JavaScript
      with fill attributes, so it is styled here instead of in the page. */
-  #m2-graph-svg text[fill="#27272a"] { fill: #e3e7ee; }
-  #m2-graph-svg circle[fill="#fff"]  { fill: #13161e; }
+  #m2-graph-svg text[fill="#27272a"] { fill: #d1d6df; }
+  #m2-graph-svg circle[fill="#fff"]  { fill: #171a22; }
 
   /* Homepage story tabs. In light the selected tab is a black tile; in
      dark that colour (--frame) almost matches the row, so the tabs stop
@@ -65,3 +65,120 @@
     border-color: #a9c1ff !important;
     color: #0b0d12 !important;
   }
+
+  /* ═══ Readability pass, Dec 2026 ═════════════════════════════════════
+     Why: measured on every page, 0.2% of text sat in the comfortable
+     dark-mode band (APCA Lc 75-90). Text was either glaring (Lc ~100) or
+     too dim to read (Lc ~62 for most paragraphs). The colour half of the
+     fix is the three-tone ladder in darken.py (CORE + TEXT_TONES); the
+     rules below do weight, size, eyebrows, line length, footer and the
+     HubSpot cookie banner. Dark mode only: light mode is untouched. */
+
+  /* Titles one notch lighter. Light text on dark looks heavier than the
+     same weight on white (irradiation), so Fraunces 600 read as bold. */
+  html body :is(
+    h1, h2, h3, h4, .h1, .h2,
+    .h3, .cta-h, .lp-h2, .wu-team-h, .wu-vs-k, .wu-box-h,
+    .wu-guard-h, .wu-auto-h, .wu-dp-h, .wu-runfact-h, .wu-out-h, .anti-item-h,
+    .spec-h, .flow-card-h, .cta-pill-h, .wu-digest-find, .wu-gr-n, .wu-sol-plat-n,
+    .wu-prob-claim, .wu-faq-q, .wu-cmp-card-h, .tech2-h, .ps-engine-name, .wu-sol-item
+  ):not(.editorial):not(.section-quote-text) { font-weight: 550 !important; }
+
+  /* Size floor: 14px for anything a buyer reads. 12-13px stays only for
+     mono labels and the small UI inside product mock-ups. Odd sizes
+     (14.4, 15.5, 16.32 ...) snap to the scale 14 / 15 / 16 / 18.
+     Selector list generated from a crawl of every page (Dec 2026). */
+  html body :is(
+    .gl-card-desc, .vz-job > p, .bt-best, .lose > td,
+    .gl-card-alt, button.nav-dd-trigger, .nav-links > a, .loop-quote,
+    .rate-sub, .lclaim, .bt-ev-buyer > small, .vz-time-note,
+    .acc-foot, .hint, .sim-hyp, .vz-jobs-note,
+    .fix > span, .learn-foot, .mk-p, .vz-time-note > a,
+    .sq-out-s, label.field-label, .outlier-note, .bt-fig > figcaption,
+    .outlier-q, .acc-note, .gl-term-eyebrow, .wu-hc-foot,
+    .v3-ring > span, .t1-pq > figcaption, .hub > span, .acc-cap,
+    .t1-loop, li.out, .wu-gr-orb-s, .acc-note > b,
+    .t1-note > a, .warn, label.setup-k, .acc-cap > span,
+    small, figcaption
+  ) { font-size: 14px !important; }
+  html body :is(
+    .plan-list > li, .wu-sub
+  ) { font-size: 15px !important; }
+  html body :is(
+    .legal > p, .legal-doc > p, .term-group > p, .all-caps,
+    .nested-term > p, .gl-card-name
+  ) { font-size: 16px !important; }
+  html body :is(
+    .honesty > b
+  ) { font-size: 18px !important; }
+
+  /* Eyebrows and kicker labels: fewer shouting caps. Smaller tracking,
+     13px, and the secondary grey instead of cobalt, so they label the
+     section instead of competing with the headline. */
+  html body :is(
+    .hero-eyebrow, .lp-eyebrow, .wu-eyebrow, .section-eyebrow, .eyebrow, .faqcat,
+    .col-label, .t1-step-k, .wu-story-k, .defn-label, .lp-card-k, .eg-label,
+    .react-label, .learn-head, .wu-prob-k, .lp-k, .lp-crumb, .lp-crumb a,
+    .lp-more span, .last-updated, .fix-label, .wu-gr-lab, .vz-lane-hd,
+    .hero-proof-k, .ab-step, .ab-meta, .ab-by, .wu-collabel
+  ) {
+    font-size: 13px !important;
+    letter-spacing: 0.08em !important;
+    color: #b0b6c4 !important;
+  }
+
+  /* Line length: about 75 characters. Figtree's "0" is wide (1ch is about
+     1.5 average letters), so the cap is in em, not ch. */
+  /* Only text blocks: list items in classed lists are often layout rows. */
+  html body :is(p, dd, .faq-a, .wu-faq-a, :is(ul, ol):not([class]) > li):not(nav *):not(footer *):not(.footer *):not(#hs-banner-parent *) {
+    max-width: 32em !important;
+  }
+  /* Centred paragraphs in wide boxes keep their centre. */
+  html body :is(.hint, .v3-moods-h, .v3-moods-foot, .t1-note, .t1-loop, .wu-kicker,
+    .hero-sub[style*="center"], .cta-sub) { margin-inline: auto !important; }
+
+  /* Footer: rgba(255,255,255,.4-.7) on the footer band came out as four
+     greys between Lc 36 and 70. One secondary tone, title tone on hover. */
+  .footer h4, .footer h5          { color: #b0b6c4 !important; font-size: 13px !important; }
+  .footer ul a, .footer-tagline,
+  .footer-bottom, .footer-bottom a { color: #b0b6c4 !important; }
+  .footer ul a:hover,
+  .footer-bottom a:hover          { color: #dfe3ea !important; }
+  .footer-brand-name              { color: #dfe3ea !important; }
+
+  /* HubSpot cookie banner: was a white card in IBM Plex Mono 12px with
+     violet buttons. Same variables HubSpot reads, set to the dark palette.
+     (Light mode keeps the HubSpot settings.) */
+  #hs-banner-parent {
+    --hs-banner-color: #1b1f28 !important;
+    --hs-banner-text-color: #d1d6df !important;
+    --hs-banner-settings-text-color: #a0b8ff !important;
+    --hs-banner-accept-color: #8aa8ff !important;
+    --hs-banner-accept-text-color: #0b0d12 !important;
+    --hs-banner-accept-border-color: #8aa8ff !important;
+    --hs-banner-decline-color: transparent !important;
+    --hs-banner-decline-text-color: #d1d6df !important;
+    --hs-banner-decline-border-color: rgba(255,255,255,.24) !important;
+    --hs-banner-modal-color: #1b1f28 !important;
+    --hs-banner-modal-text-color: #d1d6df !important;
+    --hs-banner-modal-accept-color: #8aa8ff !important;
+    --hs-banner-modal-accept-text-color: #0b0d12 !important;
+    --hs-banner-modal-accept-border-color: #8aa8ff !important;
+    --hs-banner-modal-decline-color: transparent !important;
+    --hs-banner-modal-decline-text-color: #d1d6df !important;
+    --hs-banner-modal-decline-border-color: rgba(255,255,255,.24) !important;
+    --hs-banner-modal-save-color: #8aa8ff !important;
+    --hs-banner-modal-save-text-color: #0b0d12 !important;
+    --hs-banner-modal-save-border-color: #8aa8ff !important;
+    --hs-banner-modal-cateogry-color: #171a22 !important;
+    --hs-banner-modal-category-text-color: #a0b8ff !important;
+    --hs-banner-font-family: Figtree !important;
+    --hs-banner-font-size: 14px !important;
+    --hs-banner-width: 52em !important;
+  }
+  #hs-banner-parent #hs-eu-cookie-confirmation {
+    border: 1px solid rgba(255,255,255,.10) !important;
+    box-shadow: 0 12px 32px rgba(0,0,0,.5) !important;
+    line-height: 1.6;
+  }
+  #hs-banner-parent #hs-eu-close-button svg { color: #b0b6c4 !important; }

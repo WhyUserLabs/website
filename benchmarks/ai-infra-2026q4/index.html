@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
-<!-- WHYUSER:BENCH-SHELL v1 -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- Google Tag Manager -->
@@ -23,20 +22,20 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="theme-color" content="#0f1116" media="(not (prefers-color-scheme: light))">
 <meta name="theme-color" content="#08080b" media="(prefers-color-scheme: light)">
 <meta name="color-scheme" content="dark light">
-<title>Buyer-Question Benchmark: 80 AI Infra Sites (2026) | WhyUser</title>
-<meta content="We counted what 80 AI and developer-infra companies tell buyers on their own pages. The budget holder's questions get answered 64% of the time; the engineer's, 81%." name="description"/>
-<meta content="index, follow, max-snippet:-1, max-image-preview:large" name="robots"/>
-<link href="https://whyuser.com/benchmarks/ai-infra-2026q4/" rel="canonical"/>
-<meta content="article" property="og:type"/>
-<meta content="WhyUser" property="og:site_name"/>
-<meta content="Buyer-Question Benchmark: 80 AI Infra Sites (2026) | WhyUser" property="og:title"/>
-<meta content="We counted what 80 AI and developer-infra companies tell buyers on their own pages. The budget holder's questions get answered 64% of the time; the engineer's, 81%." property="og:description"/>
-<meta content="https://whyuser.com/benchmarks/ai-infra-2026q4/" property="og:url"/>
-<meta content="https://whyuser.com/og-image.png?v=4" property="og:image"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Buyer-Question Benchmark: 80 AI Infra Sites (2026) | WhyUser" name="twitter:title"/>
-<meta content="We counted what 80 AI and developer-infra companies tell buyers on their own pages. The budget holder's questions get answered 64% of the time; the engineer's, 81%." name="twitter:description"/>
-<meta content="https://whyuser.com/og-image.png?v=4" name="twitter:image"/>
+<title>Q4 2026 AI &amp; Dev Infra Benchmark | WhyUser</title>
+<meta name="description" content="We checked 80 AI and developer tool sites against 32 buyer questions. Sites answer 64% of budget questions, and competitors already answer 74% of what is missing.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://whyuser.com/benchmarks/ai-infra-2026q4/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="WhyUser">
+<meta property="og:title" content="Q4 2026 AI &amp; Dev Infra Benchmark | WhyUser">
+<meta property="og:description" content="Most sites answer 90% of engineer questions, yet leave 1 in 3 budget questions to competitors. Benchmark of 80 companies across 2,551 checks.">
+<meta property="og:url" content="https://whyuser.com/benchmarks/ai-infra-2026q4/">
+<meta property="og:image" content="https://whyuser.com/og-image.png?v=4">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Q4 2026 AI &amp; Dev Infra Benchmark | WhyUser">
+<meta name="twitter:description" content="Most sites answer 90% of engineer questions, yet leave 1 in 3 budget questions to competitors. Benchmark of 80 companies across 2,551 checks.">
+<meta name="twitter:image" content="https://whyuser.com/og-image.png?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,8 +43,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     {
       "@type": "Dataset",
       "@id": "https://whyuser.com/benchmarks/ai-infra-2026q4/#dataset",
-      "name": "Buyer-question benchmark: 80 AI and developer-infra companies, Q4 2026",
-      "description": "We counted what 80 AI and developer-infra companies tell buyers on their own pages. The budget holder's questions get answered 64% of the time; the engineer's, 81%. Each company's public pages were checked for the same 32 buyer questions between 1 and 7 December 2026. A yes needs an exact quote on the page.",
+      "name": "Q4 2026 AI & Dev Infra Benchmark",
+      "description": "We checked 80 Series A to C AI and developer tool companies against 32 buyer questions (2,551 public page checks) from 1 to 7 December 2026. Sites answer 64% of budget questions, 81% of technical lead questions, and 90% of champion questions. Competitors already answer 74% of the open gaps (425 of 572).",
       "url": "https://whyuser.com/benchmarks/ai-infra-2026q4/",
       "temporalCoverage": "2026-12-01/2026-12-07",
       "creator": {
@@ -110,52 +109,849 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="../../assets/whyuser-viz.css">
 <link rel="stylesheet" href="../../assets/whyuser-cta.css">
 <style>
+/* ═══════════════════════════════════════════════════════════════════
+   Q4 2026 AI & Dev-Infra Buyer-Proof Benchmark
+   Built on WhyUser's site tokens + adaptive dark/light chart tokens.
+   ═══════════════════════════════════════════════════════════════════ */
+:root {
+  /* Light mode chart & semantic tokens */
+  --bm-brand-bar: #6d47d9;
+  --bm-brand-mid: #8b6be6;
+  --bm-brand-soft: #b69ff2;
+  --bm-brand-pale: #dcd0fb;
+  --bm-brand-line: #c4b5fd;
+  --bm-brand-txt: #5b21b6;
+  --bm-on-brand: #ffffff;
+  --bm-on-soft: #18181b;
 
-/* Benchmark data page. Site tokens only, so light and dark both work. */
-.bq-stats{display:grid;grid-template-columns:1fr;gap:0;border-top:1px solid var(--rule);margin-top:2.5rem}
-@media(min-width:720px){.bq-stats{grid-template-columns:repeat(3,1fr)}}
-.bq-stat{padding:1.25rem 1.5rem 1.25rem 0;border-bottom:1px solid var(--rule)}
-@media(min-width:720px){.bq-stat{border-bottom:0}.bq-stat+.bq-stat{border-left:1px solid var(--rule);padding-left:1.5rem}}
-.bq-stat b{display:block;font-family:'Fraunces',Georgia,serif;font-size:2.25rem;font-weight:600;letter-spacing:-.03em;line-height:1.05;color:var(--ink);font-variant-numeric:tabular-nums}
-.bq-stat span{display:block;margin-top:.4rem;color:var(--mute);font-size:.9375rem;line-height:1.4}
-.bq-grid{display:grid;grid-template-columns:1fr;gap:1.25rem}
-@media(min-width:880px){.bq-grid{grid-template-columns:1fr 1fr}}
-.bq-role{grid-column:1/-1;margin:2.25rem 0 .25rem;padding-top:1.5rem;border-top:1px solid var(--rule)}
-.bq-role:first-child{margin-top:0;padding-top:0;border-top:0}
-.bq-role h3{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--ink);margin:0}
-.bq-role p{margin:.35rem 0 0;color:var(--mute);font-size:.9375rem}
-.bq-card{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1.25rem 1.375rem 1.125rem;display:grid;gap:.75rem;min-width:0;scroll-margin-top:6rem}
-.bq-card:target{border-color:var(--brand)}
-.bq-top{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
-.bq-tag{font-family:var(--mono);font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-.bq-card h4{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:1.3125rem;line-height:1.25;letter-spacing:-.015em;margin:0;color:var(--ink)}
-.bq-num{color:var(--brand);font-variant-numeric:tabular-nums;white-space:nowrap}
-.bq-bar{height:10px;border-radius:5px;background:var(--rule-strong);overflow:hidden}
-.bq-bar span{display:block;height:100%;border-radius:5px;background:var(--dk-brand-fill, var(--brand))}
-.bq-basis{font-size:.875rem;line-height:1.5;color:var(--mute);margin:0}
-.bq-btns{display:flex;gap:.5rem;flex-wrap:wrap}
-.bq-card .bq-btns{margin-top:auto;padding-top:.25rem}
-.bq-card{grid-template-rows:auto auto auto 1fr auto}
-.bq-btn{display:inline-flex;align-items:center;gap:.4rem;font:inherit;font-size:.8125rem;font-weight:600;color:var(--ink-soft);background:transparent;border:1px solid var(--rule-strong);border-radius:999px;padding:.3rem .75rem;cursor:pointer}
-.bq-btn:hover{border-color:var(--rule-bold);color:var(--ink)}
-.bq-btn i{font-size:11px}
-.bq-btn:focus-visible,.bq-check input:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
-.bq-panel{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:1.5rem;display:grid;gap:1rem}
-.bq-dist{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:clamp(1px,.6vw,5px);align-items:end;height:180px;padding-top:22px}
-.bq-dist div{background:var(--dk-brand-fill, var(--brand));border-radius:3px 3px 0 0;position:relative;min-height:2px}
-.bq-dist div.z{background:var(--rule-strong)}
-.bq-dist em{position:absolute;top:-19px;left:-4px;right:-4px;text-align:center;font-style:normal;font-family:var(--mono);font-size:11px;color:var(--mute)}
-.bq-axis{display:grid;grid-template-columns:repeat(var(--cols),minmax(0,1fr));gap:clamp(1px,.6vw,5px);font-family:var(--mono);font-size:11px;color:var(--dim);text-align:center}
-@media(max-width:600px){.bq-axis span:nth-child(even){visibility:hidden}.bq-dist em{display:none}}
-.bq-checks{display:grid;grid-template-columns:1fr;gap:.25rem 2rem}
-@media(min-width:880px){.bq-checks{grid-template-columns:1fr 1fr}}
-.bq-check{display:flex;gap:.7rem;align-items:flex-start;padding:.55rem 0;border-bottom:1px solid var(--rule);font-size:.9375rem;line-height:1.45;color:var(--ink-soft);cursor:pointer}
-.bq-check input{margin-top:.2rem;width:1rem;height:1rem;flex:none;accent-color:var(--brand)}
-.bq-check small{display:block;color:var(--dim);font-size:.8125rem}
-.bq-result{position:sticky;bottom:0;z-index:2;margin-top:1.25rem;padding:1rem 1.25rem;border-radius:12px;background:var(--frame);color:var(--frame-text);font-family:'Fraunces',Georgia,serif;font-size:1.25rem;line-height:1.35}
-.bq-result b{color:var(--dk-t-c4b5fd,#c4b5fd);font-weight:600}
-@media(prefers-reduced-motion:no-preference){.bq-bar span{transition:width .6s ease}}
+  --bm-coral: #d94f3d;
+  --bm-coral-mid: #e5887a;
+  --bm-coral-soft: #f0b5ab;
+  --bm-coral-bg: #fdf0ee;
+  --bm-coral-bd: #f3cbc5;
+  --bm-coral-txt: #b91c1c;
+  --bm-on-coral: #ffffff;
 
+  --bm-good: #047857;
+  --bm-good-bg: #e8f5ef;
+  --bm-good-txt: #065f46;
+
+  --bm-ink: #18181b;
+  --bm-ink-soft: #27272a;
+  --bm-mute: #52525b;
+  --bm-dim: #6b6b75;
+  --bm-track: #e4e4e7;
+  --bm-grid: rgba(24, 24, 27, 0.08);
+  --bm-axis: rgba(24, 24, 27, 0.22);
+  --bm-dot-low: #9ca3af;
+  --bm-hollow: #18181b;
+
+  --bm-q1-bg: #f4f3f0; --bm-q1-bd: rgba(24, 24, 27, 0.12);
+  --bm-q2-bg: #f3efff; --bm-q2-bd: rgba(109, 71, 217, 0.30);
+  --bm-q3-bg: #fdf0ee; --bm-q3-bd: rgba(217, 79, 61, 0.30);
+  --bm-q4-bg: #faf6eb; --bm-q4-bd: rgba(180, 83, 9, 0.24);
+
+  --bm-hm-5-bg: #6d47d9; --bm-hm-5-fg: #ffffff;
+  --bm-hm-4-bg: #ddd6fe; --bm-hm-4-fg: #3b1d8c;
+  --bm-hm-3-bg: #efedf5; --bm-hm-3-fg: #27272a;
+  --bm-hm-2-bg: #fee2e2; --bm-hm-2-fg: #991b1b;
+  --bm-hm-1-bg: #d94f3d; --bm-hm-1-fg: #ffffff;
+
+  --bm-median-bg: #18181b;
+  --bm-median-fg: #ffffff;
+  --bm-flash: rgba(109, 71, 217, 0.10);
+}
+
+@media screen and (not (prefers-color-scheme: light)) {
+  :root {
+    /* Dark mode chart & semantic tokens (WhyUser cobalt + coral) */
+    --bm-brand-bar: #3d6be0;
+    --bm-brand-mid: #5b84eb;
+    --bm-brand-soft: #8aa8ff;
+    --bm-brand-pale: #b9ccff;
+    --bm-brand-line: rgba(138, 168, 255, 0.42);
+    --bm-brand-txt: #a0b8ff;
+    --bm-on-brand: #ffffff;
+    --bm-on-soft: #0b0d12;
+
+    --bm-coral: #cf4642;
+    --bm-coral-mid: #e07671;
+    --bm-coral-soft: #eb9d98;
+    --bm-coral-bg: rgba(248, 113, 113, 0.11);
+    --bm-coral-bd: rgba(248, 113, 113, 0.28);
+    --bm-coral-txt: #f87171;
+    --bm-on-coral: #ffffff;
+
+    --bm-good: #34d399;
+    --bm-good-bg: rgba(52, 211, 153, 0.12);
+    --bm-good-txt: #34d399;
+
+    --bm-ink: #dfe3ea;
+    --bm-ink-soft: #d1d6df;
+    --bm-mute: #b0b6c4;
+    --bm-dim: #9aa3b5;
+    --bm-track: #262b38;
+    --bm-grid: rgba(255, 255, 255, 0.07);
+    --bm-axis: rgba(255, 255, 255, 0.22);
+    --bm-dot-low: #7d8699;
+    --bm-hollow: #32394c;
+
+    --bm-q1-bg: #1c202b; --bm-q1-bd: rgba(255, 255, 255, 0.10);
+    --bm-q2-bg: rgba(61, 107, 224, 0.18); --bm-q2-bd: rgba(138, 168, 255, 0.34);
+    --bm-q3-bg: rgba(248, 113, 113, 0.12); --bm-q3-bd: rgba(248, 113, 113, 0.30);
+    --bm-q4-bg: rgba(251, 191, 36, 0.09); --bm-q4-bd: rgba(251, 191, 36, 0.25);
+
+    --bm-hm-5-bg: #3d6be0; --bm-hm-5-fg: #ffffff;
+    --bm-hm-4-bg: #26396b; --bm-hm-4-fg: #c9d9ff;
+    --bm-hm-3-bg: #222633; --bm-hm-3-fg: #d1d6df;
+    --bm-hm-2-bg: #452226; --bm-hm-2-fg: #fca5a5;
+    --bm-hm-1-bg: #c93f3b; --bm-hm-1-fg: #ffffff;
+
+    --bm-median-bg: #dfe3ea;
+    --bm-median-fg: #0f1116;
+    --bm-flash: rgba(138, 168, 255, 0.14);
+  }
+}
+
+/* ── Hero Split & Editorial Metric Ledger ────────────────────────── */
+.bm-head { padding: 3.75rem 0 2rem; }
+@media (min-width: 768px) { .bm-head { padding: 4.5rem 0 2.35rem; } }
+
+.bm-hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: center;
+}
+@media (min-width: 980px) {
+  .bm-hero-grid {
+    grid-template-columns: minmax(0, 1.24fr) minmax(340px, 0.94fr);
+    gap: 3.25rem;
+  }
+}
+.bm-h1 {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: clamp(2rem, 4vw, 3.15rem);
+  line-height: 1.09;
+  margin: 0 0 1.15rem;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.bm-h1 em {
+  font-style: normal;
+  color: var(--bm-coral-txt);
+}
+.bm-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+.bm-head .microrow {
+  margin-top: 1.25rem;
+}
+
+.bm-hero-stats {
+  border-top: 1px solid var(--rule);
+  padding-top: 1.65rem;
+}
+@media (min-width: 980px) {
+  .bm-hero-stats {
+    border-top: 0;
+    padding-top: 0;
+    border-left: 1px solid var(--rule);
+    padding-left: 2.35rem;
+  }
+}
+.bm-stats-eyebrow {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dim);
+  margin-bottom: 0.35rem;
+}
+.bm-stat-list {
+  display: flex;
+  flex-direction: column;
+}
+.bm-stat-row {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+  padding: 1.05rem 0;
+  border-bottom: 1px solid var(--rule);
+}
+.bm-stat-row.is-before-summary {
+  border-bottom: 0;
+}
+.bm-stat-row.is-summary {
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 0;
+  padding-top: 1.2rem;
+  padding-bottom: 0;
+}
+.bm-stat-v {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: clamp(2.05rem, 2.7vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+@media screen and (not (prefers-color-scheme: light)) {
+  .bm-stat-v { font-weight: 550; }
+}
+.bm-stat-row.is-alert .bm-stat-v {
+  color: var(--bm-coral-txt);
+}
+.bm-stat-body {
+  min-width: 0;
+}
+.bm-stat-label {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.bm-stat-meta {
+  margin-top: 0.2rem;
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--mute);
+}
+.bm-stat-row.is-alert .bm-stat-meta {
+  color: var(--bm-coral-txt);
+}
+.bm-stat-bar {
+  margin-top: 0.55rem;
+  height: 3px;
+  width: 100%;
+  border-radius: 999px;
+  background: var(--bm-track);
+  overflow: hidden;
+}
+.bm-stat-bar > span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--brand);
+}
+.bm-stat-row.is-alert .bm-stat-bar > span {
+  background: var(--bm-coral);
+}
+@media (max-width: 480px) {
+  .bm-stat-row {
+    grid-template-columns: 4.65rem minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+}
+
+/* Forms inside Hero Card & Bottom Band */
+.bm-form { display: grid; gap: 0.7rem; }
+.bm-form-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; }
+@media (max-width: 480px) { .bm-form-2 { grid-template-columns: 1fr; } }
+.bm-field { display: grid; gap: 0.3rem; }
+.bm-field label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+.bm-field label em {
+  font-style: normal;
+  font-weight: 400;
+  color: var(--dim);
+}
+.bm-field input {
+  font: inherit;
+  font-size: 0.9375rem;
+  padding: 0.625rem 0.8rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 9px;
+  background: var(--paper);
+  color: var(--ink);
+  width: 100%;
+  transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+.bm-field input::placeholder { color: var(--dim); }
+.bm-field input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+.bm-form .btn-primary {
+  width: 100%;
+  justify-content: center;
+  margin-top: 0.2rem;
+}
+.bm-form-msg {
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.45;
+  min-height: 1.25em;
+  color: var(--mute);
+}
+.bm-form-msg.err { color: var(--bm-coral-txt); }
+.bm-form-msg.ok { color: var(--bm-good-txt); }
+.bm-form-msg a { color: var(--brand); text-decoration: underline; text-underline-offset: 3px; }
+.bm-form-trust {
+  font-size: 0.8125rem;
+  color: var(--dim);
+  line-height: 1.45;
+  margin-top: 0.55rem;
+}
+
+/* ── In-Page Section Tabs (Floating Pill Dock) ───────────────────── */
+.bm-jump {
+  position: sticky;
+  top: 4.5rem;
+  z-index: 30;
+  padding: 0.25rem 0 1.25rem;
+  pointer-events: none;
+}
+.bm-jump-inner {
+  display: flex;
+  justify-content: flex-start;
+}
+.bm-jump-links {
+  pointer-events: auto;
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.3rem;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+  background: color-mix(in srgb, var(--surface) 88%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.22);
+}
+.bm-jump-links::-webkit-scrollbar { display: none; }
+@media (prefers-color-scheme: light) {
+  .bm-jump-links {
+    box-shadow: 0 4px 18px rgba(24, 24, 27, 0.06);
+  }
+}
+.bm-jump-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  white-space: nowrap;
+  font-size: 0.84rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--ink-soft);
+  padding: 0.48rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  transition: background 150ms ease, color 150ms ease, border-color 150ms ease;
+}
+.bm-jump-links a:hover {
+  color: var(--ink);
+  background: var(--paper-warm);
+  border-color: var(--rule);
+}
+.bm-jump-links a:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+.bm-jump-links a.is-active {
+  background: var(--dk-brand-fill, var(--ink));
+  color: var(--dk-on-brand, #ffffff);
+  border-color: transparent;
+  font-weight: 600;
+}
+.bm-jump-n {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.55;
+}
+.bm-jump-links a:hover .bm-jump-n { opacity: 0.8; }
+.bm-jump-links a.is-active .bm-jump-n { opacity: 0.72; }
+.bm-jump + .bm-section { border-top: 0; }
+.bm-jump + .bm-section > .wrap { padding-top: 2.25rem; }
+
+/* ── Chapters & Figure Cards ─────────────────────────────────────── */
+.bm-section {
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 8rem;
+}
+.bm-section > .wrap {
+  padding-top: 3.75rem;
+  padding-bottom: 3.75rem;
+}
+@media (min-width: 768px) {
+  .bm-section > .wrap {
+    padding-top: 4.5rem;
+    padding-bottom: 4.5rem;
+  }
+}
+.bm-fig-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+@media (min-width: 960px) {
+  .bm-fig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+.bm-fig-stack {
+  margin-top: 1.5rem;
+}
+.bm-fig {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  padding: 1.5rem 1.5rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-width: 0;
+  scroll-margin-top: 6rem;
+}
+.bm-fig-head { display: grid; gap: 0.3rem; }
+.bm-fig-tag {
+  font-family: var(--mono);
+  font-size: 12px;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--brand);
+}
+.bm-fig h3 {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: 1.3125rem;
+  line-height: 1.24;
+  margin: 0;
+  color: var(--ink);
+}
+.bm-fig-sub {
+  font-size: 0.9rem;
+  color: var(--mute);
+  line-height: 1.48;
+}
+.bm-fig-body {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.bm-fig-body svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  font-family: var(--font-text, 'Figtree', system-ui, sans-serif);
+}
+.bm-callout {
+  background: var(--paper-cool);
+  border-left: 3px solid var(--bm-coral);
+  border-radius: 0 8px 8px 0;
+  padding: 0.75rem 0.95rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+.bm-callout strong { color: var(--ink); font-weight: 600; }
+.bm-callout.brand { border-left-color: var(--brand); }
+.bm-fig-foot {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  border-top: 1px solid var(--rule);
+  padding-top: 0.8rem;
+}
+.bm-fig-source {
+  font-size: 0.8125rem;
+  color: var(--dim);
+  line-height: 1.4;
+}
+
+/* Minimal Save PNG button consistent with site pill buttons */
+.bm-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border: 1px solid var(--rule-strong);
+  background: transparent;
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  transition: border-color 140ms ease, color 140ms ease, background 140ms ease;
+}
+.bm-save svg {
+  width: 13px;
+  height: 13px;
+  flex-shrink: 0;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.bm-save:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+.bm-save:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.bm-save.icon-only { padding: 0.42rem; }
+
+/* ── Mid-Page CTA Band ───────────────────────────────────────────── */
+.bm-mid-wrap { padding: 0 0 3.75rem; }
+.bm-mid-cta {
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-left: 3px solid var(--brand);
+  border-radius: 14px;
+  padding: 1.75rem 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+}
+.bm-mid-cta .bm-mid-k {
+  display: block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--brand);
+  margin-bottom: 0.35rem;
+}
+.bm-mid-cta h3 {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: 1.4rem;
+  line-height: 1.25;
+  margin: 0 0 0.35rem;
+  color: var(--ink);
+}
+.bm-mid-copy {
+  font-size: 0.9375rem;
+  color: var(--mute);
+  line-height: 1.5;
+  max-width: 58ch;
+}
+
+/* ── 32-Question Compact Explorer ────────────────────────────────── */
+.bm-explorer-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+.bm-pills { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.bm-pill {
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  border: 1px solid var(--rule-strong);
+  background: var(--surface);
+  color: var(--ink-soft);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  cursor: pointer;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+.bm-pill:hover { border-color: var(--rule-bold); color: var(--ink); }
+.bm-pill.active {
+  background: var(--dk-brand-fill, var(--ink));
+  border-color: var(--dk-brand-fill, var(--ink));
+  color: var(--dk-on-brand, #ffffff);
+}
+.bm-pill:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.bm-sort {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  color: var(--mute);
+}
+.bm-sort select {
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-radius: 8px;
+  padding: 0.38rem 0.7rem;
+}
+.bm-q-list {
+  border: 1px solid var(--rule);
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.bm-q-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding: 0.7rem 1.2rem;
+  background: var(--paper-cool);
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.8125rem;
+  color: var(--mute);
+}
+.bm-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 0.4rem;
+  vertical-align: -1px;
+}
+.bm-q-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.55fr) minmax(220px, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 0.95rem 1.2rem;
+  border-bottom: 1px solid var(--rule);
+  scroll-margin-top: 6rem;
+  transition: background 250ms ease;
+}
+.bm-q-row:last-child { border-bottom: none; }
+.bm-q-row:target, .bm-q-row.flash { background: var(--bm-flash); }
+@media (max-width: 720px) {
+  .bm-q-row { grid-template-columns: 1fr; gap: 0.7rem; }
+}
+.bm-q-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.25rem;
+}
+.bm-badge {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 0.14rem 0.48rem;
+  border-radius: 4px;
+}
+.bm-rb-eb { background: var(--bm-coral-bg); color: var(--bm-coral-txt); }
+.bm-rb-td { background: var(--brand-soft); color: var(--brand); }
+.bm-rb-ch { background: var(--bm-good-bg); color: var(--bm-good-txt); }
+.bm-q-title {
+  font-weight: 600;
+  font-size: 0.9688rem;
+  color: var(--ink);
+  line-height: 1.35;
+}
+.bm-q-crit {
+  font-size: 0.8438rem;
+  color: var(--mute);
+  line-height: 1.45;
+}
+.bm-q-stat { display: grid; gap: 0.35rem; }
+.bm-q-nums {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.8438rem;
+  font-variant-numeric: tabular-nums;
+}
+.bm-q-nums strong { font-size: 0.9375rem; color: var(--ink); }
+.bm-q-nums .frac { font-weight: 500; color: var(--dim); font-size: 0.8125rem; }
+.bm-q-nums .riv { color: var(--bm-coral-txt); font-weight: 600; }
+.bm-q-nums .riv-zero { color: var(--dim); }
+.bm-mbar {
+  height: 10px;
+  background: var(--bm-track);
+  border-radius: 5px;
+  overflow: hidden;
+  display: flex;
+}
+.bm-mbar .yes { background: var(--bm-brand-bar); height: 100%; }
+.bm-mbar .riv { background: var(--bm-coral); height: 100%; }
+
+/* ── Bottom Conversion Band (#access / #report) ──────────────────── */
+.bm-report-band {
+  background: var(--frame);
+  border: 1px solid var(--frame-rule-strong);
+  border-radius: 16px;
+  padding: 2.25rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2.25rem;
+  align-items: center;
+  color: var(--frame-text);
+  scroll-margin-top: 6rem;
+}
+@media (min-width: 960px) {
+  .bm-report-band {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+    padding: 2.75rem;
+  }
+}
+.bm-report-band .bm-band-k {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--dk-t-c4b5fd, #c4b5fd);
+  margin-bottom: 0.5rem;
+}
+.bm-report-band h2 {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  line-height: 1.15;
+  margin: 0 0 0.75rem;
+  color: var(--frame-text);
+}
+.bm-report-lead {
+  color: var(--frame-mute);
+  font-size: 0.9688rem;
+  line-height: 1.58;
+  margin-bottom: 1.35rem;
+}
+.bm-sample {
+  background: var(--frame-surface);
+  border: 1px solid var(--frame-rule-strong);
+  border-radius: 12px;
+  padding: 1.15rem 1.2rem 0.9rem;
+}
+.bm-sample-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+  border-bottom: 1px solid var(--frame-rule);
+  padding-bottom: 0.65rem;
+  margin-bottom: 0.75rem;
+}
+.bm-sample-tag {
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--dk-t-c4b5fd, #c4b5fd);
+}
+.bm-sample-sub {
+  font-size: 0.8125rem;
+  color: var(--frame-mute);
+}
+.bm-sample-row {
+  display: grid;
+  gap: 0.25rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--frame-rule);
+}
+.bm-sample-row:last-child { border-bottom: none; padding-bottom: 0.15rem; }
+.bm-sample-q {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--frame-text);
+}
+.bm-sample-badge {
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 600;
+  color: #fca5a5;
+  background: rgba(248, 113, 113, 0.18);
+  padding: 0.12rem 0.48rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+.bm-sample-quote {
+  font-size: 0.8438rem;
+  color: var(--frame-mute);
+  line-height: 1.48;
+}
+.bm-sample-quote strong { color: var(--frame-text); font-weight: 600; }
+.bm-sample-quote code {
+  font-family: var(--mono);
+  font-size: 0.7812rem;
+  color: var(--dk-t-c4b5fd, #c4b5fd);
+}
+
+.bm-report-box {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--rule-strong);
+  border-radius: 12px;
+  padding: 1.5rem 1.5rem 1.35rem;
+}
+.bm-report-box h3 {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: 1.35rem;
+  margin: 0 0 0.35rem;
+  color: var(--ink);
+}
+.bm-report-box-sub {
+  font-size: 0.875rem;
+  color: var(--mute);
+  margin-bottom: 1rem;
+  line-height: 1.45;
+}
+.bm-steps-mini {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 1.15rem;
+  padding-top: 0.95rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8125rem;
+  color: var(--mute);
+  line-height: 1.4;
+}
+.bm-steps-mini strong {
+  display: block;
+  color: var(--ink);
+  font-size: 0.8438rem;
+  margin-bottom: 0.15rem;
+}
+@media (max-width: 600px) {
+  .bm-steps-mini { grid-template-columns: 1fr; }
+}
+
+/* ── Methodology Grid ────────────────────────────────────────────── */
+.bm-method-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem 2.5rem;
+}
+@media (min-width: 880px) {
+  .bm-method-grid { grid-template-columns: 15rem minmax(0, 1fr); }
+}
+.bm-method-meta {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--dim);
+}
+.bm-section .v3-kicker { margin-inline: auto; }
 </style>
 <script src="../../assets/whyuser-anchors.js" defer></script>
 <link rel="stylesheet" href="../../assets/dark-theme.css">
@@ -510,159 +1306,1231 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </div>
 </nav>
-
 <!-- WHYUSER:NAV:END -->
+
 <main>
-<section id="top" class="page-head">
-  <div class="wrap">
-    <nav class="crumb" aria-label="Breadcrumb">
-      <a href="../../">WhyUser</a> <span aria-hidden="true">/</span> <a href="../../benchmarks/">Benchmarks</a> <span aria-hidden="true">/</span> <span>AI infra, Q4 2026</span>
-    </nav>
-    <span class="section-eyebrow">Benchmark · counted on public pages · 7 Dec 2026</span>
-    <h1 class="h1">The budget holder&#x27;s questions get answered 64% of the time. The engineer&#x27;s, 81%.</h1>
-    <p class="standfirst">We read the public pages of 80 AI and developer-infra companies retelling their story around AI and selling upmarket for the same 32 questions buyers ask before they talk to sales. Every number below is a count you can check.</p>
-    <div class="microrow">
-      <span>80 companies</span><span class="sep">&middot;</span>
-      <span>32 buyer questions</span><span class="sep">&middot;</span>
-      <span>Counted 1 Dec 2026 to 7 Dec 2026</span><span class="sep">&middot;</span>
-      <span>Every card saves as an image</span>
-    </div>
-    <div class="bq-stats" aria-label="Summary"><div class="bq-stat"><b>64%</b><span>budget holder&#x27;s questions answered</span></div><div class="bq-stat"><b>81%</b><span>technical lead&#x27;s questions answered</span></div><div class="bq-stat"><b>90%</b><span>champion&#x27;s questions answered</span></div><div class="bq-stat"><b>425 of 572</b><span>unanswered questions that a named rival answers on its own site</span></div></div>
-  </div>
-</section>
 
-<section id="findings" class="section-rule">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-eyebrow">Findings</span>
-      <h2 class="h2">What buyers can find on their own</h2>
-      <p>One card per question, rarest first. Save a card as an image, or copy it as text.</p>
-    </div>
-    <div class="bq-grid" id="cards"></div>
-  </div>
-</section>
+  <!-- HERO + EDITORIAL METRIC LEDGER -->
+  <section id="top" class="bm-head">
+    <div class="wrap">
+      <nav class="crumb" aria-label="Breadcrumb">
+        <a href="../../">WhyUser</a> <span aria-hidden="true">/</span> <a href="../../benchmarks/">Benchmarks</a> <span aria-hidden="true">/</span> <span>AI infra, Q4 2026</span>
+      </nav>
 
-<section id="spread" class="section-rule">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-eyebrow">Distribution</span>
-      <h2 class="h2">How many of the 32 checks each company passes</h2>
-      <p>The median company passes 25.0. The best passes 31, the lowest 13.</p>
-    </div>
-    <article class="bq-panel" id="distribution">
-      <div class="bq-top"><span class="bq-tag">Counted &middot; 80 companies</span><div class="bq-btns"><button type="button" class="bq-btn" data-save="distribution"><i class="fa-solid fa-download" aria-hidden="true"></i>Save</button><button type="button" class="bq-btn" data-copy="distribution"><i class="fa-regular fa-copy" aria-hidden="true"></i>Copy</button></div></div>
-      <div class="bq-dist" id="dist"></div><div class="bq-axis" id="axis"></div>
-      <p class="bq-basis">Bar height = number of companies passing that many checks.</p>
-    </article>
-  </div>
-</section>
-
-<section id="score" class="section-rule">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-eyebrow">Self-score</span>
-      <h2 class="h2">Score your own site</h2>
-      <p>Tick what a buyer can find on your public pages today. Nothing is sent anywhere.</p>
-    </div>
-    <div class="bq-checks" id="checks"></div>
-    <div class="bq-result" id="result" aria-live="polite"></div>
-  </div>
-</section>
-
-<section id="method" class="section-rule">
-  <div class="wrap">
-    <div class="section-head">
-      <span class="section-eyebrow">How we counted</span>
-      <h2 class="h2">Method</h2>
-    </div>
-    <div class="legal">
-      <p>80 companies that pass the plan&#x27;s filter: AI and developer-infra companies retelling their story around AI and selling upmarket.</p><p>Each company&#x27;s own public pages were read for the same 32 questions between 1 Dec 2026 and 7 Dec 2026. A yes needs an exact quote on the page.</p><p>A question that does not apply to a company (an AI question for a product without AI, a spend cap for flat pricing) is left out of that question&#x27;s count, so each card shows its own denominator.</p><p>Counted facts only: no surveys, no traffic data, no simulated buyers. Companies are not named.</p><p>A &quot;no&quot; is counted only after a search of the company&#x27;s own domain found nothing that answers it. &quot;A named rival answers it&quot; means one of the 3-5 rivals we locked for that company states it on its own site, quoted word for word.</p>
-      <p>Published by WhyUser. Want to see how each buyer on the committee reads a page, not just what it says? <a href="../../question-coverage.html">See how Buyer-Question Gaps works</a>.</p>
-    </div>
-  </div>
-</section>
-
-<!-- FREE GAP LIST · same block as the home page (index.html#access). -->
-<section id="access" class="cta-section">
-        <div class="wrap">
-            <div class="cta-card">
-                <div style="text-align: center; max-width: 44rem; margin: 0 auto">
-                    <span class="section-eyebrow" style="justify-content: center">Free gap report</span>
-                    <h2 class="cta-h v3-fit" style="--fit:9.3">See your top 10 gaps<br><span class="v3-accent">in 24 hours.</span></h2>
-                    <p class="t1-sub" style="margin-left:auto;margin-right:auto">One product: the questions a competitor answers and you don&rsquo;t, with the competitor&rsquo;s quote on each.</p>
-                </div>
-                <div class="wu-band" style="margin-top:2rem">
-                <div class="wu-dp-form">
-                    <div>
-                        <span class="wu-collabel">Free for one product</span>
-                        <h3 class="wu-dp-h">Get your top 10 gaps</h3>
-                        <p class="wu-dp-p">A person reads every request. Your list comes back within 24 hours.</p>
-                    </div>
-                    <form id="accessForm" class="wu-form" novalidate>
-                        <div class="wu-form-2">
-                            <label for="aFirst">First name<input id="aFirst" name="firstname" type="text" autocomplete="given-name" required></label>
-                            <label for="aLast">Last name<input id="aLast" name="lastname" type="text" autocomplete="family-name" required></label>
-                        </div>
-                        <label for="aEmail">Work email<input id="aEmail" name="email" type="email" autocomplete="email" placeholder="you@yourcompany.com" required></label>
-                        <label for="aSite">Website<input id="aSite" name="website" type="text" autocomplete="url" placeholder="yourcompany.com" required></label>
-                        <label for="aRivals"><span>Your top 3 competitors <em>(optional)</em></span><input id="aRivals" name="rivals" type="text" placeholder="competitor-a.com, competitor-b.com"></label>
-                        <p class="wu-form-hint" id="aHint" aria-live="polite"></p>
-                        <button id="aSend" type="submit" class="btn btn-primary btn-lg">Get your top 10 gaps</button>
-                    </form>
-                    <div class="wu-form-done" id="accessDone" hidden tabindex="-1">
-                        <h3 class="wu-dp-h">Request received</h3>
-                        <p>Preview: nothing was sent. On whyuser.com this form sends to HubSpot and opens the thank-you page.</p>
-                    </div>
-                </div>
-                <script>
-                (function () {
-                    var form = document.getElementById('accessForm');
-                    if (!form) return;
-                    var hint = document.getElementById('aHint'), btn = document.getElementById('aSend'), TO = 'hello@whyuser.com';
-                    var LIVE = /(^|\.)whyuser\.com$/i.test(location.hostname);
-                    function val(id) { return document.getElementById(id).value.trim(); }
-                    function err(msg, id) { hint.textContent = msg; hint.className = 'wu-form-hint err'; if (id) document.getElementById(id).focus(); }
-                    function track(name, p) {
-                        p = p || {};
-                        try { if (typeof window.gtag === 'function') window.gtag('event', name, p); } catch (e) {}
-                        try { window.dataLayer = window.dataLayer || []; var d = { event: name }; for (var k in p) d[k] = p[k]; window.dataLayer.push(d); } catch (e) {}
-                    }
-                    form.addEventListener('submit', function (e) {
-                        e.preventDefault();
-                        var first = val('aFirst'), last = val('aLast'), email = val('aEmail'), site = val('aSite'), rivals = val('aRivals');
-                        if (!first) return err('Enter your first name.', 'aFirst');
-                        if (!last) return err('Enter your last name.', 'aLast');
-                        if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return err('Enter an email address, like you@yourcompany.com.', 'aEmail');
-                        if (!site) return err('Enter your website.', 'aSite');
-                        hint.textContent = ''; hint.className = 'wu-form-hint';
-                        var notes = 'Gap list request\nWebsite: ' + site + (rivals ? '\nRivals: ' + rivals : '') + '\nPage: ' + location.pathname;
-                        track('gap_list_form_submit');
-                        if (!LIVE) { form.hidden = true; var d = document.getElementById('accessDone'); d.hidden = false; d.focus(); return; }
-
-                        function failed() {
-                            // Never a dead end: the visitor can still email the request.
-                            var body = 'Gap list request\nName: ' + first + ' ' + last + '\nWork email: ' + email + '\nWebsite: ' + site + (rivals ? '\nRivals: ' + rivals : '');
-                            var a = document.createElement('a');
-                            a.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Gap list request') + '&body=' + encodeURIComponent(body.replace(/\n/g, '\r\n'));
-                            a.textContent = 'email it to ' + TO;
-                            hint.textContent = "We couldn't send your request. Please try again, or ";
-                            hint.appendChild(a); hint.appendChild(document.createTextNode('.'));
-                            hint.className = 'wu-form-hint err';
-                            btn.disabled = false; btn.textContent = 'Get your top 10 gaps';
-                        }
-                        btn.disabled = true; btn.textContent = 'Sending…';
-                        if (!window.WhyUserHS) { track('gap_list_form_failed'); failed(); return; }
-                        window.WhyUserHS.submit({ cta: 'gap_list_request', email: email, firstname: first, lastname: last, notes: notes, extra: [] })
-                            .then(function () { window.location.href = '../../success.html'; })   /* success.html fires generate_lead */
-                            .catch(function () { track('gap_list_form_failed'); failed(); });
-                    });
-                })();
-                </script>
-                </div>
-                <p class="v3-kicker"><span style="color: var(--signal-red)">Fail</span> in the test. <span style="color: var(--signal-green-bright)">Win</span> in the market.</p>
-            </div>
+      <div class="bm-hero-grid">
+        <div>
+          <span class="section-eyebrow">Q4 2026 Benchmark &middot; 80 AI &amp; Dev Tool Companies &middot; 2,551 Checks</span>
+          <h1 class="bm-h1">Your site answers 90% of engineer questions, and leaves <em>1 in 3 budget questions</em> to competitors.</h1>
+          <p class="standfirst">We read the public pages of 80 Series A to C AI and developer tool companies and checked them against 32 common buyer questions. Three out of four missing answers are not trade secrets. A direct competitor already posts them in plain sight.</p>
+          <div class="bm-hero-actions">
+            <a class="btn btn-primary" href="#access">Get your free gap report &rarr;</a>
+            <a class="btn btn-ghost" href="#all-questions">Explore all 32 checks</a>
+          </div>
+          <div class="microrow">
+            <span>Checked 1&ndash;7 Dec 2026</span><span class="sep">&middot;</span>
+            <span>Free to read</span><span class="sep">&middot;</span>
+            <span>Every chart saves as PNG</span>
+          </div>
         </div>
-    </section>
+
+        <aside class="bm-hero-stats" aria-label="Headline benchmark metrics">
+          <div class="bm-stats-eyebrow">Study snapshot &middot; 80 companies &middot; 32 questions</div>
+          <div class="bm-stat-list">
+            <div class="bm-stat-row is-alert">
+              <div class="bm-stat-v">64%</div>
+              <div class="bm-stat-body">
+                <div class="bm-stat-label">Budget questions answered</div>
+                <div class="bm-stat-meta">208 gaps answered by competitors</div>
+                <div class="bm-stat-bar" aria-hidden="true"><span style="width:64%"></span></div>
+              </div>
+            </div>
+            <div class="bm-stat-row">
+              <div class="bm-stat-v">81%</div>
+              <div class="bm-stat-body">
+                <div class="bm-stat-label">Technical lead questions answered</div>
+                <div class="bm-stat-meta">166 gaps answered by competitors</div>
+                <div class="bm-stat-bar" aria-hidden="true"><span style="width:81%"></span></div>
+              </div>
+            </div>
+            <div class="bm-stat-row is-before-summary">
+              <div class="bm-stat-v">90%</div>
+              <div class="bm-stat-body">
+                <div class="bm-stat-label">Champion questions answered</div>
+                <div class="bm-stat-meta">51 gaps answered by competitors</div>
+                <div class="bm-stat-bar" aria-hidden="true"><span style="width:90%"></span></div>
+              </div>
+            </div>
+            <div class="bm-stat-row is-alert is-summary">
+              <div class="bm-stat-v">74%</div>
+              <div class="bm-stat-body">
+                <div class="bm-stat-label">Missing answers already posted by a competitor</div>
+                <div class="bm-stat-meta">425 of 572 open gaps</div>
+                <div class="bm-stat-bar" aria-hidden="true"><span style="width:74%"></span></div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- IN-PAGE SECTION TABS -->
+  <nav class="bm-jump" aria-label="Benchmark sections">
+    <div class="wrap bm-jump-inner">
+      <div class="bm-jump-links">
+        <a href="#findings" class="is-active" aria-current="location"><span class="bm-jump-n">01</span>Key findings</a>
+        <a href="#separators"><span class="bm-jump-n">02</span>Competitive gaps</a>
+        <a href="#ai-gap"><span class="bm-jump-n">03</span>AI &amp; AEO</a>
+        <a href="#surfaces"><span class="bm-jump-n">04</span>Where answers live</a>
+        <a href="#segments"><span class="bm-jump-n">05</span>Segments</a>
+        <a href="#all-questions"><span class="bm-jump-n">06</span>All 32 checks</a>
+        <a href="#method">Methodology</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- CHAPTER 01: BUYING COMMITTEE & LEADERSHIP PARADOX -->
+  <section class="bm-section" id="findings">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">01 &middot; The Executive Blind Spot</span>
+        <h2 class="h2">Sites win over engineers while leaving finance and procurement to competitors</h2>
+        <p>Across 80 companies, 73 sites (91%) answer fewer questions for the budget holder than for the engineer trying the product. Hiring a senior marketing leader widens that gap instead of closing it.</p>
+      </div>
+
+      <div class="bm-fig-grid">
+        <!-- FIGURE 1: Buying-Committee Cliff -->
+        <article class="bm-fig" id="fig-cliff">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 1 &middot; The Buying Committee Cliff</div>
+            <h3>Competitors answer budget gaps 3.3&times; more often than champion gaps</h3>
+            <div class="bm-fig-sub">Share of checks answered on a company&rsquo;s own site vs. answered only by a competitor (2,551 checks across 80 companies).</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 240" role="img" aria-label="Stacked horizontal bars showing Champion 90% answered and 8% competitor-answered, Technical Lead 81% answered and 15% competitor-answered, Budget Holder 64% answered and 26% competitor-answered.">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="16" y="14" font-size="12" fill="var(--bm-ink-soft)" font-weight="600">Answered on own site</text>
+              <rect x="166" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="182" y="14" font-size="12" fill="var(--bm-ink-soft)" font-weight="600">Competitor answers</text>
+              <rect x="330" y="4" width="11" height="11" rx="2" fill="var(--bm-track)"/>
+              <text x="346" y="14" font-size="12" fill="var(--bm-mute)" font-weight="500">Nobody answers</text>
+
+              <text x="0" y="54" font-size="13.5" font-weight="700" fill="var(--bm-ink)">Champion (8 Qs)</text>
+              <text x="540" y="54" text-anchor="end" font-size="12" fill="var(--bm-mute)">574 / 640 checks</text>
+              <rect x="0" y="62" width="486" height="28" rx="4" fill="var(--bm-brand-bar)"/>
+              <rect x="488" y="62" width="41" height="28" rx="3" fill="var(--bm-coral)"/>
+              <rect x="531" y="62" width="9" height="28" rx="3" fill="var(--bm-track)"/>
+              <text x="12" y="81" font-size="13" font-weight="700" fill="var(--bm-on-brand)">90%</text>
+              <text x="508" y="81" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-on-coral)">8%</text>
+
+              <text x="0" y="122" font-size="13.5" font-weight="700" fill="var(--bm-ink)">Technical Lead (14 Qs)</text>
+              <text x="540" y="122" text-anchor="end" font-size="12" fill="var(--bm-mute)">898 / 1,114 checks</text>
+              <rect x="0" y="130" width="437" height="28" rx="4" fill="var(--bm-brand-bar)"/>
+              <rect x="439" y="130" width="80" height="28" rx="3" fill="var(--bm-coral)"/>
+              <rect x="521" y="130" width="19" height="28" rx="3" fill="var(--bm-track)"/>
+              <text x="12" y="149" font-size="13" font-weight="700" fill="var(--bm-on-brand)">81%</text>
+              <text x="479" y="149" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-on-coral)">15%</text>
+
+              <text x="0" y="190" font-size="13.5" font-weight="700" fill="var(--bm-coral-txt)">Budget Holder (10 Qs)</text>
+              <text x="540" y="190" text-anchor="end" font-size="12" fill="var(--bm-mute)">507 / 797 checks</text>
+              <rect x="0" y="198" width="345" height="28" rx="4" fill="var(--bm-brand-bar)"/>
+              <rect x="347" y="198" width="140" height="28" rx="3" fill="var(--bm-coral)"/>
+              <rect x="489" y="198" width="51" height="28" rx="3" fill="var(--bm-track)"/>
+              <text x="12" y="217" font-size="13" font-weight="700" fill="var(--bm-on-brand)">64%</text>
+              <text x="417" y="217" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">26% competitor</text>
+              <text x="514" y="217" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--bm-mute)">10%</text>
+            </svg>
+          </div>
+          <div class="bm-callout">
+            <span><strong>91% of companies (73 of 80)</strong> score lower on Budget Holder than Champion. When finance asks for TCO, ROI, or top-tier pricing, a competitor&rsquo;s page usually answers first.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">WhyUser Q4 2026 Benchmark &middot; 80 companies &middot; 2,551 checks</span>
+            <button type="button" class="bm-save" data-save-fig="fig-cliff" title="Save chart image" aria-label="Save Figure 1 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 2: Marketing Hire Paradox -->
+        <article class="bm-fig" id="fig-hire">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 2 &middot; The Marketing Leader Paradox</div>
+            <h3>Hiring a marketing leader lifts champion answers +12 pts, while budget answers stall</h3>
+            <div class="bm-fig-sub">Average buyer question coverage by marketing leadership level across all 80 companies.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 240" role="img" aria-label="Grouped bar chart showing Champion vs Budget Holder proof across Founder/CEO-led (82% vs 62%), Head/Director of Marketing (92% vs 61%), and CMO/VP Marketing (94% vs 67%).">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="16" y="14" font-size="12" fill="var(--bm-ink-soft)" font-weight="600">Champion (8 Qs)</text>
+              <rect x="142" y="4" width="11" height="11" rx="2" fill="var(--bm-brand-soft)"/>
+              <text x="158" y="14" font-size="12" fill="var(--bm-ink-soft)" font-weight="600">Technical Lead (14 Qs)</text>
+              <rect x="312" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="328" y="14" font-size="12" fill="var(--bm-ink-soft)" font-weight="600">Budget Holder (10 Qs)</text>
+
+              <line x1="0" y1="46" x2="540" y2="46" stroke="var(--bm-grid)" stroke-width="1"/>
+              <line x1="0" y1="96" x2="540" y2="96" stroke="var(--bm-grid)" stroke-width="1"/>
+              <line x1="0" y1="146" x2="540" y2="146" stroke="var(--bm-grid)" stroke-width="1"/>
+              <line x1="0" y1="196" x2="540" y2="196" stroke="var(--bm-axis)" stroke-width="1"/>
+
+              <rect x="28" y="73" width="34" height="123" rx="3" fill="var(--bm-brand-bar)"/>
+              <text x="45" y="67" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">82%</text>
+              <rect x="66" y="77.5" width="34" height="118.5" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="83" y="71.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--bm-mute)">79%</text>
+              <rect x="104" y="103" width="34" height="93" rx="3" fill="var(--bm-coral)"/>
+              <text x="121" y="97" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">62%</text>
+              <text x="83" y="216" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Founder / CEO-led</text>
+              <text x="83" y="232" text-anchor="middle" font-size="11.5" fill="var(--bm-mute)">n = 24 &middot; 20-pt gap</text>
+
+              <rect x="212" y="58" width="34" height="138" rx="3" fill="var(--bm-brand-bar)"/>
+              <text x="229" y="52" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">92%</text>
+              <rect x="250" y="73" width="34" height="123" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="267" y="67" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--bm-mute)">82%</text>
+              <rect x="288" y="104.5" width="34" height="91.5" rx="3" fill="var(--bm-coral)"/>
+              <text x="305" y="98.5" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">61%</text>
+              <text x="267" y="216" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Head / Dir. Marketing</text>
+              <text x="267" y="232" text-anchor="middle" font-size="11.5" fill="var(--bm-coral-txt)" font-weight="600">n = 25 &middot; 31-pt gap</text>
+
+              <rect x="396" y="55" width="34" height="141" rx="3" fill="var(--bm-brand-bar)"/>
+              <text x="413" y="49" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">94%</text>
+              <rect x="434" y="74.5" width="34" height="121.5" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="451" y="68.5" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--bm-mute)">81%</text>
+              <rect x="472" y="95.5" width="34" height="100.5" rx="3" fill="var(--bm-coral)"/>
+              <text x="489" y="89.5" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">67%</text>
+              <text x="451" y="216" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--bm-ink)">CMO / VP Marketing</text>
+              <text x="451" y="232" text-anchor="middle" font-size="11.5" fill="var(--bm-mute)">n = 31 &middot; 27-pt gap</text>
+            </svg>
+          </div>
+          <div class="bm-callout">
+            <span><strong>The 40 pt new leader gap:</strong> Marketing leaders in their first 9 months (n = 15) reach <strong>97%</strong> on champion questions, but only <strong>57%</strong> on budget questions. Company stage barely moves it either: Series A to C+ lifts budget answers by just +7 pts (62% &rarr; 69%).</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Leadership &amp; tenure mapped across all 80 audited companies</span>
+            <button type="button" class="bm-save" data-save-fig="fig-hire" title="Save chart image" aria-label="Save Figure 2 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 02: COMPETITIVE REALITY & WHAT SEPARATES LEADERS -->
+  <section class="bm-section" id="separators">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">02 &middot; What Separates the Leaders</span>
+        <h2 class="h2">Direct peers are answering the buying questions your site leaves vague</h2>
+        <p>Almost every company here already has public API docs (100%) and a free way to start (99%). Leaders pull ahead on clear pricing, SLAs, and proof. When you hide numbers or stay vague, similar startups step in with the answer.</p>
+      </div>
+
+      <div class="bm-fig-grid">
+        <!-- FIGURE 3: Top 20% vs Bottom 31% Dumbbell Plot -->
+        <article class="bm-fig" id="fig-separators">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 3 &middot; Top 20% vs. Bottom 31%</div>
+            <h3>Six checks separate the top sites by 44 to 68 points</h3>
+            <div class="bm-fig-sub">Pass rates for the top 20% (28+ of 32, n = 16) vs. bottom 31% (23 or fewer, n = 25). Half of these gaps are simple page updates.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 288" role="img" aria-label="Dumbbell chart comparing Top 20% vs Bottom 31% pass rates across Support SLA, TCO, Analyst/G2, Cloud Marketplace, AI Accuracy, Migration Guide, ROI white space, and API Docs table stakes.">
+              <circle cx="7" cy="10" r="5" fill="var(--bm-dot-low)"/>
+              <text x="18" y="14" font-size="12" fill="var(--bm-mute)" font-weight="600">Bottom 31% (&le;23/32, n=25)</text>
+              <circle cx="206" cy="10" r="5" fill="var(--bm-brand-bar)"/>
+              <text x="217" y="14" font-size="12" fill="var(--bm-ink)" font-weight="600">Top 20% (&ge;28/32, n=16)</text>
+
+              <line x1="180" y1="30" x2="180" y2="262" stroke="var(--bm-axis)"/>
+              <line x1="322.5" y1="30" x2="322.5" y2="262" stroke="var(--bm-grid)" stroke-dasharray="3 3"/>
+              <line x1="465" y1="30" x2="465" y2="262" stroke="var(--bm-grid)"/>
+              <text x="180" y="278" text-anchor="middle" font-size="11" fill="var(--bm-mute)">0%</text>
+              <text x="322.5" y="278" text-anchor="middle" font-size="11" fill="var(--bm-mute)">50%</text>
+              <text x="465" y="278" text-anchor="middle" font-size="11" fill="var(--bm-mute)">100%</text>
+
+              <text x="0" y="50" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Support SLA times</text>
+              <line x1="237" y1="46" x2="430.8" y2="46" stroke="var(--bm-brand-line)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="237" cy="46" r="5.5" fill="var(--bm-dot-low)"/>
+              <circle cx="430.8" cy="46" r="6" fill="var(--bm-brand-bar)"/>
+              <text x="226" y="50" text-anchor="end" font-size="11" fill="var(--bm-mute)">20%</text>
+              <text x="441" y="50" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">88%</text>
+              <text x="538" y="50" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-good-txt)">+68</text>
+
+              <text x="0" y="78" font-size="12.5" font-weight="600" fill="var(--bm-ink)">TCO / dollar total</text>
+              <line x1="305.4" y1="74" x2="465" y2="74" stroke="var(--bm-brand-line)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="305.4" cy="74" r="5.5" fill="var(--bm-dot-low)"/>
+              <circle cx="465" cy="74" r="6" fill="var(--bm-brand-bar)"/>
+              <text x="294" y="78" text-anchor="end" font-size="11" fill="var(--bm-mute)">44%</text>
+              <text x="475" y="78" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">100%</text>
+              <text x="538" y="78" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-good-txt)">+56</text>
+
+              <text x="0" y="106" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Analyst / G2 rating</text>
+              <line x1="237" y1="102" x2="393.8" y2="102" stroke="var(--bm-brand-line)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="237" cy="102" r="5.5" fill="var(--bm-dot-low)"/>
+              <circle cx="393.8" cy="102" r="6" fill="var(--bm-brand-bar)"/>
+              <text x="226" y="106" text-anchor="end" font-size="11" fill="var(--bm-mute)">20%</text>
+              <text x="404" y="106" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">75%</text>
+              <text x="538" y="106" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-good-txt)">+55</text>
+
+              <text x="0" y="134" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Cloud marketplace</text>
+              <line x1="271.2" y1="130" x2="410.9" y2="130" stroke="var(--bm-brand-line)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="271.2" cy="130" r="5.5" fill="var(--bm-dot-low)"/>
+              <circle cx="410.9" cy="130" r="6" fill="var(--bm-brand-bar)"/>
+              <text x="260" y="134" text-anchor="end" font-size="11" fill="var(--bm-mute)">32%</text>
+              <text x="421" y="134" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">81%</text>
+              <text x="538" y="134" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-good-txt)">+49</text>
+
+              <text x="0" y="162" font-size="12.5" font-weight="600" fill="var(--bm-ink)">AI accuracy evals</text>
+              <line x1="291.2" y1="158" x2="428" y2="158" stroke="var(--bm-brand-line)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="291.2" cy="158" r="5.5" fill="var(--bm-dot-low)"/>
+              <circle cx="428" cy="158" r="6" fill="var(--bm-brand-bar)"/>
+              <text x="280" y="162" text-anchor="end" font-size="11" fill="var(--bm-mute)">39%</text>
+              <text x="438" y="162" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">87%</text>
+              <text x="538" y="162" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-good-txt)">+48</text>
+
+              <text x="0" y="190" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Migration guide</text>
+              <line x1="339.6" y1="186" x2="465" y2="186" stroke="var(--bm-brand-line)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="339.6" cy="186" r="5.5" fill="var(--bm-dot-low)"/>
+              <circle cx="465" cy="186" r="6" fill="var(--bm-brand-bar)"/>
+              <text x="328" y="190" text-anchor="end" font-size="11" fill="var(--bm-mute)">56%</text>
+              <text x="475" y="190" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">100%</text>
+              <text x="538" y="190" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-good-txt)">+44</text>
+
+              <line x1="0" y1="208" x2="540" y2="208" stroke="var(--bm-axis)" stroke-dasharray="2 3"/>
+
+              <text x="0" y="229" font-size="12" font-weight="600" fill="var(--bm-coral-txt)">ROI / payback (open)</text>
+              <line x1="259.8" y1="225" x2="288.3" y2="225" stroke="var(--bm-coral-soft)" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="259.8" cy="225" r="5" fill="var(--bm-dot-low)"/>
+              <circle cx="288.3" cy="225" r="5.5" fill="var(--bm-coral)"/>
+              <text x="249" y="229" text-anchor="end" font-size="11" fill="var(--bm-mute)">28%</text>
+              <text x="299" y="229" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">38%</text>
+              <text x="538" y="229" text-anchor="end" font-size="11" fill="var(--bm-coral-txt)">White space</text>
+
+              <text x="0" y="254" font-size="12" fill="var(--bm-mute)">Public API docs</text>
+              <circle cx="465" cy="250" r="5.5" fill="var(--bm-brand-bar)"/>
+              <text x="453" y="254" text-anchor="end" font-size="11" fill="var(--bm-mute)">100% vs 100%</text>
+              <text x="538" y="254" text-anchor="end" font-size="11" fill="var(--bm-mute)">Table stakes</text>
+            </svg>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Every top-quintile site (100%) publishes TCO/dollar sizing and a competitor migration guide</span>
+            <button type="button" class="bm-save" data-save-fig="fig-separators" title="Save chart image" aria-label="Save Figure 3 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 4: The "Contact Sales" Backfire -->
+        <article class="bm-fig" id="fig-contact-sales">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 4 &middot; The &ldquo;Contact Sales&rdquo; Penalty</div>
+            <h3>Hiding pricing drops cost clarity by 48 points</h3>
+            <div class="bm-fig-sub">Pass rates for companies with public pricing (n = 62) vs. sites that hide pricing behind &ldquo;Contact sales&rdquo; (n = 18).</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 288" role="img" aria-label="Paired horizontal bars showing Public Pricing companies outperform Gated Pricing companies on TCO (76% vs 28%), Spend Cap (72% vs 59%), Marketplace (63% vs 50%), AI Accuracy (53% vs 39%), and Top-Tier Price (18% vs 0%), while Gated leads on ROI (44% vs 26%).">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="16" y="14" font-size="12" fill="var(--bm-ink)" font-weight="600">Public pricing (n = 62)</text>
+              <rect x="178" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="194" y="14" font-size="12" fill="var(--bm-ink-soft)" font-weight="600">Gated / Contact sales (n = 18)</text>
+
+              <text x="0" y="54" font-size="12.5" font-weight="700" fill="var(--bm-ink)">TCO / dollar total</text>
+              <rect x="156" y="38" width="228" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="390" y="47" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">76%</text>
+              <rect x="156" y="52" width="84" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="246" y="61" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">28%</text>
+              <text x="538" y="54" text-anchor="end" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">&minus;48 pts</text>
+
+              <text x="0" y="94" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Top-tier price</text>
+              <rect x="156" y="78" width="54" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="216" y="87" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">18%</text>
+              <rect x="156" y="92" width="3" height="11" rx="1" fill="var(--bm-coral)"/>
+              <text x="166" y="101" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">0%</text>
+              <text x="538" y="94" text-anchor="end" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">&minus;18 pts</text>
+
+              <text x="0" y="134" font-size="12.5" font-weight="600" fill="var(--bm-ink)">AI accuracy evals</text>
+              <rect x="156" y="118" width="159" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="321" y="127" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">53%</text>
+              <rect x="156" y="132" width="117" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="279" y="141" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">39%</text>
+              <text x="538" y="134" text-anchor="end" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">&minus;14 pts</text>
+
+              <text x="0" y="174" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Spend cap / ceiling</text>
+              <rect x="156" y="158" width="216" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="378" y="167" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">72%</text>
+              <rect x="156" y="172" width="177" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="339" y="181" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">59%</text>
+              <text x="538" y="174" text-anchor="end" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">&minus;13 pts</text>
+
+              <text x="0" y="214" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Cloud marketplace</text>
+              <rect x="156" y="198" width="189" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="351" y="207" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">63%</text>
+              <rect x="156" y="212" width="150" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="312" y="221" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">50%</text>
+              <text x="538" y="214" text-anchor="end" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">&minus;13 pts</text>
+
+              <line x1="0" y1="238" x2="540" y2="238" stroke="var(--bm-axis)" stroke-dasharray="2 3"/>
+
+              <text x="0" y="266" font-size="12" fill="var(--bm-mute)">ROI / payback (only win)</text>
+              <rect x="156" y="250" width="78" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="240" y="259" font-size="11" fill="var(--bm-mute)">26%</text>
+              <rect x="156" y="264" width="132" height="11" rx="2" fill="var(--bm-good)"/>
+              <text x="294" y="273" font-size="11" font-weight="700" fill="var(--bm-good-txt)">44%</text>
+              <text x="538" y="266" text-anchor="end" font-size="12" font-weight="700" fill="var(--bm-good-txt)">+18 pts</text>
+            </svg>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Other budget-holder checks average 64.8% (public pricing) vs. 53.5% (gated)</span>
+            <button type="button" class="bm-save" data-save-fig="fig-contact-sales" title="Save chart image" aria-label="Save Figure 4 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 5: Peers vs. Giants -->
+        <article class="bm-fig" id="fig-peers-vs-giants">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 5 &middot; Peers vs. Cloud Giants</div>
+            <h3>Direct peers answer 70% of the gaps your site leaves open</h3>
+            <div class="bm-fig-sub">Share of 425 competitor answers coming from similar VC backed peers vs. cloud giants and public incumbents alone.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 318" role="img" aria-label="100 percent stacked horizontal bar chart showing direct peers dominate 8 of 10 top competitor-answered questions (74% to 93% peer coverage), while hyperscalers and incumbents dominate only ROI (55%) and top-tier pricing (56%).">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="16" y="14" font-size="11.5" fill="var(--bm-ink)" font-weight="600">Direct peer only (52%)</text>
+              <rect x="158" y="4" width="11" height="11" rx="2" fill="var(--bm-coral-soft)"/>
+              <text x="174" y="14" font-size="11.5" fill="var(--bm-ink-soft)" font-weight="600">Peer + giant (19%)</text>
+              <rect x="298" y="4" width="11" height="11" rx="2" fill="var(--bm-track)"/>
+              <text x="314" y="14" font-size="11.5" fill="var(--bm-mute)" font-weight="600">Giant only (30%)</text>
+
+              <text x="0" y="47" font-size="12" font-weight="600" fill="var(--bm-ink)">Migration guide (14)</text>
+              <rect x="150" y="34" width="202" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="353" y="34" width="89" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="443" y="34" width="21" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="47" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">93% peer</text>
+
+              <text x="0" y="73" font-size="12" font-weight="600" fill="var(--bm-ink)">Rollout timeline (16)</text>
+              <rect x="150" y="60" width="235" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="386" y="60" width="39" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="426" y="60" width="38" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="73" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">88% peer</text>
+
+              <text x="0" y="99" font-size="12" font-weight="600" fill="var(--bm-ink)">AI accuracy eval (20)</text>
+              <rect x="150" y="86" width="204" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="355" y="86" width="62" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="418" y="86" width="46" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="99" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">85% peer</text>
+
+              <text x="0" y="125" font-size="12" font-weight="600" fill="var(--bm-ink)">Cloud marketplace (26)</text>
+              <rect x="150" y="112" width="205" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="356" y="112" width="60" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="417" y="112" width="47" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="125" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">85% peer</text>
+
+              <text x="0" y="151" font-size="12" font-weight="600" fill="var(--bm-ink)">TCO at scale (18)</text>
+              <rect x="150" y="138" width="244" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="395" y="138" width="17" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="413" y="138" width="51" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="151" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">83% peer</text>
+
+              <text x="0" y="177" font-size="12" font-weight="600" fill="var(--bm-ink)">Public pricing (17)</text>
+              <rect x="150" y="164" width="129" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="280" y="164" width="110" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="391" y="164" width="73" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="177" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">77% peer</text>
+
+              <text x="0" y="203" font-size="12" font-weight="600" fill="var(--bm-ink)">Support SLA (29)</text>
+              <rect x="150" y="190" width="184" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="335" y="190" width="53" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="389" y="190" width="75" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="203" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">76% peer</text>
+
+              <text x="0" y="229" font-size="12" font-weight="600" fill="var(--bm-ink)">Spend cap (19)</text>
+              <rect x="150" y="216" width="198" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="349" y="216" width="32" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="382" y="216" width="82" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="229" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">74% peer</text>
+
+              <line x1="0" y1="246" x2="540" y2="246" stroke="var(--bm-axis)" stroke-dasharray="3 3"/>
+
+              <text x="0" y="270" font-size="12" font-weight="600" fill="var(--bm-mute)">ROI / payback (38)</text>
+              <rect x="150" y="257" width="107" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="258" y="257" width="32" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="291" y="257" width="173" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="270" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-mute)">55% giant</text>
+
+              <text x="0" y="296" font-size="12" font-weight="600" fill="var(--bm-mute)">Top-tier price (39)</text>
+              <rect x="150" y="283" width="80" height="16" rx="2" fill="var(--bm-coral)"/>
+              <rect x="231" y="283" width="56" height="16" rx="1" fill="var(--bm-coral-soft)"/>
+              <rect x="288" y="283" width="176" height="16" rx="2" fill="var(--bm-track)"/>
+              <text x="538" y="296" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-mute)">56% giant</text>
+            </svg>
+          </div>
+          <div class="bm-callout">
+            <span><strong>Over half of all competitor answers (51.5%, or 219 of 425)</strong> come from direct startup peers alone, with no cloud giant or public incumbent involved.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Classified across all 425 competitor-answered gaps in the 80-company cohort</span>
+            <button type="button" class="bm-save" data-save-fig="fig-peers-vs-giants" title="Save chart image" aria-label="Save Figure 5 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 6: The "Almost Answered" Trap -->
+        <article class="bm-fig" id="fig-almost-answered">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 6 &middot; Almost Answered</div>
+            <h3>Most gaps are not missing topics. They are vague claims without proof.</h3>
+            <div class="bm-fig-sub">How often a site mentions a topic without the concrete detail buyers and AI tools need, plus where companies beat every competitor.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 318" role="img" aria-label="Stacked horizontal bars showing 90% of uptime SLA gaps omit service credits, 87% of top-tier pricing gaps gate the top tier behind Contact Sales, and 73% of support SLA gaps omit response times, followed by a breakdown showing 48% of unilateral competitive moats come from pricing, TCO, or spend clarity.">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="16" y="14" font-size="11.5" fill="var(--bm-ink)" font-weight="600">Vague promise, missing proof</text>
+              <rect x="202" y="4" width="11" height="11" rx="2" fill="var(--bm-track)"/>
+              <text x="218" y="14" font-size="11.5" fill="var(--bm-mute)" font-weight="600">Not mentioned on site</text>
+
+              <text x="0" y="44" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Uptime SLA gaps (n = 52)</text>
+              <text x="540" y="44" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">States uptime % / SLA, omits credits</text>
+              <rect x="0" y="52" width="486" height="24" rx="4" fill="var(--bm-coral)"/>
+              <rect x="488" y="52" width="52" height="24" rx="3" fill="var(--bm-track)"/>
+              <text x="12" y="69" font-size="12.5" font-weight="700" fill="var(--bm-on-coral)">90% half-answered (47/52)</text>
+              <text x="514" y="69" text-anchor="middle" font-size="11" font-weight="600" fill="var(--bm-mute)">10%</text>
+
+              <text x="0" y="102" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Top-tier pricing gaps (n = 68)</text>
+              <text x="540" y="102" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">Shows entry price, gates top tier</text>
+              <rect x="0" y="110" width="468" height="24" rx="4" fill="var(--bm-coral)"/>
+              <rect x="470" y="110" width="70" height="24" rx="3" fill="var(--bm-track)"/>
+              <text x="12" y="127" font-size="12.5" font-weight="700" fill="var(--bm-on-coral)">87% gated at top tier (59/68)</text>
+              <text x="505" y="127" text-anchor="middle" font-size="11" font-weight="600" fill="var(--bm-mute)">13%</text>
+
+              <text x="0" y="160" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Support SLA gaps (n = 33)</text>
+              <text x="540" y="160" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">&ldquo;Priority / 24&times;7&rdquo;, no response times</text>
+              <rect x="0" y="168" width="392" height="24" rx="4" fill="var(--bm-coral)"/>
+              <rect x="394" y="168" width="146" height="24" rx="3" fill="var(--bm-track)"/>
+              <text x="12" y="185" font-size="12.5" font-weight="700" fill="var(--bm-on-coral)">73% vague promise (24/33)</text>
+              <text x="467" y="185" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--bm-mute)">27% silent</text>
+
+              <line x1="0" y1="212" x2="540" y2="212" stroke="var(--bm-axis)"/>
+              <text x="0" y="234" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">Where unilateral moats come from (80 audits &middot; 66 beat all competitors)</text>
+
+              <rect x="0" y="244" width="256" height="28" rx="4" fill="var(--bm-brand-bar)"/>
+              <rect x="258" y="244" width="121" height="28" rx="2" fill="var(--bm-brand-mid)"/>
+              <rect x="381" y="244" width="87" height="28" rx="2" fill="var(--bm-brand-soft)"/>
+              <rect x="470" y="244" width="58" height="28" rx="2" fill="var(--bm-brand-pale)"/>
+              <rect x="530" y="244" width="10" height="28" rx="2" fill="var(--bm-track)"/>
+              <text x="12" y="263" font-size="12.5" font-weight="700" fill="var(--bm-on-brand)">48% Pricing / TCO / Cap</text>
+              <text x="318" y="263" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-on-brand)">23%</text>
+              <text x="424" y="263" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--bm-on-soft)">16%</text>
+              <text x="499" y="263" text-anchor="middle" font-size="11" font-weight="700" fill="var(--bm-on-soft)">11%</text>
+
+              <rect x="0" y="286" width="9" height="9" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="14" y="295" font-size="11" fill="var(--bm-ink-soft)">Pricing/TCO (38)</text>
+              <rect x="112" y="286" width="9" height="9" rx="2" fill="var(--bm-brand-mid)"/>
+              <text x="126" y="295" font-size="11" fill="var(--bm-ink-soft)">Compare/Switch (18)</text>
+              <rect x="248" y="286" width="9" height="9" rx="2" fill="var(--bm-brand-soft)"/>
+              <text x="262" y="295" font-size="11" fill="var(--bm-ink-soft)">Product/Tech (13)</text>
+              <rect x="366" y="286" width="9" height="9" rx="2" fill="var(--bm-brand-pale)"/>
+              <text x="380" y="295" font-size="11" fill="var(--bm-ink-soft)">ROI/Proof (9)</text>
+              <rect x="462" y="286" width="9" height="9" rx="2" fill="var(--bm-track)"/>
+              <text x="476" y="295" font-size="11" fill="var(--bm-mute)">Trust (2)</text>
+            </svg>
+          </div>
+          <div class="bm-callout brand">
+            <span><strong>One clear sentence can set you apart:</strong> 83% of companies (66 of 80) beat every competitor on at least one check, and nearly half (38 of 80) do it by publishing clear prices, total cost, or spend caps.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Audit notes across confirmed gaps + 80 unmatched-strength checks</span>
+            <button type="button" class="bm-save" data-save-fig="fig-almost-answered" title="Save chart image" aria-label="Save Figure 6 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- MID-PAGE CONVERSION CTA -->
+  <section class="bm-mid-wrap" aria-label="Request your company benchmark">
+    <div class="wrap">
+      <div class="bm-mid-cta">
+        <div>
+          <span class="bm-mid-k">Where does your site stand?</span>
+          <h3>Get your top 10 buyer gaps in 24 hours</h3>
+          <div class="bm-mid-copy">We check your public pages against all 32 questions and 3 to 5 direct competitors. Free for one product, sent straight to your work inbox.</div>
+        </div>
+        <a class="btn btn-primary btn-lg" href="#access">Request my free report <i class="fa-solid fa-arrow-right" style="font-size:12px" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 03: AI SEARCH & AI CREDIBILITY -->
+  <section class="bm-section" id="ai-gap">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">03 &middot; AI Search &amp; AI Trust</span>
+        <h2 class="h2">AI search still cites your site, only to tell buyers the answer is missing</h2>
+        <p>Showing up in AI answers is not enough. When we checked 341 missing site facts in Google AI Mode, three out of four produced a hollow citation, and 62% of companies pitching AI still miss basic trust checks.</p>
+      </div>
+
+      <div class="bm-fig-grid">
+        <!-- FIGURE 7: AEO Illusion -->
+        <article class="bm-fig" id="fig-aeo">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 7 &middot; Hollow Citations</div>
+            <h3>74% of gaps lead to hollow citations in Google AI Mode, and 26% drop your domain</h3>
+            <div class="bm-fig-sub">341 confirmed site gaps checked in Google AI Mode, plus the topics where domains disappear most often (n &ge; 12).</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 278" role="img" aria-label="Split bar showing 74.2% Hollow Citation (253 of 341) vs 25.8% Domain Erased (88 of 341) in Google AI Mode, followed by top domain erasure topics led by Analyst/G2 at 84%.">
+              <text x="0" y="14" font-size="12" font-weight="700" fill="var(--bm-ink)">What Google AI Mode does when your page omits the fact (n = 341 gaps)</text>
+              <rect x="0" y="24" width="400" height="34" rx="5" fill="var(--bm-hollow)"/>
+              <rect x="403" y="24" width="137" height="34" rx="5" fill="var(--bm-coral)"/>
+              <text x="14" y="46" font-size="13.5" font-weight="700" fill="var(--bm-on-brand)">74.2% Hollow Citation (253)</text>
+              <text x="471" y="46" text-anchor="middle" font-size="12.5" font-weight="700" fill="var(--bm-on-coral)">25.8% Erased</text>
+              <text x="0" y="75" font-size="11.5" fill="var(--bm-mute)">Cites your URL, but answers &ldquo;not disclosed / contact sales&rdquo;</text>
+              <text x="540" y="75" text-anchor="end" font-size="11.5" fill="var(--bm-coral-txt)" font-weight="600">0 own URLs cited (88)</text>
+
+              <text x="0" y="108" font-size="12" font-weight="700" fill="var(--bm-ink)">Where your domain disappears completely (% Domain Erased, topics with n &ge; 12)</text>
+
+              <text x="0" y="136" font-size="12" font-weight="600" fill="var(--bm-ink)">Analyst / G2 rating</text>
+              <rect x="152" y="124" width="286" height="16" rx="3" fill="var(--bm-coral)"/>
+              <text x="445" y="136" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">84% (16/19)</text>
+
+              <text x="0" y="162" font-size="12" font-weight="600" fill="var(--bm-ink)">Time to first result</text>
+              <rect x="152" y="150" width="142" height="16" rx="3" fill="var(--bm-coral-mid)"/>
+              <text x="301" y="162" font-size="12" font-weight="700" fill="var(--bm-ink-soft)">42% (5/12)</text>
+
+              <text x="0" y="188" font-size="12" font-weight="600" fill="var(--bm-ink)">Uptime SLA + credits</text>
+              <rect x="152" y="176" width="130" height="16" rx="3" fill="var(--bm-coral-mid)"/>
+              <text x="289" y="188" font-size="12" font-weight="700" fill="var(--bm-ink-soft)">38% (8/21)</text>
+
+              <text x="0" y="214" font-size="12" font-weight="600" fill="var(--bm-ink)">ROI / payback</text>
+              <rect x="152" y="202" width="125" height="16" rx="3" fill="var(--bm-coral-mid)"/>
+              <text x="284" y="214" font-size="12" font-weight="700" fill="var(--bm-ink-soft)">37% (11/30)</text>
+
+              <text x="0" y="240" font-size="12" font-weight="600" fill="var(--bm-ink)">Measured performance</text>
+              <rect x="152" y="228" width="113" height="16" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="272" y="240" font-size="12" font-weight="600" fill="var(--bm-mute)">33% (5/15)</text>
+
+              <text x="0" y="266" font-size="12" font-weight="600" fill="var(--bm-ink)">Migration &amp; AI accuracy</text>
+              <rect x="152" y="254" width="105" height="16" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="264" y="266" font-size="12" font-weight="600" fill="var(--bm-mute)">31% each (4/13)</text>
+            </svg>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Cross-checked on live Google AI Mode answers &middot; n = 341 confirmed gaps</span>
+            <button type="button" class="bm-save" data-save-fig="fig-aeo" title="Save chart image" aria-label="Save Figure 7 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 8: 2x2 AI Credibility Matrix -->
+        <article class="bm-fig" id="fig-ai-matrix">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 8 &middot; AI Trust Matrix</div>
+            <h3>62% of sites pitching AI miss at least one basic trust check</h3>
+            <div class="bm-fig-sub">77 companies with AI features mapped by whether they state their data training policy and share named accuracy tests.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 278" role="img" aria-label="2 by 2 AI Credibility Matrix across 77 AI-applicable companies: 38% AI-Credible (29), 31% Safe Unproven (24), 19% Pure AI Hype (15), 12% Proven Opaque (9).">
+              <text x="12" y="128" transform="rotate(-90 12 128)" text-anchor="middle" font-size="10.5" font-weight="700" letter-spacing="0.7" fill="var(--bm-mute)">DISCLOSES AI TRAINING POLICY &uarr;</text>
+
+              <rect x="28" y="4" width="250" height="118" rx="10" fill="var(--bm-q1-bg)" stroke="var(--bm-q1-bd)"/>
+              <text x="44" y="40" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="var(--bm-ink)">31%</text>
+              <text x="262" y="34" text-anchor="end" font-size="12" font-weight="600" fill="var(--bm-mute)">24 of 77</text>
+              <text x="44" y="64" font-size="14" font-weight="700" fill="var(--bm-ink)">Safe, Unproven</text>
+              <text x="44" y="84" font-size="11.8" fill="var(--bm-mute)">States data isn&rsquo;t used to train models,</text>
+              <text x="44" y="101" font-size="11.8" fill="var(--bm-mute)">but publishes no named accuracy eval.</text>
+
+              <rect x="290" y="4" width="250" height="118" rx="10" fill="var(--bm-q2-bg)" stroke="var(--bm-q2-bd)"/>
+              <text x="306" y="40" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="var(--bm-brand-txt)">38%</text>
+              <text x="524" y="34" text-anchor="end" font-size="12" font-weight="600" fill="var(--bm-mute)">29 of 77</text>
+              <text x="306" y="64" font-size="14" font-weight="700" fill="var(--bm-ink)">AI-Credible</text>
+              <text x="306" y="84" font-size="11.8" fill="var(--bm-mute)">Passes both: explicit training policy</text>
+              <text x="306" y="101" font-size="11.8" fill="var(--bm-mute)">plus named-dataset accuracy numbers.</text>
+
+              <rect x="28" y="134" width="250" height="118" rx="10" fill="var(--bm-q3-bg)" stroke="var(--bm-q3-bd)"/>
+              <text x="44" y="170" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="var(--bm-coral-txt)">19%</text>
+              <text x="262" y="164" text-anchor="end" font-size="12" font-weight="600" fill="var(--bm-mute)">15 of 77</text>
+              <text x="44" y="194" font-size="14" font-weight="700" fill="var(--bm-ink)">Pure AI Hype</text>
+              <text x="44" y="214" font-size="11.8" fill="var(--bm-mute)">Pitches AI on homepage, yet omits both</text>
+              <text x="44" y="231" font-size="11.8" fill="var(--bm-mute)">training boundaries and accuracy evals.</text>
+
+              <rect x="290" y="134" width="250" height="118" rx="10" fill="var(--bm-q4-bg)" stroke="var(--bm-q4-bd)"/>
+              <text x="306" y="170" font-family="Fraunces, Georgia, serif" font-size="30" font-weight="600" fill="var(--bm-ink)">12%</text>
+              <text x="524" y="164" text-anchor="end" font-size="12" font-weight="600" fill="var(--bm-mute)">9 of 77</text>
+              <text x="306" y="194" font-size="14" font-weight="700" fill="var(--bm-ink)">Proven, Opaque</text>
+              <text x="306" y="214" font-size="11.8" fill="var(--bm-mute)">Publishes named AI accuracy evals,</text>
+              <text x="306" y="231" font-size="11.8" fill="var(--bm-mute)">but omits customer-data training policy.</text>
+
+              <text x="28" y="272" font-size="11.5" font-weight="600" fill="var(--bm-mute)">&larr; No named accuracy evals</text>
+              <text x="540" y="272" text-anchor="end" font-size="11.5" font-weight="600" fill="var(--bm-mute)">Publishes named accuracy evals &rarr;</text>
+            </svg>
+          </div>
+          <div class="bm-callout brand">
+            <span><strong>AI native vs. traditional infra:</strong> AI and agent sites (n = 25) beat traditional infra by <strong>+28 pts</strong> on accuracy tests (68% vs. 40%), but trail by <strong>&minus;33 pts</strong> on support SLAs (36% vs. 69%) and <strong>&minus;20 pts</strong> on engineer quotes.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">77 AI-applicable companies (3 non-AI products excluded)</span>
+            <button type="button" class="bm-save" data-save-fig="fig-ai-matrix" title="Save chart image" aria-label="Save Figure 8 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTER 04: WHERE PROOF LIVES, HIDES & SHIPS FAST -->
+  <section class="bm-section" id="surfaces">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">04 &middot; Where Answers Live</span>
+        <h2 class="h2">93.5% of buyer answers live off the homepage, and blog proof gets missed</h2>
+        <p>Before redesigning your homepage, look at where the 1,979 verified answers actually sit. Nearly half live on docs, pricing, and trust pages, while answers buried in blog posts get missed 33&times; more often than answers on <code>/pricing</code>.</p>
+      </div>
+
+      <div class="bm-fig-grid">
+        <!-- FIGURE 9: Where Proof Lives -->
+        <article class="bm-fig" id="fig-surfaces">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 9 &middot; Beyond the Homepage</div>
+            <h3>Only 6.5% of buyer proof sits on the homepage</h3>
+            <div class="bm-fig-sub">Where all 1,979 verified answers live across the 80 sites. Nearly half (45%) sit on docs, pricing, and trust pages.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 278" role="img" aria-label="Horizontal bar chart showing Docs & dev portal at 20.1%, Product & solutions 18.5%, Pricing & plans 15.0%, Customers/ROI/TCO 10.1%, Blog & benchmarks 10.1%, Trust/legal/support 9.7%, Comparison/vs 9.6%, Homepage 6.5%, External 0.5%.">
+              <text x="0" y="21" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Docs &amp; dev portal</text>
+              <rect x="160" y="9" width="281" height="17" rx="3" fill="var(--bm-brand-bar)"/>
+              <text x="448" y="22" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">20.1% (398)</text>
+
+              <text x="0" y="51" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Product &amp; solutions</text>
+              <rect x="160" y="39" width="259" height="17" rx="3" fill="var(--bm-brand-mid)"/>
+              <text x="426" y="52" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">18.5% (366)</text>
+
+              <text x="0" y="81" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Pricing &amp; plans</text>
+              <rect x="160" y="69" width="210" height="17" rx="3" fill="var(--bm-brand-bar)"/>
+              <text x="377" y="82" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">15.0% (296)</text>
+
+              <text x="0" y="111" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Customers / ROI / TCO</text>
+              <rect x="160" y="99" width="141" height="17" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="308" y="112" font-size="12" font-weight="600" fill="var(--bm-mute)">10.1% (200)</text>
+
+              <text x="0" y="141" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Blog &amp; benchmarks</text>
+              <rect x="160" y="129" width="141" height="17" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="308" y="142" font-size="12" font-weight="600" fill="var(--bm-mute)">10.1% (199)</text>
+
+              <text x="0" y="171" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Trust, legal &amp; support</text>
+              <rect x="160" y="159" width="136" height="17" rx="3" fill="var(--bm-brand-bar)"/>
+              <text x="303" y="172" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">9.7% (192)</text>
+
+              <text x="0" y="201" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Comparison / vs pages</text>
+              <rect x="160" y="189" width="134" height="17" rx="3" fill="var(--bm-brand-soft)"/>
+              <text x="301" y="202" font-size="12" font-weight="600" fill="var(--bm-mute)">9.6% (190)</text>
+
+              <text x="0" y="231" font-size="12.5" font-weight="700" fill="var(--bm-coral-txt)">Homepage</text>
+              <rect x="160" y="219" width="91" height="17" rx="3" fill="var(--bm-coral)"/>
+              <text x="258" y="232" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">6.5% (129)</text>
+
+              <text x="0" y="261" font-size="12" fill="var(--bm-mute)">External G2 / Marketplace</text>
+              <rect x="160" y="249" width="7" height="17" rx="2" fill="var(--bm-track)"/>
+              <text x="174" y="262" font-size="11.5" fill="var(--bm-mute)">0.5% (9)</text>
+            </svg>
+          </div>
+          <div class="bm-callout brand">
+            <span><strong>Pricing carries 30% of all Budget-Holder proof</strong> (152 of 507 verified EB answers). Highlighted bars show the three utility surfaces that hold <strong>44.8%</strong> of all site proof.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Classified from n = 1,979 verified own-site citation URLs</span>
+            <button type="button" class="bm-save" data-save-fig="fig-surfaces" title="Save chart image" aria-label="Save Figure 9 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 10: PMM Sprint Backlog -->
+        <article class="bm-fig" id="fig-pmm-backlog">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 10 &middot; Fast Marketing Fixes</div>
+            <h3>Half of all gaps (284 of 570) need no engineering, just a clearer page</h3>
+            <div class="bm-fig-sub">The 7 most common marketing page gaps, showing how often a competitor already posts the answer.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 278" role="img" aria-label="Horizontal stacked bar chart of top 7 PMM page gaps: ROI 48% competitor / 70% missing, AI Accuracy 26% competitor / 51% missing, TCO 23% competitor / 35% missing, AI Training 26% competitor / 31% missing, Business Case 21% competitor / 25% missing, Rollout Plan 20% competitor / 25% missing, Migration Guide 18% competitor / 24% missing.">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="16" y="14" font-size="12" fill="var(--bm-ink)" font-weight="600">Missing, competitor answers</text>
+              <rect x="226" y="4" width="11" height="11" rx="2" fill="var(--bm-track)"/>
+              <text x="242" y="14" font-size="12" fill="var(--bm-mute)" font-weight="600">Missing, nobody answers</text>
+
+              <text x="0" y="54" font-size="12.5" font-weight="700" fill="var(--bm-ink)">ROI / payback</text>
+              <rect x="154" y="40" width="197" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="353" y="40" width="88" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="54" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">48% competitor</text>
+              <text x="448" y="54" font-size="12" font-weight="700" fill="var(--bm-ink)">70% open</text>
+
+              <text x="0" y="88" font-size="12.5" font-weight="700" fill="var(--bm-ink)">AI accuracy evals</text>
+              <rect x="154" y="74" width="107" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="263" y="74" width="100" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="88" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">26%</text>
+              <text x="370" y="88" font-size="12" font-weight="700" fill="var(--bm-ink)">51% open</text>
+
+              <text x="0" y="122" font-size="12.5" font-weight="600" fill="var(--bm-ink)">TCO / dollar total</text>
+              <rect x="154" y="108" width="94" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="250" y="108" width="48" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="122" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">23%</text>
+              <text x="305" y="122" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">35% open</text>
+
+              <text x="0" y="156" font-size="12.5" font-weight="600" fill="var(--bm-ink)">AI training policy</text>
+              <rect x="154" y="142" width="107" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="263" y="142" width="19" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="156" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">26%</text>
+              <text x="290" y="156" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">31% open</text>
+
+              <text x="0" y="190" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Business case guide</text>
+              <rect x="154" y="176" width="86" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="242" y="176" width="15" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="190" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">21%</text>
+              <text x="265" y="190" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">25% open</text>
+
+              <text x="0" y="224" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Rollout timeline</text>
+              <rect x="154" y="210" width="82" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="238" y="210" width="19" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="224" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">20%</text>
+              <text x="265" y="224" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">25% open</text>
+
+              <text x="0" y="258" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Migration guide</text>
+              <rect x="154" y="244" width="74" height="19" rx="3" fill="var(--bm-coral)"/>
+              <rect x="230" y="244" width="23" height="19" rx="3" fill="var(--bm-track)"/>
+              <text x="162" y="258" font-size="11.5" font-weight="700" fill="var(--bm-on-coral)">18%</text>
+              <text x="261" y="258" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">24% open</text>
+            </svg>
+          </div>
+          <div class="bm-callout">
+            <span><strong>90% of companies (72 of 80)</strong> have at least one competitor-answered PMM page gap; <strong>51% (41 of 80)</strong> have three or more they can ship without waiting on product or legal.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">284 page-only fixes (49.8%) vs. 286 policy/product decisions (50.2%)</span>
+            <button type="button" class="bm-save" data-save-fig="fig-pmm-backlog" title="Save chart image" aria-label="Save Figure 10 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- FIGURE 11 (Full Width 2-Panel): The Buried-Proof Tax -->
+      <article class="bm-fig bm-fig-stack" id="fig-buried-proof">
+        <div class="bm-fig-head">
+          <div class="bm-fig-tag">Figure 11 &middot; Buried in the Blog</div>
+          <h3>You already wrote the answer, but buyers cannot find it in your blog</h3>
+          <div class="bm-fig-sub">At 83% of companies (66 of 80), at least one real answer was missed on main product and pricing pages and only found through deeper search (157 of 1,979 answers).</div>
+        </div>
+        <div class="bm-fig-body">
+          <svg viewBox="0 0 960 296" role="img" aria-label="Two-panel chart showing 36.2% of proof published in Blog & Resources was missed on pass 1 vs 1.1% on Pricing and 1.6% on Compare pages, and showing Analyst/G2 (32%), AI accuracy (32%), and Business-case guides (30%) are the most buried answers.">
+            <!-- Left Panel: % Buried by Page Surface -->
+            <text x="0" y="18" font-size="13" font-weight="700" fill="var(--bm-ink)">Share of verified proof missed on pass 1, by surface</text>
+
+            <text x="0" y="54" font-size="12.5" font-weight="700" fill="var(--bm-coral-txt)">Blog &amp; Resources</text>
+            <rect x="160" y="40" width="210" height="19" rx="3" fill="var(--bm-coral)"/>
+            <text x="378" y="54" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">36.2% (84/232)</text>
+
+            <text x="0" y="85" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Docs &amp; API</text>
+            <rect x="160" y="71" width="45" height="19" rx="3" fill="var(--bm-coral-mid)"/>
+            <text x="213" y="85" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">7.8% (29/371)</text>
+
+            <text x="0" y="116" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Product &amp; Solutions</text>
+            <rect x="160" y="102" width="32" height="19" rx="3" fill="var(--bm-brand-soft)"/>
+            <text x="200" y="116" font-size="12" fill="var(--bm-mute)">5.5% (24/437)</text>
+
+            <text x="0" y="147" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Customers &amp; ROI</text>
+            <rect x="160" y="133" width="20" height="19" rx="3" fill="var(--bm-brand-soft)"/>
+            <text x="188" y="147" font-size="12" fill="var(--bm-mute)">3.5% (7/201)</text>
+
+            <text x="0" y="178" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Trust, Legal &amp; Support</text>
+            <rect x="160" y="164" width="16" height="19" rx="3" fill="var(--bm-brand-pale)"/>
+            <text x="184" y="178" font-size="12" fill="var(--bm-mute)">2.7% (4/147)</text>
+
+            <text x="0" y="209" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Homepage</text>
+            <rect x="160" y="195" width="15" height="19" rx="3" fill="var(--bm-brand-pale)"/>
+            <text x="183" y="209" font-size="12" fill="var(--bm-mute)">2.5% (3/120)</text>
+
+            <text x="0" y="240" font-size="12.5" font-weight="700" fill="var(--bm-brand-txt)">Compare / Vs</text>
+            <rect x="160" y="226" width="9" height="19" rx="2" fill="var(--bm-brand-bar)"/>
+            <text x="177" y="240" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">1.6% (3/190)</text>
+
+            <text x="0" y="271" font-size="12.5" font-weight="700" fill="var(--bm-brand-txt)">Pricing</text>
+            <rect x="160" y="257" width="6" height="19" rx="2" fill="var(--bm-brand-bar)"/>
+            <text x="174" y="271" font-size="12" font-weight="700" fill="var(--bm-brand-txt)">1.1% (3/281)</text>
+
+            <!-- Vertical Divider -->
+            <line x1="484" y1="6" x2="484" y2="284" stroke="var(--bm-axis)"/>
+
+            <!-- Right Panel: Top 6 Most-Buried Questions -->
+            <text x="510" y="18" font-size="13" font-weight="700" fill="var(--bm-ink)">Proofs most likely to be buried (% of &ldquo;yes&rdquo; missed on pass 1)</text>
+
+            <text x="510" y="54" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Analyst / G2 rating</text>
+            <rect x="668" y="40" width="183" height="19" rx="3" fill="var(--bm-coral)"/>
+            <text x="859" y="54" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">32% (12/38)</text>
+
+            <text x="510" y="85" font-size="12.5" font-weight="700" fill="var(--bm-ink)">AI accuracy evals</text>
+            <rect x="668" y="71" width="183" height="19" rx="3" fill="var(--bm-coral)"/>
+            <text x="859" y="85" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">32% (12/38)</text>
+
+            <text x="510" y="116" font-size="12.5" font-weight="700" fill="var(--bm-ink)">Business-case guide</text>
+            <rect x="668" y="102" width="174" height="19" rx="3" fill="var(--bm-coral)"/>
+            <text x="850" y="116" font-size="12" font-weight="700" fill="var(--bm-coral-txt)">30% (18/60)</text>
+
+            <text x="510" y="147" font-size="12.5" font-weight="600" fill="var(--bm-ink)">Measured performance</text>
+            <rect x="668" y="133" width="129" height="19" rx="3" fill="var(--bm-coral-mid)"/>
+            <text x="805" y="147" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">22% (14/63)</text>
+
+            <text x="510" y="178" font-size="12.5" font-weight="600" fill="var(--bm-ink)">ROI / payback</text>
+            <rect x="668" y="164" width="121" height="19" rx="3" fill="var(--bm-coral-mid)"/>
+            <text x="797" y="178" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">21% (5/24)</text>
+
+            <text x="510" y="209" font-size="12.5" font-weight="600" fill="var(--bm-ink)">TCO at scale</text>
+            <rect x="668" y="195" width="111" height="19" rx="3" fill="var(--bm-coral-mid)"/>
+            <text x="787" y="209" font-size="12" font-weight="600" fill="var(--bm-ink-soft)">19% (10/52)</text>
+
+            <!-- Right-panel Role Summary Box -->
+            <rect x="510" y="232" width="450" height="48" rx="8" fill="var(--bm-q1-bg)" stroke="var(--bm-q1-bd)"/>
+            <rect x="510" y="232" width="5" height="48" rx="2" fill="var(--bm-brand-bar)"/>
+            <text x="526" y="252" font-size="12" font-weight="700" fill="var(--bm-ink)">Budget-holder proof is buried 2&times; as often as engineering proof</text>
+            <text x="526" y="270" font-size="11.8" fill="var(--bm-mute)">12.4% of Budget-Holder yeses buried vs. 6.5% Technical Lead and 6.3% Champion.</text>
+          </svg>
+        </div>
+        <div class="bm-fig-foot">
+          <span class="bm-fig-source">157 answers missed on pass 1 and recovered only on domain/AI cross-check (n = 1,979 verified answers)</span>
+          <button type="button" class="bm-save" data-save-fig="fig-buried-proof" title="Save chart image" aria-label="Save Figure 11 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CHAPTER 05: SEGMENT BENCHMARKS (OSS, GROWTH STAGE & VERTICALS) -->
+  <section class="bm-section" id="segments">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">05 &middot; Benchmarks by Segment</span>
+        <h2 class="h2">Open source teams, growing companies, and verticals fail in different places</h2>
+        <p>Open source vendors often confuse code openness with clear pricing. Companies past 140 people hide pricing as they add enterprise SLAs, and every category has its own blind spot.</p>
+      </div>
+
+      <div class="bm-fig-grid">
+        <!-- FIGURE 12: The Open-Source Commercial Tax -->
+        <article class="bm-fig" id="fig-oss-tax">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 12 &middot; Open Source vs. Proprietary</div>
+            <h3>Open source sites win on technical openness, then trail by 28 points on pricing</h3>
+            <div class="bm-fig-sub">Pass rate gap between open source (n = 27) and proprietary sites (n = 53) on the biggest differences.</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 318" role="img" aria-label="Diverging horizontal bar chart showing Open-Source companies trail Proprietary companies by 28 points on public pricing, 25 points on TCO, 23 points on AI training policy, 16 points on top-tier price, 15 points on contract terms and migration guides, and 11 points on ROI, while leading by 9 to 11 points on integrations, cloud marketplace, and deployment models.">
+              <rect x="0" y="4" width="11" height="11" rx="2" fill="var(--bm-coral)"/>
+              <text x="16" y="14" font-size="11.5" fill="var(--bm-ink)" font-weight="600">OSS trails proprietary</text>
+              <rect x="166" y="4" width="11" height="11" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="182" y="14" font-size="11.5" fill="var(--bm-ink)" font-weight="600">OSS leads proprietary</text>
+              <text x="538" y="14" text-anchor="end" font-size="11.5" fill="var(--bm-mute)" font-weight="600">OSS vs. Prop</text>
+
+              <line x1="326" y1="28" x2="326" y2="306" stroke="var(--bm-axis)" stroke-width="1.2"/>
+
+              <text x="0" y="47" font-size="12" font-weight="700" fill="var(--bm-ink)">Public pricing</text>
+              <rect x="175" y="34" width="151" height="16" rx="2" fill="var(--bm-coral)"/>
+              <text x="169" y="47" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;28</text>
+              <text x="538" y="47" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">59% vs 87%</text>
+
+              <text x="0" y="73" font-size="12" font-weight="700" fill="var(--bm-ink)">TCO at scale</text>
+              <rect x="191" y="60" width="135" height="16" rx="2" fill="var(--bm-coral)"/>
+              <text x="185" y="73" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;25</text>
+              <text x="538" y="73" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">48% vs 74%</text>
+
+              <text x="0" y="99" font-size="12" font-weight="700" fill="var(--bm-ink)">AI training policy</text>
+              <rect x="202" y="86" width="124" height="16" rx="2" fill="var(--bm-coral)"/>
+              <text x="196" y="99" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;23</text>
+              <text x="538" y="99" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">54% vs 77%</text>
+
+              <text x="0" y="125" font-size="12" font-weight="600" fill="var(--bm-ink)">Top-tier price</text>
+              <rect x="240" y="112" width="86" height="16" rx="2" fill="var(--bm-coral-mid)"/>
+              <text x="234" y="125" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;16</text>
+              <text x="538" y="125" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">4% vs 19%</text>
+
+              <text x="0" y="151" font-size="12" font-weight="600" fill="var(--bm-ink)">Contract terms</text>
+              <rect x="245" y="138" width="81" height="16" rx="2" fill="var(--bm-coral-mid)"/>
+              <text x="239" y="151" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;15</text>
+              <text x="538" y="151" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">82% vs 96%</text>
+
+              <text x="0" y="177" font-size="12" font-weight="600" fill="var(--bm-ink)">Migration guide</text>
+              <rect x="245" y="164" width="81" height="16" rx="2" fill="var(--bm-coral-mid)"/>
+              <text x="239" y="177" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;15</text>
+              <text x="538" y="177" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">67% vs 81%</text>
+
+              <text x="0" y="203" font-size="12" font-weight="600" fill="var(--bm-ink)">ROI / payback</text>
+              <rect x="267" y="190" width="59" height="16" rx="2" fill="var(--bm-coral-mid)"/>
+              <text x="261" y="203" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">&minus;11</text>
+              <text x="538" y="203" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">23% vs 34%</text>
+
+              <line x1="0" y1="219" x2="540" y2="219" stroke="var(--bm-axis)" stroke-dasharray="2 3"/>
+
+              <text x="0" y="243" font-size="12" font-weight="600" fill="var(--bm-ink)">Integrations (10+)</text>
+              <rect x="326" y="230" width="49" height="16" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="381" y="243" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">+9</text>
+              <text x="538" y="243" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">100% vs 91%</text>
+
+              <text x="0" y="269" font-size="12" font-weight="600" fill="var(--bm-ink)">Cloud marketplace</text>
+              <rect x="326" y="256" width="54" height="16" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="386" y="269" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">+10</text>
+              <text x="538" y="269" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">67% vs 57%</text>
+
+              <text x="0" y="295" font-size="12" font-weight="700" fill="var(--bm-ink)">Deployment models</text>
+              <rect x="326" y="282" width="60" height="16" rx="2" fill="var(--bm-brand-bar)"/>
+              <text x="392" y="295" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">+11</text>
+              <text x="538" y="295" text-anchor="end" font-size="11.5" fill="var(--bm-mute)">100% vs 89%</text>
+            </svg>
+          </div>
+          <div class="bm-callout">
+            <span><strong>Budget question gap: &minus;10 pts</strong> (57% open source vs. 67% proprietary). Open source teams match on champion (88% vs. 90%) and technical lead questions (79% vs. 81%). The drop is purely commercial.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Open source (n = 27) vs. proprietary (n = 53) across 80 companies</span>
+            <button type="button" class="bm-save" data-save-fig="fig-oss-tax" title="Save chart image" aria-label="Save Figure 12 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+
+        <!-- FIGURE 13: The Growth Inversion (>140 Employees) -->
+        <article class="bm-fig" id="fig-growth-inversion">
+          <div class="bm-fig-head">
+            <div class="bm-fig-tag">Figure 13 &middot; As Companies Grow</div>
+            <h3>Past 140 employees, SLA proof rises 27 points while pricing and AI clarity fall 24</h3>
+            <div class="bm-fig-sub">Pass rates by company size: under 75 people (n = 34), 75 to 140 (n = 33), and over 140 (n = 13).</div>
+          </div>
+          <div class="bm-fig-body">
+            <svg viewBox="0 0 540 318" role="img" aria-label="Three-stage slopegraph across headcount brackets showing Support SLA (+27 pts), Uptime SLA (+27 pts), and Business Case (+20 pts) rising while Public Pricing (-24 pts), AI Training Policy (-24 pts), and TCO (-18 pts) fall.">
+              <line x1="0" y1="10" x2="18" y2="10" stroke="var(--bm-brand-bar)" stroke-width="3" stroke-linecap="round"/>
+              <text x="24" y="14" font-size="11.5" font-weight="600" fill="var(--bm-ink)">Improves with scale</text>
+              <line x1="168" y1="10" x2="186" y2="10" stroke="var(--bm-coral)" stroke-width="3" stroke-linecap="round"/>
+              <text x="192" y="14" font-size="11.5" font-weight="600" fill="var(--bm-ink)">Regresses with scale</text>
+
+              <line x1="122" y1="42" x2="122" y2="278" stroke="var(--bm-axis)"/>
+              <line x1="260" y1="42" x2="260" y2="278" stroke="var(--bm-grid)" stroke-dasharray="3 3"/>
+              <line x1="398" y1="42" x2="398" y2="278" stroke="var(--bm-axis)"/>
+              <text x="122" y="298" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-ink)">&lt;75 emp</text>
+              <text x="122" y="313" text-anchor="middle" font-size="11" fill="var(--bm-mute)">n = 34</text>
+              <text x="260" y="298" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-ink)">75&ndash;140 emp</text>
+              <text x="260" y="313" text-anchor="middle" font-size="11" fill="var(--bm-mute)">n = 33</text>
+              <text x="398" y="298" text-anchor="middle" font-size="12" font-weight="700" fill="var(--bm-ink)">&gt;140 emp</text>
+              <text x="398" y="313" text-anchor="middle" font-size="11" fill="var(--bm-mute)">n = 13</text>
+
+              <!-- RISING BRAND LINES -->
+              <polyline points="122,131 260,80 398,71" fill="none" stroke="var(--bm-brand-mid)" stroke-width="2.6" stroke-linejoin="round"/>
+              <circle cx="122" cy="131" r="4" fill="var(--bm-brand-mid)"/>
+              <circle cx="260" cy="80" r="3.5" fill="var(--bm-brand-mid)"/>
+              <circle cx="398" cy="71" r="4.5" fill="var(--bm-brand-mid)"/>
+              <text x="114" y="135" text-anchor="end" font-size="11" fill="var(--bm-ink-soft)">Biz case 65%</text>
+              <text x="406" y="75" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">Biz case 85% (+20)</text>
+
+              <polyline points="122,176 260,143 398,95" fill="none" stroke="var(--bm-brand-bar)" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="122" cy="176" r="4.5" fill="var(--bm-brand-bar)"/>
+              <circle cx="260" cy="143" r="4" fill="var(--bm-brand-bar)"/>
+              <circle cx="398" cy="95" r="5" fill="var(--bm-brand-bar)"/>
+              <text x="114" y="180" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">Support SLA 50%</text>
+              <text x="406" y="99" font-size="11.5" font-weight="700" fill="var(--bm-brand-txt)">Support SLA 77% (+27)</text>
+
+              <polyline points="122,245 260,218 398,164" fill="none" stroke="var(--bm-brand-bar)" stroke-width="2.6" stroke-dasharray="5 3" stroke-linejoin="round"/>
+              <circle cx="122" cy="245" r="4" fill="var(--bm-brand-bar)"/>
+              <circle cx="260" cy="218" r="3.5" fill="var(--bm-brand-bar)"/>
+              <circle cx="398" cy="164" r="4.5" fill="var(--bm-brand-bar)"/>
+              <text x="114" y="249" text-anchor="end" font-size="11" font-weight="600" fill="var(--bm-brand-txt)">Uptime SLA 27%</text>
+              <text x="406" y="168" font-size="11" font-weight="700" fill="var(--bm-brand-txt)">Uptime SLA 54% (+27)</text>
+
+              <!-- FALLING CORAL LINES -->
+              <polyline points="122,71 260,98 398,140" fill="none" stroke="var(--bm-coral)" stroke-width="3" stroke-linejoin="round"/>
+              <circle cx="122" cy="71" r="4.5" fill="var(--bm-coral)"/>
+              <circle cx="260" cy="98" r="4" fill="var(--bm-coral)"/>
+              <circle cx="398" cy="140" r="5" fill="var(--bm-coral)"/>
+              <text x="114" y="75" text-anchor="end" font-size="11.5" font-weight="700" fill="var(--bm-coral-txt)">Public price 85%</text>
+              <text x="406" y="133" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">Public price 62% (&minus;24)</text>
+
+              <polyline points="122,89 260,170 398,140" fill="none" stroke="var(--bm-coral-mid)" stroke-width="2.5" stroke-linejoin="round"/>
+              <circle cx="122" cy="89" r="4" fill="var(--bm-coral-mid)"/>
+              <circle cx="260" cy="170" r="3.5" fill="var(--bm-coral-mid)"/>
+              <circle cx="398" cy="140" r="4" fill="var(--bm-coral-mid)"/>
+              <text x="114" y="93" text-anchor="end" font-size="11" font-weight="600" fill="var(--bm-coral-txt)">TCO 79%</text>
+              <text x="406" y="149" font-size="11" font-weight="600" fill="var(--bm-coral-txt)">TCO 62% (&minus;18)</text>
+
+              <polyline points="122,116 260,95 398,188" fill="none" stroke="var(--bm-coral)" stroke-width="2.6" stroke-dasharray="5 3" stroke-linejoin="round"/>
+              <circle cx="122" cy="116" r="4" fill="var(--bm-coral)"/>
+              <circle cx="260" cy="95" r="3.5" fill="var(--bm-coral)"/>
+              <circle cx="398" cy="188" r="4.5" fill="var(--bm-coral)"/>
+              <text x="114" y="118" text-anchor="end" font-size="11" font-weight="600" fill="var(--bm-coral-txt)">AI training 70%</text>
+              <text x="406" y="192" font-size="11" font-weight="700" fill="var(--bm-coral-txt)">AI training 46% (&minus;24)</text>
+            </svg>
+          </div>
+          <div class="bm-callout">
+            <span><strong>The upmarket tradeoff:</strong> Enterprise sales teams add SLA tables and business case guides, while pulling back public prices, cost examples, and clear AI training policies.</span>
+          </div>
+          <div class="bm-fig-foot">
+            <span class="bm-fig-source">Headcount brackets across all 80 audited companies (exact pass rates on applicable checks)</span>
+            <button type="button" class="bm-save" data-save-fig="fig-growth-inversion" title="Save chart image" aria-label="Save Figure 13 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+          </div>
+        </article>
+      </div>
+
+      <!-- FIGURE 14 (Full Width): 5-Vertical Heatmap -->
+      <article class="bm-fig bm-fig-stack" id="fig-heatmap">
+        <div class="bm-fig-head">
+          <div class="bm-fig-tag">Figure 14 &middot; By Vertical</div>
+          <h3>Where each category leads and where it falls short</h3>
+          <div class="bm-fig-sub">Pass rates across all 5 categories on the 8 pricing, AI trust, and enterprise checks that vary most.</div>
+        </div>
+        <div class="bm-fig-body">
+          <svg id="heatmap-svg" viewBox="0 0 960 252" role="img" aria-label="5-vertical heatmap comparing Observability, Dev tools, Data infra, Agent infra, and AI infra across 8 key buyer-proof checks."></svg>
+        </div>
+        <div class="bm-fig-foot">
+          <span class="bm-fig-source">Color scale: Deep accent &ge;80% &middot; Soft accent 67&ndash;79% &middot; Neutral 47&ndash;66% &middot; Light coral 30&ndash;46% &middot; Deep coral &lt;30%</span>
+          <button type="button" class="bm-save" data-save-fig="fig-heatmap" title="Save chart image" aria-label="Save Figure 14 as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CHAPTER 06: INTERACTIVE 32-QUESTION EXPLORER -->
+  <section class="bm-section" id="all-questions">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">06 &middot; All 32 Questions</span>
+        <h2 class="h2">Every buyer question, ranked by how often sites answer it</h2>
+        <p>Filter by buyer role or competitor pressure. Every row has a shareable link and saves cleanly as an image.</p>
+      </div>
+
+      <div>
+        <div class="bm-explorer-bar">
+          <div class="bm-pills" role="tablist" aria-label="Filter buyer questions">
+            <button type="button" class="bm-pill active" data-filter="all">All 32</button>
+            <button type="button" class="bm-pill" data-filter="eb">Budget holder (10)</button>
+            <button type="button" class="bm-pill" data-filter="td">Technical lead (14)</button>
+            <button type="button" class="bm-pill" data-filter="ch">Champion (8)</button>
+            <button type="button" class="bm-pill" data-filter="rival">Competitor heavy (&ge;15)</button>
+          </div>
+          <div class="bm-sort">
+            <label for="q-sort">Sort by</label>
+            <select id="q-sort">
+              <option value="rarest">Rarest answered first</option>
+              <option value="rivals">Most competitor answers first</option>
+              <option value="role">Buyer role</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="bm-q-list">
+          <div class="bm-q-legend">
+            <span><i class="bm-swatch" style="background:var(--bm-brand-bar)"></i>Answered on own site</span>
+            <span><i class="bm-swatch" style="background:var(--bm-coral)"></i>Unanswered, competitor answers</span>
+            <span><i class="bm-swatch" style="background:var(--bm-track)"></i>Unanswered by all</span>
+          </div>
+          <div id="cards"></div>
+        </div>
+      </div>
+
+      <!-- SCORE DISTRIBUTION (13 to 31, Pure SVG) -->
+      <article class="bm-fig bm-fig-stack" id="distribution">
+        <div class="bm-fig-head">
+          <div class="bm-fig-tag">Score Distribution</div>
+          <h3>The typical company passes 25 of 32 checks</h3>
+          <div class="bm-fig-sub">Total scores across all 80 sites, ranging from 13 to 31. No company scored below 13 or hit all 32.</div>
+        </div>
+        <div class="bm-fig-body">
+          <svg id="dist-svg" viewBox="0 0 960 220" role="img" aria-label="Histogram of company scores from 13 to 31 out of 32 checks, with median at 25."></svg>
+        </div>
+        <div class="bm-fig-foot">
+          <span class="bm-fig-source">80 companies &middot; Highlighted bar marks the median (25/32) &middot; Top 20% = 28&ndash;31 (n = 16) &middot; Bottom 31% = 13&ndash;23 (n = 25)</span>
+          <button type="button" class="bm-save" data-save-fig="distribution" title="Save chart image" aria-label="Save Score Distribution as PNG"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>Save</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- BOTTOM HIGH-CONTRAST LEAD MAGNET CONVERSION BAND -->
+  <section class="bm-section" id="access" aria-label="Get your company gap report">
+    <div class="wrap" id="report">
+      <div class="bm-report-band">
+        <div>
+          <span class="bm-band-k">Free Company Report &middot; Ready in 24 Hours</span>
+          <h2>Get your top 10 buyer gaps</h2>
+          <div class="bm-report-lead">Stop guessing which pages cost you enterprise deals. We check your public pages against all 32 questions and 3 to 5 direct competitors, then send you a clear list of fixes.</div>
+
+          <div class="bm-sample" aria-label="Sample anonymized report excerpt">
+            <div class="bm-sample-head">
+              <span class="bm-sample-tag">Sample Report Excerpt</span>
+              <span class="bm-sample-sub">Series B AI Infra &middot; Anonymized</span>
+            </div>
+            <div class="bm-sample-row">
+              <div class="bm-sample-q">
+                <span>1. Uptime SLA + Service Credits</span>
+                <span class="bm-sample-badge">3 competitors answer</span>
+              </div>
+              <div class="bm-sample-quote"><strong>Your site:</strong> No credit schedule found. <strong>Competitor A:</strong> &ldquo;99.95% monthly uptime guarantee with 10&ndash;25% service credits&rdquo; on <code>/legal/sla</code></div>
+            </div>
+            <div class="bm-sample-row">
+              <div class="bm-sample-q">
+                <span>2. Named AI Accuracy Benchmark</span>
+                <span class="bm-sample-badge">2 competitors answer</span>
+              </div>
+              <div class="bm-sample-quote"><strong>Your site:</strong> Qualitative claim only. <strong>Competitor B:</strong> Publishes measured precision/recall table with dataset name on <code>/evals</code></div>
+            </div>
+            <div class="bm-sample-row">
+              <div class="bm-sample-q">
+                <span>3. Dollar TCO at Stated Scale</span>
+                <span class="bm-sample-badge">3 competitors answer</span>
+              </div>
+              <div class="bm-sample-quote"><strong>Your site:</strong> &ldquo;Contact sales&rdquo; only. <strong>Competitor C:</strong> Shows worked annual total at 50M events/mo on <code>/pricing</code></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bm-report-box">
+          <h3>Request your report</h3>
+          <div class="bm-report-box-sub">One product per request. Sent only to an email at your company domain.</div>
+          <form class="bm-form" id="ask" data-ask-form data-cta="gap_list_request" novalidate>
+            <div class="bm-form-2">
+              <div class="bm-field">
+                <label for="ask-first">First name</label>
+                <input id="ask-first" name="firstname" type="text" autocomplete="given-name" required>
+              </div>
+              <div class="bm-field">
+                <label for="ask-last">Last name</label>
+                <input id="ask-last" name="lastname" type="text" autocomplete="family-name" required>
+              </div>
+            </div>
+            <div class="bm-field">
+              <label for="ask-site">Your company&rsquo;s homepage</label>
+              <input id="ask-site" name="site" type="url" autocomplete="url" placeholder="https://yourcompany.com" required>
+            </div>
+            <div class="bm-field">
+              <label for="ask-email">Your work email</label>
+              <input id="ask-email" name="email" type="email" autocomplete="email" placeholder="you@yourcompany.com" required>
+            </div>
+            <div class="bm-field">
+              <label for="ask-rivals">Your top 3 competitors <em>(optional)</em></label>
+              <input id="ask-rivals" name="rivals" type="text" placeholder="competitor-a.com, competitor-b.com">
+            </div>
+            <button class="btn btn-primary btn-lg" type="submit">Send me the free report</button>
+            <div class="bm-form-msg" id="ask-msg" aria-live="polite"></div>
+          </form>
+          <div class="bm-steps-mini">
+            <div><strong>1. Share your site</strong>We verify your work email matches your domain.</div>
+            <div><strong>2. We run the audit</strong>32 checks against 3 to 5 direct competitors.</div>
+            <div><strong>3. Get it in 24 hours</strong>Your top 10 gaps with competitor quotes and links.</div>
+          </div>
+        </div>
+      </div>
+      <p class="v3-kicker"><span style="color: var(--signal-red)">Fail</span> in the test. <span style="color: var(--signal-green-bright)">Win</span> in the market.</p>
+    </div>
+  </section>
+
+  <!-- METHODOLOGY -->
+  <section class="bm-section" id="method">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-eyebrow">How we counted</span>
+        <h2 class="h2">Methodology</h2>
+      </div>
+      <div class="bm-method-grid">
+        <div class="bm-method-meta">
+          Checked 1 Dec 2026 to 7 Dec 2026<br>
+          Checklist: proofs-v2 (32 checks)<br>
+          Cohort: n = 80 anonymous companies
+        </div>
+        <div class="legal">
+          <p>80 companies that pass the plan&rsquo;s filter: 30&ndash;250 employees, Series A&ndash;C (or later repositioning), pitching AI, agents, LLMs, or MCP on their homepage, with self-serve/free entry and an enterprise tier across Dev tools (32), AI infra (19), Data infra (15), Observability (8), and Agent infra (6).</p>
+          <p>Each company&rsquo;s own public pages were read for the same 32 questions between 1 Dec 2026 and 7 Dec 2026. A &ldquo;yes&rdquo; requires an exact verifiable quote on a public page.</p>
+          <p>A question that does not apply to a company (an AI question for a product without AI, or a spend cap for flat pricing) is excluded from that question&rsquo;s denominator.</p>
+          <p>Counted facts only: no surveys, no traffic estimates, no simulated buyers. Audited companies are never named publicly.</p>
+          <p>A &ldquo;no&rdquo; is counted only after a domain search found nothing answering it. &ldquo;A named competitor answers it&rdquo; means one of the 3 to 5 category competitors tracked for that company states the answer word for word on its own public site. Google AI Mode cross-checks reflect 341 confirmed site gaps.</p>
+          <p>Published by <a href="../../">WhyUser</a>. Want to see how each buyer on the committee reads a page, not just what it says? <a href="../../question-coverage.html">See how Buyer-Question Gaps works</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
@@ -738,7 +2606,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </div>
 </footer>
-
 <!-- WHYUSER:FOOTER:END -->
 
 <!-- Nav behaviour, identical to the rest of the site. -->
@@ -790,8 +2657,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             trigger.addEventListener('click', function (e) {
                 e.stopPropagation();
-                // A hover or a touch-tap already opened it a moment ago, so a click
-                // here would close it immediately and read as broken. Leave it open.
                 if (Date.now() - dd.ddLastPointerOpen < 400) return;
                 if (dd.classList.contains('open')) { closeDd(dd); } else { openDd(dd); }
             });
@@ -827,82 +2692,677 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             if (desktop.matches) closeMobile();
         });
     })();
-    </script>
+</script>
 
-<!-- Benchmark: cards, distribution, self-score, Save (PNG) and Copy. Counted facts only. -->
+<!-- Benchmark visualizations, 32-question explorer, PNG export, and HubSpot forms -->
 <script>
-const P = {"plan": "whyuser-gtm-nov2026", "category": "AI and developer-infra companies retelling their story around AI and selling upmarket", "n": 80, "n_questions": 32, "checklist": {"source": "whyuser-content-gaps", "version": "proofs-v2", "sha": "6ec39ca841d0898d"}, "checked_from": "2026-12-01", "checked_to": "2026-12-07", "built": "2026-12-07", "questions": [{"id": "pricing_public", "q": "Publishes a price", "short": "publish a price", "yes": 62, "n": 80, "only_rivals": 17, "role": "eb", "role_label": "budget holder"}, {"id": "pricing_top_tier", "q": "Prices the top tier (a number, not only 'contact us')", "short": "price their top tier", "yes": 11, "n": 80, "only_rivals": 39, "role": "eb", "role_label": "budget holder"}, {"id": "pricing_cap", "q": "States a spend cap, usage ceiling or no-overage guarantee (an overage rate alone = no)", "short": "state a spend cap or overage protection", "yes": 53, "n": 77, "only_rivals": 19, "role": "eb", "role_label": "budget holder"}, {"id": "tco", "q": "Shows a dollar total at a stated size, or a TCO comparison in dollars", "short": "show total cost at a stated size", "yes": 52, "n": 80, "only_rivals": 18, "role": "eb", "role_label": "budget holder"}, {"id": "roi", "q": "Has an ROI calculator, a third-party ROI study, or a stated payback period", "short": "show ROI or payback", "yes": 24, "n": 80, "only_rivals": 38, "role": "eb", "role_label": "budget holder"}, {"id": "time_to_value", "q": "States the time from start to first result or production, as a number", "short": "state the time to a first result, as a number", "yes": 66, "n": 80, "only_rivals": 9, "role": "eb", "role_label": "budget holder · champion"}, {"id": "contract_terms", "q": "States a monthly option, the minimum commitment, or how to cancel", "short": "state contract terms", "yes": 73, "n": 80, "only_rivals": 6, "role": "eb", "role_label": "budget holder"}, {"id": "marketplace", "q": "Says it can be bought on AWS, Azure or Google Cloud Marketplace", "short": "sell through a cloud marketplace", "yes": 48, "n": 80, "only_rivals": 26, "role": "eb", "role_label": "budget holder"}, {"id": "viability", "q": "States funding raised, customer count or years in business, as a number", "short": "state funding, customer count or years in business", "yes": 80, "n": 80, "only_rivals": 0, "role": "eb", "role_label": "budget holder"}, {"id": "validation", "q": "Names an analyst placement or a review-site rating, with the placement or score", "short": "show an analyst placement or review-site rating", "yes": 38, "n": 80, "only_rivals": 36, "role": "eb", "role_label": "budget holder · champion"}, {"id": "integrations", "q": "Lists at least 10 named third-party integrations", "short": "list 10 or more named integrations", "yes": 75, "n": 80, "only_rivals": 3, "role": "td", "role_label": "technical decision maker · champion"}, {"id": "migration", "q": "Migration guide from a named rival", "short": "publish a migration guide from a named rival", "yes": 61, "n": 80, "only_rivals": 14, "role": "td", "role_label": "technical decision maker · champion"}, {"id": "scalability", "q": "States the largest scale it runs at, with a number (events/s, PB, nodes, users)", "short": "state their proven scale with a number", "yes": 74, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"}, {"id": "performance", "q": "Performance number with its measured conditions", "short": "publish performance numbers with test conditions", "yes": 63, "n": 80, "only_rivals": 14, "role": "td", "role_label": "technical decision maker"}, {"id": "uptime_sla", "q": "Uptime % plus service credits", "short": "publish an uptime SLA with service credits", "yes": 28, "n": 80, "only_rivals": 42, "role": "td", "role_label": "technical decision maker"}, {"id": "deployment", "q": "Names its deployment models: SaaS, self-hosted, VPC/BYOC or air-gapped", "short": "offer a self-hosted, VPC or dedicated deployment", "yes": 74, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"}, {"id": "compliance", "q": "Names a current certification (SOC 2 Type II, ISO 27001) or links a trust center", "short": "name SOC 2 or ISO 27001, or link a trust center", "yes": 75, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"}, {"id": "data_handling", "q": "States where customer data is stored (regions) or how long it is kept", "short": "say where customer data is stored or how long it is kept", "yes": 76, "n": 80, "only_rivals": 4, "role": "td", "role_label": "technical decision maker"}, {"id": "ai_training", "q": "States whether customer data is used to train its AI models", "short": "say whether customer data trains their AI", "yes": 53, "n": 77, "only_rivals": 20, "role": "td", "role_label": "technical decision maker"}, {"id": "access_control", "q": "Offers SSO (SAML or OIDC) plus role-based access or audit logs", "short": "offer SSO plus role-based access or activity logs", "yes": 75, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"}, {"id": "api_docs", "q": "Public API reference or SDK, readable without signing in", "short": "publish API docs anyone can read", "yes": 80, "n": 80, "only_rivals": 0, "role": "td", "role_label": "technical decision maker"}, {"id": "exit_path", "q": "States how to export your data, or names the open standard it uses (e.g. OpenTelemetry)", "short": "say how to export your data, or name the open standard", "yes": 79, "n": 80, "only_rivals": 0, "role": "td", "role_label": "technical decision maker"}, {"id": "support_sla", "q": "States support response times by severity or plan", "short": "publish support response times", "yes": 47, "n": 80, "only_rivals": 29, "role": "td", "role_label": "technical decision maker"}, {"id": "ai_accuracy", "q": "States an accuracy or eval number with the test or dataset named", "short": "publish an AI accuracy number with the test named", "yes": 38, "n": 77, "only_rivals": 20, "role": "td", "role_label": "technical decision maker"}, {"id": "customer_result", "q": "Customer result in dollars or time", "short": "name a customer result in dollars or time", "yes": 76, "n": 80, "only_rivals": 4, "role": "ch", "role_label": "champion · budget holder"}, {"id": "customer_size", "q": "A story that states the customer's size", "short": "show a customer story that states the customer's size", "yes": 74, "n": 80, "only_rivals": 4, "role": "ch", "role_label": "champion · budget holder"}, {"id": "head_to_head", "q": "Head-to-head page against one named rival", "short": "have a head-to-head page against a named rival", "yes": 76, "n": 80, "only_rivals": 2, "role": "ch", "role_label": "champion"}, {"id": "feature_table", "q": "A feature-by-feature table against a named rival", "short": "show a feature-by-feature table against a rival", "yes": 74, "n": 80, "only_rivals": 4, "role": "ch", "role_label": "champion"}, {"id": "free_start", "q": "Lets you start free or in a sandbox without talking to sales", "short": "let you start free without talking to sales", "yes": 79, "n": 80, "only_rivals": 1, "role": "ch", "role_label": "champion · technical decision maker"}, {"id": "business_case", "q": "Offers a forwardable ROI one-pager, buyer's guide or business-case template", "short": "give champions business-case material", "yes": 60, "n": 80, "only_rivals": 17, "role": "ch", "role_label": "champion"}, {"id": "peer_quote", "q": "A customer quote from a hands-on peer (engineer, SRE, platform lead) with title and company", "short": "quote a hands-on engineer by title and company", "yes": 75, "n": 80, "only_rivals": 3, "role": "ch", "role_label": "champion"}, {"id": "rollout", "q": "States onboarding steps with a timeline (days or weeks) or who does what", "short": "publish a rollout plan with a timeline", "yes": 60, "n": 80, "only_rivals": 16, "role": "ch", "role_label": "champion · budget holder"}], "roles": {"eb": {"yes": 507, "n": 797, "no": 290, "only_rivals": 208, "pct": 64}, "td": {"yes": 898, "n": 1114, "no": 216, "only_rivals": 166, "pct": 81}, "ch": {"yes": 574, "n": 640, "no": 66, "only_rivals": 51, "pct": 90}}, "v2": true, "unchecked_left_out": 0, "distribution": {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0, "10": 0, "11": 0, "12": 0, "13": 1, "14": 0, "15": 1, "16": 0, "17": 1, "18": 1, "19": 1, "20": 0, "21": 5, "22": 4, "23": 11, "24": 10, "25": 11, "26": 12, "27": 6, "28": 7, "29": 5, "30": 3, "31": 1, "32": 0}, "median": 25.0, "max": 31, "min": 13, "base_url": "https://whyuser.com/benchmarks/ai-infra-2026q4/", "ask_url": "", "roster": [], "label": "counted", "method": ["80 companies that pass the plan's filter: AI and developer-infra companies retelling their story around AI and selling upmarket.", "Each company's own public pages were read for the same 32 questions between 2026-12-01 and 2026-12-07. A yes needs an exact quote on the page.", "A question that does not apply to a company (an AI question for a product without AI, a spend cap for flat pricing) is left out of that question's count, so each card shows its own denominator.", "Counted facts only: no surveys, no traffic data, no simulated buyers. Companies are not named.", "A \"no\" is counted only after a search of the company's own domain found nothing that answers it. \"A named rival answers it\" means one of the 3-5 rivals we locked for that company states it on its own site, quoted word for word."]};
+const P = {
+  "plan": "whyuser-gtm-nov2026",
+  "category": "AI and developer-infra companies retelling their story around AI and selling upmarket",
+  "n": 80,
+  "n_questions": 32,
+  "checklist": {"source": "whyuser-content-gaps", "version": "proofs-v2", "sha": "6ec39ca841d0898d"},
+  "checked_from": "2026-12-01",
+  "checked_to": "2026-12-07",
+  "built": "2026-12-12",
+  "questions": [
+    {"id": "pricing_public", "q": "Publishes a price", "short": "publish a price", "yes": 62, "n": 80, "only_rivals": 17, "role": "eb", "role_label": "budget holder"},
+    {"id": "pricing_top_tier", "q": "Prices the top tier (a number, not only 'contact us')", "short": "price their top tier", "yes": 11, "n": 80, "only_rivals": 39, "role": "eb", "role_label": "budget holder"},
+    {"id": "pricing_cap", "q": "States a spend cap, usage ceiling or no-overage guarantee (an overage rate alone = no)", "short": "state a spend cap or overage protection", "yes": 53, "n": 77, "only_rivals": 19, "role": "eb", "role_label": "budget holder"},
+    {"id": "tco", "q": "Shows a dollar total at a stated size, or a TCO comparison in dollars", "short": "show total cost at a stated size", "yes": 52, "n": 80, "only_rivals": 18, "role": "eb", "role_label": "budget holder"},
+    {"id": "roi", "q": "Has an ROI calculator, a third-party ROI study, or a stated payback period", "short": "show ROI or payback", "yes": 24, "n": 80, "only_rivals": 38, "role": "eb", "role_label": "budget holder"},
+    {"id": "time_to_value", "q": "States the time from start to first result or production, as a number", "short": "state the time to a first result, as a number", "yes": 66, "n": 80, "only_rivals": 9, "role": "eb", "role_label": "budget holder · champion"},
+    {"id": "contract_terms", "q": "States a monthly option, the minimum commitment, or how to cancel", "short": "state contract terms", "yes": 73, "n": 80, "only_rivals": 6, "role": "eb", "role_label": "budget holder"},
+    {"id": "marketplace", "q": "Says it can be bought on AWS, Azure or Google Cloud Marketplace", "short": "sell through a cloud marketplace", "yes": 48, "n": 80, "only_rivals": 26, "role": "eb", "role_label": "budget holder"},
+    {"id": "viability", "q": "States funding raised, customer count or years in business, as a number", "short": "state funding, customer count or years in business", "yes": 80, "n": 80, "only_rivals": 0, "role": "eb", "role_label": "budget holder"},
+    {"id": "validation", "q": "Names an analyst placement or a review-site rating, with the placement or score", "short": "show an analyst placement or review-site rating", "yes": 38, "n": 80, "only_rivals": 36, "role": "eb", "role_label": "budget holder · champion"},
+    {"id": "integrations", "q": "Lists at least 10 named third-party integrations", "short": "list 10 or more named integrations", "yes": 75, "n": 80, "only_rivals": 3, "role": "td", "role_label": "technical decision maker · champion"},
+    {"id": "migration", "q": "Migration guide from a named competitor", "short": "publish a migration guide from a named competitor", "yes": 61, "n": 80, "only_rivals": 14, "role": "td", "role_label": "technical decision maker · champion"},
+    {"id": "scalability", "q": "States the largest scale it runs at, with a number (events/s, PB, nodes, users)", "short": "state their proven scale with a number", "yes": 74, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"},
+    {"id": "performance", "q": "Performance number with its measured conditions", "short": "publish performance numbers with test conditions", "yes": 63, "n": 80, "only_rivals": 14, "role": "td", "role_label": "technical decision maker"},
+    {"id": "uptime_sla", "q": "Uptime % plus service credits", "short": "publish an uptime SLA with service credits", "yes": 28, "n": 80, "only_rivals": 42, "role": "td", "role_label": "technical decision maker"},
+    {"id": "deployment", "q": "Names its deployment models: SaaS, self-hosted, VPC/BYOC or air-gapped", "short": "offer a self-hosted, VPC or dedicated deployment", "yes": 74, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"},
+    {"id": "compliance", "q": "Names a current certification (SOC 2 Type II, ISO 27001) or links a trust center", "short": "name SOC 2 or ISO 27001, or link a trust center", "yes": 75, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"},
+    {"id": "data_handling", "q": "States where customer data is stored (regions) or how long it is kept", "short": "say where customer data is stored or how long it is kept", "yes": 76, "n": 80, "only_rivals": 4, "role": "td", "role_label": "technical decision maker"},
+    {"id": "ai_training", "q": "States whether customer data is used to train its AI models", "short": "say whether customer data trains their AI", "yes": 53, "n": 77, "only_rivals": 20, "role": "td", "role_label": "technical decision maker"},
+    {"id": "access_control", "q": "Offers SSO (SAML or OIDC) plus role-based access or audit logs", "short": "offer SSO plus role-based access or activity logs", "yes": 75, "n": 80, "only_rivals": 5, "role": "td", "role_label": "technical decision maker"},
+    {"id": "api_docs", "q": "Public API reference or SDK, readable without signing in", "short": "publish API docs anyone can read", "yes": 80, "n": 80, "only_rivals": 0, "role": "td", "role_label": "technical decision maker"},
+    {"id": "exit_path", "q": "States how to export your data, or names the open standard it uses (e.g. OpenTelemetry)", "short": "say how to export your data, or name the open standard", "yes": 79, "n": 80, "only_rivals": 0, "role": "td", "role_label": "technical decision maker"},
+    {"id": "support_sla", "q": "States support response times by severity or plan", "short": "publish support response times", "yes": 47, "n": 80, "only_rivals": 29, "role": "td", "role_label": "technical decision maker"},
+    {"id": "ai_accuracy", "q": "States an accuracy or eval number with the test or dataset named", "short": "publish an AI accuracy number with the test named", "yes": 38, "n": 77, "only_rivals": 20, "role": "td", "role_label": "technical decision maker"},
+    {"id": "customer_result", "q": "Customer result in dollars or time", "short": "name a customer result in dollars or time", "yes": 76, "n": 80, "only_rivals": 4, "role": "ch", "role_label": "champion · budget holder"},
+    {"id": "customer_size", "q": "A story that states the customer's size", "short": "show a customer story that states the customer's size", "yes": 74, "n": 80, "only_rivals": 4, "role": "ch", "role_label": "champion · budget holder"},
+    {"id": "head_to_head", "q": "Head-to-head page against one named competitor", "short": "have a head-to-head page against a named competitor", "yes": 76, "n": 80, "only_rivals": 2, "role": "ch", "role_label": "champion"},
+    {"id": "feature_table", "q": "A feature-by-feature table against a named competitor", "short": "show a feature-by-feature table against a competitor", "yes": 74, "n": 80, "only_rivals": 4, "role": "ch", "role_label": "champion"},
+    {"id": "free_start", "q": "Lets you start free or in a sandbox without talking to sales", "short": "let you start free without talking to sales", "yes": 79, "n": 80, "only_rivals": 1, "role": "ch", "role_label": "champion · technical decision maker"},
+    {"id": "business_case", "q": "Offers a forwardable ROI one-pager, buyer's guide or business-case template", "short": "give champions business-case material", "yes": 60, "n": 80, "only_rivals": 17, "role": "ch", "role_label": "champion"},
+    {"id": "peer_quote", "q": "A customer quote from a hands-on peer (engineer, SRE, platform lead) with title and company", "short": "quote a hands-on engineer by title and company", "yes": 75, "n": 80, "only_rivals": 3, "role": "ch", "role_label": "champion"},
+    {"id": "rollout", "q": "States onboarding steps with a timeline (days or weeks) or who does what", "short": "publish a rollout plan with a timeline", "yes": 60, "n": 80, "only_rivals": 16, "role": "ch", "role_label": "champion · budget holder"}
+  ],
+  "distribution": {"13":1,"14":0,"15":1,"16":0,"17":1,"18":1,"19":1,"20":0,"21":5,"22":4,"23":11,"24":10,"25":11,"26":12,"27":6,"28":7,"29":5,"30":3,"31":1},
+  "median": 25.0,
+  "max": 31,
+  "min": 13,
+  "base_url": "https://whyuser.com/benchmarks/ai-infra-2026q4/"
+};
+
 const BASE = P.base_url || location.href.split('#')[0];
-const ROLES = {eb: ['What the budget holder can find', 'Price, cost, terms and how to buy'],
-  td: ['What the technical decision maker can find', 'Integration, reliability, security and docs'],
-  ch: ['What the champion can forward', 'Proof that makes the case inside the company']};
 const ORDER = ['eb', 'td', 'ch'];
+const ROLE_SHORT = { eb: 'Budget holder', td: 'Technical lead', ch: 'Champion' };
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const MON = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
-const nice = d => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d); return m ? `${+m[3]} ${MON[+m[2]-1]} ${m[1]}` : d; };
-const dated = P.checked_from === P.checked_to ? `on ${nice(P.checked_to)}` : `${nice(P.checked_from)} to ${nice(P.checked_to)}`;
-const basis = q => `${q.n} companies, counted on their own public pages` + (q.n < P.n ? ` (it does not apply to the other ${P.n - q.n}).` : '.');
-const BTN = id => `<div class="bq-btns"><button type="button" class="bq-btn" data-save="${id}"><i class="fa-solid fa-download" aria-hidden="true"></i>Save</button><button type="button" class="bq-btn" data-copy="${id}"><i class="fa-regular fa-copy" aria-hidden="true"></i>Copy</button></div>`;
+const SAVE_ICON = '<svg viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>';
 
-const qs = [...P.questions].sort((a,b) => (ORDER.indexOf(a.role) - ORDER.indexOf(b.role)) || (a.yes/a.n - b.yes/b.n));
-const cards = document.getElementById('cards');
-let lastRole = null, out = '';
-qs.forEach(q => {
-  if (q.role && ROLES[q.role] && q.role !== lastRole) {
-    out += `<div class="bq-role"><h3>${esc(ROLES[q.role][0])}</h3><p>${esc(ROLES[q.role][1])}</p></div>`; lastRole = q.role; }
-  out += `<article class="bq-card" id="${q.id}">
-    <span class="bq-tag">${q.role_label ? esc(q.role_label) + ' · counted' : 'Counted'}</span>
-    <h4><span class="bq-num">${q.yes} of ${q.n}</span> ${esc(q.short)}</h4>
-    <div class="bq-bar" role="img" aria-label="${q.yes} of ${q.n}"><span style="width:${(100*q.yes/q.n).toFixed(1)}%"></span></div>
-    <p class="bq-basis">${esc(q.q)}. ${esc(basis(q))}</p>${BTN(q.id)}</article>`;
-});
-cards.innerHTML = out;
-
-const D = P.distribution, ks = Object.keys(D).map(Number).sort((a,b)=>a-b), mx = Math.max(...ks.map(k=>D[k]), 1);
-const dist = document.getElementById('dist'), axis = document.getElementById('axis');
-dist.style.setProperty('--cols', ks.length); axis.style.setProperty('--cols', ks.length);
-dist.innerHTML = ks.map(k => `<div class="${D[k] ? '' : 'z'}" style="height:${(100*D[k]/mx).toFixed(1)}%" title="${D[k]} companies pass ${k}"><em>${D[k] || ''}</em></div>`).join('');
-axis.innerHTML = ks.map(k => `<span>${k}</span>`).join('');
-
-const checks = document.getElementById('checks');
-checks.innerHTML = P.questions.map(q => `<label class="bq-check"><input type="checkbox" id="chk-${q.id}" value="${q.id}"><span>${esc(q.q)}<small>${q.yes} of ${q.n} companies do</small></span></label>`).join('');
-function score() { const k = checks.querySelectorAll('input:checked').length;
-  document.getElementById('result').innerHTML = `You pass <b>${k} of ${P.n_questions}</b>. The median of ${P.n} companies passes ${P.median}.`; }
-checks.addEventListener('change', score); score();
-
-function spec(id) {
-  if (id === 'distribution') return {head: `Median company: ${P.median} of ${P.n_questions}`, sub: 'checks a buyer can answer from public pages', frac: P.median / P.n_questions, link: BASE + '#distribution', n: P.n};
-  const q = P.questions.find(x => x.id === id);
-  return {head: `${q.yes} of ${q.n}`, sub: q.short, frac: q.yes / q.n, link: BASE + '#' + id, q: q.q, role: q.role_label || '', n: q.n};
+function tok(name, fb) {
+  const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  return v || fb;
 }
-function copyText(id) { const s = spec(id); return `${s.head} ${s.sub}. ${s.n} companies, counted on their own public pages ${dated}. ${s.link}`; }
-document.addEventListener('click', async ev => {
-  const c = ev.target.closest('[data-copy]'), v = ev.target.closest('[data-save]');
-  if (c) { const t = copyText(c.dataset.copy), lbl = c.innerHTML;
-    const done = m => { c.textContent = m; setTimeout(() => c.innerHTML = lbl, 1600); };
-    try { await navigator.clipboard.writeText(t); done('Copied'); }
-    catch (_) { const ta = document.createElement('textarea'); ta.value = t; document.body.appendChild(ta); ta.select();
-      try { document.execCommand('copy'); done('Copied'); } catch (__) { done('Select and copy'); } ta.remove(); } }
-  if (v) { await document.fonts.ready; const cv = draw(spec(v.dataset.save)); const a = document.createElement('a');
-    a.href = cv.toDataURL('image/png'); a.download = `whyuser-${v.dataset.save}.png`; document.body.appendChild(a); a.click(); a.remove(); }
+
+/* Render Figure 14: 5-Vertical Heatmap as pure SVG using adaptive theme tokens */
+(function renderHeatmap() {
+  const cols = ['Public price', 'TCO / dollar', 'AI training', 'AI accuracy', 'Support SLA', 'Marketplace', 'Analyst / G2', 'ROI / payback'];
+  const rows = [
+    { name: 'Observability', n: 8,  vals: [75, 63, 100, 38, 38, 75, 100, 63] },
+    { name: 'Dev tools',     n: 32, vals: [81, 63, 72, 41, 72, 47, 44, 26] },
+    { name: 'Data infra',    n: 15, vals: [67, 60, 40, 40, 80, 80, 40, 33] },
+    { name: 'Agent infra',   n: 6,  vals: [83, 67, 100, 67, 33, 50, 17, 33] },
+    { name: 'AI infra',      n: 19, vals: [79, 74, 63, 68, 37, 63, 47, 21] }
+  ];
+  const cellStyle = v => {
+    if (v >= 80) return { bg: 'var(--bm-hm-5-bg)', fg: 'var(--bm-hm-5-fg)' };
+    if (v >= 67) return { bg: 'var(--bm-hm-4-bg)', fg: 'var(--bm-hm-4-fg)' };
+    if (v >= 47) return { bg: 'var(--bm-hm-3-bg)', fg: 'var(--bm-hm-3-fg)' };
+    if (v >= 30) return { bg: 'var(--bm-hm-2-bg)', fg: 'var(--bm-hm-2-fg)' };
+    return { bg: 'var(--bm-hm-1-bg)', fg: 'var(--bm-hm-1-fg)' };
+  };
+  let out = '<text x="2" y="22" font-size="12" font-weight="700" fill="var(--bm-mute)">Vertical</text>';
+  cols.forEach((c, i) => {
+    const cx = 172 + i * 98 + 46;
+    out += `<text x="${cx}" y="22" text-anchor="middle" font-size="12" font-weight="600" fill="var(--bm-mute)">${esc(c)}</text>`;
+  });
+  rows.forEach((r, ri) => {
+    const y = 38 + ri * 42;
+    out += `<text x="2" y="${y + 23}" font-size="13.5" font-weight="700" fill="var(--bm-ink)">${esc(r.name)} <tspan font-size="12" font-weight="400" fill="var(--bm-mute)">n = ${r.n}</tspan></text>`;
+    r.vals.forEach((v, ci) => {
+      const x = 172 + ci * 98;
+      const st = cellStyle(v);
+      out += `<rect x="${x}" y="${y}" width="92" height="36" rx="6" fill="${st.bg}"/>`;
+      out += `<text x="${x + 46}" y="${y + 23}" text-anchor="middle" font-size="13.5" font-weight="700" fill="${st.fg}">${v}%</text>`;
+    });
+  });
+  document.getElementById('heatmap-svg').innerHTML = out;
+})();
+
+/* Render Score Distribution (13 to 31) as pure SVG */
+(function renderDist() {
+  const D = P.distribution;
+  const ks = Object.keys(D).map(Number).sort((a, b) => a - b);
+  const mx = Math.max(...ks.map(k => D[k]), 1);
+  const baseY = 186, maxH = 134;
+  let out = `<line x1="12" y1="${baseY}" x2="948" y2="${baseY}" stroke="var(--bm-axis)" stroke-width="1"/>`;
+  ks.forEach((k, i) => {
+    const x = 16 + i * 49;
+    const w = 38;
+    const val = D[k];
+    const h = val === 0 ? 3 : Math.max(8, Math.round((val / mx) * maxH));
+    const y = baseY - h;
+    const fill = val === 0 ? 'var(--bm-track)' : (k === 25 ? 'var(--bm-median-bg)' : (k <= 23 ? 'var(--bm-brand-soft)' : 'var(--bm-brand-bar)'));
+    out += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="${fill}"/>`;
+    if (val > 0) {
+      out += `<text x="${x + w / 2}" y="${y - 7}" text-anchor="middle" font-size="12.5" font-weight="${k === 25 ? '700' : '600'}" fill="${k === 25 ? 'var(--bm-ink)' : 'var(--bm-mute)'}">${val}</text>`;
+    }
+    if (k === 25) {
+      out += `<rect x="${x - 24}" y="6" width="86" height="22" rx="11" fill="var(--bm-median-bg)"/>`;
+      out += `<text x="${x + w / 2}" y="21" text-anchor="middle" font-size="11.5" font-weight="700" fill="var(--bm-median-fg)">Median: 25</text>`;
+    }
+    out += `<text x="${x + w / 2}" y="207" text-anchor="middle" font-size="12.5" font-weight="${k === 25 ? '700' : '500'}" fill="${k === 25 ? 'var(--bm-ink)' : 'var(--bm-mute)'}">${k}</text>`;
+  });
+  document.getElementById('dist-svg').innerHTML = out;
+})();
+
+/* Render 32-question explorer */
+const cardsEl = document.getElementById('cards');
+let activeFilter = 'all';
+let activeSort = 'rarest';
+
+function renderQuestions() {
+  let list = [...P.questions];
+  if (activeFilter === 'eb' || activeFilter === 'td' || activeFilter === 'ch') {
+    list = list.filter(q => q.role === activeFilter);
+  } else if (activeFilter === 'rival') {
+    list = list.filter(q => q.only_rivals >= 15);
+  }
+
+  if (activeSort === 'rarest') {
+    list.sort((a, b) => (a.yes / a.n - b.yes / b.n) || (b.only_rivals - a.only_rivals));
+  } else if (activeSort === 'rivals') {
+    list.sort((a, b) => (b.only_rivals - a.only_rivals) || (a.yes / a.n - b.yes / b.n));
+  } else {
+    list.sort((a, b) => (ORDER.indexOf(a.role) - ORDER.indexOf(b.role)) || (a.yes / a.n - b.yes / b.n));
+  }
+
+  cardsEl.innerHTML = list.map(q => {
+    const pct = Math.round((100 * q.yes) / q.n);
+    const yesW = ((100 * q.yes) / q.n).toFixed(1);
+    const rivW = ((100 * q.only_rivals) / q.n).toFixed(1);
+    const rivText = q.only_rivals > 0
+      ? `<span class="riv">${q.only_rivals} competitor answers</span>`
+      : `<span class="riv-zero">0 competitor gaps</span>`;
+    return `<article class="bm-q-row" id="${q.id}">
+      <div>
+        <div class="bm-q-meta">
+          <span class="bm-badge bm-rb-${q.role}">${esc(ROLE_SHORT[q.role])}</span>
+          <span class="bm-q-title">${esc(q.short.charAt(0).toUpperCase() + q.short.slice(1))}</span>
+        </div>
+        <div class="bm-q-crit">${esc(q.q)}${q.n < P.n ? ` (applicable to ${q.n} of ${P.n} companies)` : ''}</div>
+      </div>
+      <div class="bm-q-stat">
+        <div class="bm-q-nums">
+          <strong>${pct}% <span class="frac">(${q.yes}/${q.n})</span></strong>
+          ${rivText}
+        </div>
+        <div class="bm-mbar" role="img" aria-label="${q.yes} of ${q.n} answer, ${q.only_rivals} competitor answers">
+          <span class="yes" style="width:${yesW}%"></span>
+          <span class="riv" style="width:${rivW}%"></span>
+        </div>
+      </div>
+      <div>
+        <button type="button" class="bm-save icon-only" data-save-q="${q.id}" title="Save image" aria-label="Save ${esc(q.short)} as PNG">${SAVE_ICON}</button>
+      </div>
+    </article>`;
+  }).join('');
+}
+
+document.querySelectorAll('.bm-pill[data-filter]').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.bm-pill[data-filter]').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeFilter = btn.dataset.filter;
+    renderQuestions();
+  });
 });
-function wrap(ctx, text, x, y, w, lh) { const words = text.split(' '); let line = '', yy = y;
-  for (const wd of words) { const t = line ? line + ' ' + wd : wd; if (ctx.measureText(t).width > w && line) { ctx.fillText(line, x, yy); line = wd; yy += lh; } else line = t; }
-  ctx.fillText(line, x, yy); return yy; }
-/* The saved PNG uses the page's own colours, so it matches the site. */
-function tok(name, fb) { const v = getComputedStyle(document.documentElement).getPropertyValue(name).trim(); return v || fb; }
-function draw(s) {
-  const C = {bg: tok('--paper', '#0b0d12'), ink: tok('--ink', '#f2f4f8'), mute: tok('--mute', '#b0b6c4'), brand: tok('--brand', '#8aa8ff'), track: tok('--rule-strong', 'rgba(255,255,255,.16)')};
-  const cv = document.createElement('canvas'); cv.width = 1200; cv.height = 675; const x = cv.getContext('2d');
-  x.fillStyle = C.bg; x.fillRect(0,0,1200,675);
-  x.font = '600 30px Figtree, Arial'; x.fillStyle = C.ink; x.fillText('Why', 72, 92); const w = x.measureText('Why').width; x.fillStyle = C.brand; x.fillText('User', 72 + w, 92);
-  x.font = '600 18px "Geist Mono", monospace'; x.fillStyle = C.mute; x.fillText((s.role ? s.role.toUpperCase() + ' · ' : '') + 'COUNTED ON PUBLIC PAGES · ' + nice(P.checked_to).toUpperCase(), 72, 140);
-  x.font = '600 112px Fraunces, Georgia'; x.fillStyle = C.brand; x.fillText(s.head, 68, 288);
-  x.font = '500 52px Fraunces, Georgia'; x.fillStyle = C.ink; const yy = wrap(x, s.sub, 72, 360, 1050, 62);
-  const by = Math.max(yy + 50, 430); x.fillStyle = C.track; x.fillRect(72, by, 1056, 24); x.fillStyle = C.brand; x.fillRect(72, by, Math.max(4, 1056 * s.frac), 24);
-  x.font = '400 22px Figtree, Arial'; x.fillStyle = C.mute; wrap(x, (s.q ? s.q + '. ' : '') + basis(s), 72, by + 68, 1056, 30);
-  x.font = '600 22px Figtree, Arial'; x.fillStyle = C.brand; x.fillText(s.link.replace(/^https?:\/\//, ''), 72, 630);
-  return cv; }
+document.getElementById('q-sort').addEventListener('change', e => {
+  activeSort = e.target.value;
+  renderQuestions();
+});
+renderQuestions();
+
+/* Deep-linked #<qid> anchor support */
+function handleHash() {
+  const h = location.hash.slice(1);
+  if (!h) return;
+  if (P.questions.some(q => q.id === h)) {
+    if (activeFilter !== 'all') {
+      activeFilter = 'all';
+      document.querySelectorAll('.bm-pill[data-filter]').forEach(b => b.classList.toggle('active', b.dataset.filter === 'all'));
+      renderQuestions();
+    }
+    const target = document.getElementById(h);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      target.classList.add('flash');
+      setTimeout(() => target.classList.remove('flash'), 2200);
+    }
+  }
+}
+window.addEventListener('hashchange', handleHash);
+if (location.hash) setTimeout(handleHash, 80);
+
+/* Theme-aware 2x PNG export for all 15 charts & 32 question rows */
+const SVG_VARS = [
+  '--bm-brand-bar','--bm-brand-mid','--bm-brand-soft','--bm-brand-pale','--bm-brand-line','--bm-brand-txt',
+  '--bm-on-brand','--bm-on-soft','--bm-coral','--bm-coral-mid','--bm-coral-soft','--bm-coral-bg',
+  '--bm-coral-bd','--bm-coral-txt','--bm-on-coral','--bm-good','--bm-good-bg','--bm-good-txt',
+  '--bm-ink','--bm-ink-soft','--bm-mute','--bm-dim','--bm-track','--bm-grid','--bm-axis',
+  '--bm-dot-low','--bm-hollow','--bm-q1-bg','--bm-q1-bd','--bm-q2-bg','--bm-q2-bd',
+  '--bm-q3-bg','--bm-q3-bd','--bm-q4-bg','--bm-q4-bd',
+  '--bm-hm-5-bg','--bm-hm-5-fg','--bm-hm-4-bg','--bm-hm-4-fg','--bm-hm-3-bg','--bm-hm-3-fg',
+  '--bm-hm-2-bg','--bm-hm-2-fg','--bm-hm-1-bg','--bm-hm-1-fg','--bm-median-bg','--bm-median-fg'
+];
+
+function measureWrap(ctx, text, maxW) {
+  const words = text.trim().split(/\s+/);
+  const lines = [];
+  let line = '';
+  for (const w of words) {
+    const t = line ? line + ' ' + w : w;
+    if (ctx.measureText(t).width > maxW && line) {
+      lines.push(line);
+      line = w;
+    } else line = t;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
+function drawLines(ctx, lines, x, y, lh) {
+  lines.forEach((l, i) => ctx.fillText(l, x, y + i * lh));
+  return y + lines.length * lh;
+}
+
+function loadSvgImage(svgEl, renderW, renderH) {
+  return new Promise((resolve, reject) => {
+    const clone = svgEl.cloneNode(true);
+    clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+    clone.setAttribute('width', String(renderW));
+    clone.setAttribute('height', String(renderH));
+    const cs = getComputedStyle(document.documentElement);
+    const vars = SVG_VARS.map(k => `${k}:${cs.getPropertyValue(k).trim()}`).join(';');
+    const style = document.createElementNS('http://www.w3.org/2000/svg', 'style');
+    style.textContent = `:root{${vars}} text{font-family:"Figtree",-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;}`;
+    clone.insertBefore(style, clone.firstChild);
+    const xml = new XMLSerializer().serializeToString(clone);
+    const img = new Image();
+    img.onload = () => resolve(img);
+    img.onerror = reject;
+    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(xml);
+  });
+}
+
+function triggerDownload(canvas, filename) {
+  const a = document.createElement('a');
+  a.href = canvas.toDataURL('image/png');
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+}
+
+async function saveFigurePNG(figId) {
+  await document.fonts.ready;
+  const fig = document.getElementById(figId);
+  const svg = fig && fig.querySelector('.bm-fig-body svg');
+  if (!fig || !svg) return;
+
+  const C = {
+    bg: tok('--surface', '#171a22'),
+    calloutBg: tok('--paper-cool', '#13161d'),
+    ink: tok('--ink', '#dfe3ea'),
+    inkSoft: tok('--ink-soft', '#d1d6df'),
+    mute: tok('--mute', '#b0b6c4'),
+    rule: tok('--rule', 'rgba(255,255,255,0.12)'),
+    brand: tok('--brand', '#a0b8ff'),
+    brandBar: tok('--bm-brand-bar', '#3d6be0'),
+    coral: tok('--bm-coral', '#cf4642'),
+    wordUser: tok('--dk-t-0284c7', '#0284c7')
+  };
+
+  const tag = (fig.querySelector('.bm-fig-tag')?.textContent || '').trim();
+  const title = (fig.querySelector('h3')?.textContent || '').trim();
+  const sub = (fig.querySelector('.bm-fig-sub')?.textContent || '').trim();
+  const calloutEl = fig.querySelector('.bm-callout');
+  const callout = calloutEl ? calloutEl.textContent.trim().replace(/\s+/g, ' ') : '';
+  const calloutBrand = calloutEl ? calloutEl.classList.contains('brand') : false;
+  const source = (fig.querySelector('.bm-fig-source')?.textContent || '').trim();
+
+  const vb = (svg.getAttribute('viewBox') || '0 0 540 260').split(/\s+/).map(Number);
+  const vbW = vb[2] || 540, vbH = vb[3] || 260;
+  const isWide = vbW > 700;
+
+  const W = isWide ? 1400 : 1200;
+  const pad = 64;
+  const contentW = W - pad * 2;
+  const chartW = contentW;
+  const chartH = Math.round(chartW * (vbH / vbW));
+
+  const tmp = document.createElement('canvas').getContext('2d');
+  tmp.font = '600 36px Fraunces, Georgia, serif';
+  const titleLines = measureWrap(tmp, title, contentW);
+  tmp.font = '400 22px Figtree, Arial, sans-serif';
+  const subLines = sub ? measureWrap(tmp, sub, contentW) : [];
+  tmp.font = '400 20px Figtree, Arial, sans-serif';
+  const calloutLines = callout ? measureWrap(tmp, callout, contentW - 44) : [];
+
+  let y = 78;
+  y += 28;
+  y += titleLines.length * 44 + 12;
+  if (subLines.length) y += subLines.length * 30 + 22;
+  const chartY = y;
+  y += chartH + 28;
+  const calloutY = y;
+  const calloutH = calloutLines.length ? calloutLines.length * 28 + 30 : 0;
+  if (calloutH) y += calloutH + 26;
+  const footY = y + 18;
+  const H = footY + 46;
+
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+
+  ctx.fillStyle = C.bg;
+  ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = C.brandBar;
+  ctx.fillRect(0, 0, W, 8);
+
+  ctx.font = '700 24px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.ink;
+  ctx.fillText('Why', pad, 56);
+  const wWhy = ctx.measureText('Why').width;
+  ctx.fillStyle = C.wordUser;
+  ctx.fillText('User', pad + wWhy, 56);
+
+  ctx.font = '600 15px "Geist Mono", monospace';
+  ctx.fillStyle = C.mute;
+  ctx.textAlign = 'right';
+  ctx.fillText('Q4 2026 AI & DEV-INFRA BENCHMARK · N = 80', W - pad, 54);
+  ctx.textAlign = 'left';
+
+  ctx.font = '600 15px "Geist Mono", monospace';
+  ctx.fillStyle = C.brand;
+  ctx.fillText(tag.toUpperCase(), pad, 96);
+
+  ctx.font = '600 36px Fraunces, Georgia, serif';
+  ctx.fillStyle = C.ink;
+  let ty = drawLines(ctx, titleLines, pad, 140, 44);
+
+  if (subLines.length) {
+    ctx.font = '400 22px Figtree, Arial, sans-serif';
+    ctx.fillStyle = C.mute;
+    drawLines(ctx, subLines, pad, ty + 8, 30);
+  }
+
+  const img = await loadSvgImage(svg, chartW * 2, chartH * 2);
+  ctx.drawImage(img, pad, chartY, chartW, chartH);
+
+  if (calloutH) {
+    ctx.fillStyle = C.calloutBg;
+    ctx.fillRect(pad, calloutY, contentW, calloutH);
+    ctx.fillStyle = calloutBrand ? C.brand : C.coral;
+    ctx.fillRect(pad, calloutY, 6, calloutH);
+    ctx.font = '400 20px Figtree, Arial, sans-serif';
+    ctx.fillStyle = C.inkSoft;
+    drawLines(ctx, calloutLines, pad + 24, calloutY + 34, 28);
+  }
+
+  ctx.fillStyle = C.rule;
+  ctx.fillRect(pad, footY - 22, contentW, 1);
+  ctx.font = '400 17px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.mute;
+  ctx.fillText(source, pad, footY + 10);
+  ctx.font = '600 17px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.brand;
+  ctx.textAlign = 'right';
+  ctx.fillText(BASE.replace(/^https?:\/\//, ''), W - pad, footY + 10);
+  ctx.textAlign = 'left';
+
+  triggerDownload(cv, `whyuser-${figId}.png`);
+}
+
+async function saveQuestionPNG(qId) {
+  await document.fonts.ready;
+  const q = P.questions.find(x => x.id === qId);
+  if (!q) return;
+
+  const C = {
+    bg: tok('--surface', '#171a22'),
+    ink: tok('--ink', '#dfe3ea'),
+    inkSoft: tok('--ink-soft', '#d1d6df'),
+    mute: tok('--mute', '#b0b6c4'),
+    rule: tok('--rule', 'rgba(255,255,255,0.12)'),
+    track: tok('--bm-track', '#262b38'),
+    brand: tok('--brand', '#a0b8ff'),
+    brandBar: tok('--bm-brand-bar', '#3d6be0'),
+    brandSoft: tok('--brand-soft', 'rgba(61,107,224,0.22)'),
+    coral: tok('--bm-coral', '#cf4642'),
+    coralBg: tok('--bm-coral-bg', 'rgba(248,113,113,0.14)'),
+    coralTxt: tok('--bm-coral-txt', '#f87171'),
+    goodBg: tok('--bm-good-bg', 'rgba(52,211,153,0.14)'),
+    goodTxt: tok('--bm-good-txt', '#34d399'),
+    wordUser: tok('--dk-t-0284c7', '#0284c7')
+  };
+
+  const W = 1200, H = 560, pad = 68, cw = W - pad * 2;
+  const cv = document.createElement('canvas');
+  cv.width = W; cv.height = H;
+  const ctx = cv.getContext('2d');
+
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
+  ctx.fillStyle = C.brandBar; ctx.fillRect(0, 0, W, 8);
+
+  ctx.font = '700 24px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.ink; ctx.fillText('Why', pad, 62);
+  ctx.fillStyle = C.wordUser; ctx.fillText('User', pad + ctx.measureText('Why').width, 62);
+
+  ctx.font = '600 15px "Geist Mono", monospace';
+  ctx.fillStyle = C.mute; ctx.textAlign = 'right';
+  ctx.fillText('Q4 2026 BUYER-PROOF BENCHMARK · N = 80', W - pad, 60);
+  ctx.textAlign = 'left';
+
+  const pillText = ROLE_SHORT[q.role].toUpperCase();
+  const pillColors = {
+    eb: [C.coralBg, C.coralTxt],
+    td: [C.brandSoft, C.brand],
+    ch: [C.goodBg, C.goodTxt]
+  }[q.role];
+  ctx.font = '600 14px "Geist Mono", monospace';
+  const pw = ctx.measureText(pillText).width + 24;
+  ctx.fillStyle = pillColors[0];
+  ctx.fillRect(pad, 92, pw, 28);
+  ctx.fillStyle = pillColors[1];
+  ctx.fillText(pillText, pad + 12, 111);
+
+  const title = q.short.charAt(0).toUpperCase() + q.short.slice(1);
+  ctx.font = '600 40px Fraunces, Georgia, serif';
+  ctx.fillStyle = C.ink;
+  const ty = drawLines(ctx, measureWrap(ctx, title, cw), pad, 170, 50);
+
+  ctx.font = '400 21px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.mute;
+  const cy = drawLines(ctx, measureWrap(ctx, q.q + '.', cw), pad, ty + 6, 30);
+
+  const pct = Math.round((100 * q.yes) / q.n);
+  const barY = Math.max(cy + 46, 325);
+  ctx.font = '700 32px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.ink;
+  ctx.fillText(`${pct}% answered (${q.yes} of ${q.n})`, pad, barY - 16);
+
+  ctx.textAlign = 'right';
+  ctx.font = '600 24px Figtree, Arial, sans-serif';
+  ctx.fillStyle = q.only_rivals > 0 ? C.coralTxt : C.mute;
+  ctx.fillText(q.only_rivals > 0 ? `${q.only_rivals} competitor answers` : '0 competitor gaps', W - pad, barY - 16);
+  ctx.textAlign = 'left';
+
+  const yesW = Math.round(cw * (q.yes / q.n));
+  const rivW = Math.round(cw * (q.only_rivals / q.n));
+  ctx.fillStyle = C.track; ctx.fillRect(pad, barY, cw, 28);
+  ctx.fillStyle = C.brandBar; ctx.fillRect(pad, barY, yesW, 28);
+  if (rivW > 0) {
+    ctx.fillStyle = C.coral; ctx.fillRect(pad + yesW, barY, rivW, 28);
+  }
+
+  const ly = barY + 60;
+  ctx.font = '600 16px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.brandBar; ctx.fillRect(pad, ly - 13, 14, 14);
+  ctx.fillStyle = C.inkSoft; ctx.fillText('Answered on own site', pad + 22, ly);
+  ctx.fillStyle = C.coral; ctx.fillRect(pad + 226, ly - 13, 14, 14);
+  ctx.fillStyle = C.inkSoft; ctx.fillText('Unanswered, competitor answers', pad + 248, ly);
+  ctx.fillStyle = C.track; ctx.fillRect(pad + 530, ly - 13, 14, 14);
+  ctx.fillStyle = C.mute; ctx.fillText('Unanswered by all', pad + 552, ly);
+
+  ctx.fillStyle = C.rule; ctx.fillRect(pad, H - 72, cw, 1);
+  ctx.font = '400 17px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.mute;
+  ctx.fillText(`Counted on public pages · ${P.checked_from} to ${P.checked_to}`, pad, H - 36);
+  ctx.font = '600 17px Figtree, Arial, sans-serif';
+  ctx.fillStyle = C.brand; ctx.textAlign = 'right';
+  ctx.fillText((BASE + '#' + q.id).replace(/^https?:\/\//, ''), W - pad, H - 36);
+  ctx.textAlign = 'left';
+
+  triggerDownload(cv, `whyuser-${q.id}.png`);
+}
+
+document.addEventListener('click', e => {
+  const figBtn = e.target.closest('[data-save-fig]');
+  if (figBtn) { saveFigurePNG(figBtn.dataset.saveFig); return; }
+  const qBtn = e.target.closest('[data-save-q]');
+  if (qBtn) { saveQuestionPNG(qBtn.dataset.saveQ); }
+});
+
+/* Lead-magnet forms wired to WhyUser HubSpot helper (assets/whyuser-hubspot.js) */
+(function initGapForms() {
+  const TO = 'hello@whyuser.com';
+  const LIVE = /(^|\.)whyuser\.com$/i.test(location.hostname);
+
+  function normalizeUrl(raw) {
+    const s = raw.trim();
+    if (!s) return '';
+    return /^https?:\/\//i.test(s) ? s : 'https://' + s;
+  }
+
+  function track(name, p) {
+    p = p || {};
+    try { if (typeof window.gtag === 'function') window.gtag('event', name, p); } catch (_) {}
+    try {
+      window.dataLayer = window.dataLayer || [];
+      const d = { event: name };
+      for (const k in p) d[k] = p[k];
+      window.dataLayer.push(d);
+    } catch (_) {}
+  }
+
+  document.querySelectorAll('[data-ask-form]').forEach(form => {
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      const firstEl = form.querySelector('input[name="firstname"]');
+      const lastEl = form.querySelector('input[name="lastname"]');
+      const siteEl = form.querySelector('input[name="site"]');
+      const mailEl = form.querySelector('input[name="email"]');
+      const rivalsEl = form.querySelector('input[name="rivals"]');
+      const btn = form.querySelector('button[type="submit"]');
+      const msg = form.querySelector('.bm-form-msg');
+      const btnLabel = btn.textContent;
+
+      msg.className = 'bm-form-msg';
+      msg.textContent = '';
+
+      const first = firstEl ? firstEl.value.trim() : '';
+      const last = lastEl ? lastEl.value.trim() : '';
+      const site = normalizeUrl(siteEl ? siteEl.value : '');
+      const mail = mailEl ? mailEl.value.trim() : '';
+      const rivals = rivalsEl ? rivalsEl.value.trim() : '';
+
+      if (firstEl && !first) {
+        msg.classList.add('err');
+        msg.textContent = 'Enter your first name.';
+        firstEl.focus();
+        return;
+      }
+      if (lastEl && !last) {
+        msg.classList.add('err');
+        msg.textContent = 'Enter your last name.';
+        lastEl.focus();
+        return;
+      }
+
+      const host = (u => { try { return new URL(u).hostname.replace(/^www\./, '').toLowerCase(); } catch (_) { return ''; } })(site);
+      const dom = (mail.split('@')[1] || '').toLowerCase();
+
+      if (!host || !dom || !/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(mail)) {
+        msg.classList.add('err');
+        msg.textContent = 'Enter your company homepage and work email.';
+        (!host ? siteEl : mailEl).focus();
+        return;
+      }
+      if (/^(gmail|yahoo|outlook|hotmail|icloud|proton|protonmail|aol|live|me)\./.test(dom)) {
+        msg.classList.add('err');
+        msg.textContent = 'Please use your work email, not a personal address.';
+        mailEl.focus();
+        return;
+      }
+      if (!(dom === host || dom.endsWith('.' + host) || host.endsWith('.' + dom))) {
+        msg.classList.add('err');
+        msg.textContent = `Your email must match ${host}. Reports are only sent to the company itself.`;
+        mailEl.focus();
+        return;
+      }
+
+      const notes = 'Gap list request\nWebsite: ' + site + (rivals ? '\nCompetitors: ' + rivals : '') + '\nPage: ' + location.pathname;
+      const cta = form.dataset.cta || 'gap_list_request';
+      track('gap_list_form_submit', { cta: cta });
+
+      if (!LIVE) {
+        msg.classList.add('ok');
+        msg.textContent = 'Preview: validation passed (nothing was sent). On whyuser.com this sends to HubSpot and opens the thank-you page.';
+        return;
+      }
+
+      function failed() {
+        const body = 'Gap list request\nName: ' + first + ' ' + last + '\nWork email: ' + mail + '\nWebsite: ' + site + (rivals ? '\nCompetitors: ' + rivals : '');
+        const a = document.createElement('a');
+        a.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Gap list request') + '&body=' + encodeURIComponent(body.replace(/\n/g, '\r\n'));
+        a.textContent = 'email it to ' + TO;
+        msg.textContent = "We couldn't send your request. Please try again, or ";
+        msg.appendChild(a);
+        msg.appendChild(document.createTextNode('.'));
+        msg.classList.add('err');
+        btn.disabled = false;
+        btn.textContent = btnLabel;
+      }
+
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+
+      if (!window.WhyUserHS) {
+        track('gap_list_form_failed', { cta: cta });
+        failed();
+        return;
+      }
+
+      try {
+        await window.WhyUserHS.submit({
+          cta: cta,
+          email: mail,
+          firstname: first,
+          lastname: last,
+          notes: notes,
+          extra: []
+        });
+        window.location.href = '../../success.html';
+      } catch (_) {
+        track('gap_list_form_failed', { cta: cta });
+        failed();
+      }
+    });
+  });
+
+  /* ── Active section tab sync ──────────────────────────────────────── */
+  const jumpLinks = Array.from(document.querySelectorAll('.bm-jump-links a[href^="#"]'));
+  if (jumpLinks.length) {
+    const linkById = new Map();
+    const sections = [];
+    jumpLinks.forEach(a => {
+      const id = a.getAttribute('href').slice(1);
+      const sec = document.getElementById(id);
+      if (sec) { linkById.set(id, a); sections.push(sec); }
+    });
+    const setActive = (id) => {
+      jumpLinks.forEach(a => {
+        const on = a.getAttribute('href') === '#' + id;
+        a.classList.toggle('is-active', on);
+        if (on) {
+          a.setAttribute('aria-current', 'location');
+          if (a.scrollIntoView) a.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+        } else {
+          a.removeAttribute('aria-current');
+        }
+      });
+    };
+    jumpLinks.forEach(a => {
+      a.addEventListener('click', () => setActive(a.getAttribute('href').slice(1)));
+    });
+    if ('IntersectionObserver' in window && sections.length) {
+      const visible = new Set();
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) visible.add(e.target.id);
+          else visible.delete(e.target.id);
+        });
+        const first = sections.find(s => visible.has(s.id));
+        if (first) setActive(first.id);
+      }, { rootMargin: '-20% 0px -65% 0px', threshold: 0 });
+      sections.forEach(s => io.observe(s));
+    }
+  }
+})();
 </script>
 
 <script src="../../assets/whyuser-hubspot.js" defer></script>

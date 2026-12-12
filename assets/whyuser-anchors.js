@@ -82,4 +82,22 @@
   });
   window.addEventListener('load', function () { if (!moved) go(true); });
   window.addEventListener('hashchange', function () { go(false); });
+
+  /* Local file:// preview: browsers do not auto-resolve directory links
+     ending in "/" (like benchmarks/ or ai-infra-2026q4/) to index.html.
+     Append index.html only when opened directly from disk (file:), leaving
+     canonical directory URLs untouched on http(s):// (whyuser.com / localhost). */
+  if (location.protocol === 'file:') {
+    function fixLocalDirLinks() {
+      var links = document.querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var raw = links[i].getAttribute('href');
+        if (!raw || /^(?:[a-z]+:|#|\/\/)/i.test(raw)) continue;
+        var m = raw.match(/^([^?#]*\/)([?#].*)?$/);
+        if (m) links[i].setAttribute('href', m[1] + 'index.html' + (m[2] || ''));
+      }
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fixLocalDirLinks);
+    else fixLocalDirLinks();
+  }
 })();

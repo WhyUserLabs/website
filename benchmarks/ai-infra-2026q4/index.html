@@ -502,8 +502,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 /* ── Chapters & Figure Cards ─────────────────────────────────────── */
 .bm-section {
   border-top: 1px solid var(--rule);
-  scroll-margin-top: 8rem;
+  /* The page already offsets anchors by the site's scroll-padding-top (5.5rem,
+     header + floating tabs). Adding 8rem here stacked a second offset and left
+     ~170px of empty space under the tabs. 0 puts the section label ~28px
+     below the tabs. */
+  scroll-margin-top: 0;
 }
+.bm-jump + .bm-section { scroll-margin-top: 1.5rem; } /* first section has less top padding */
 .bm-section > .wrap {
   padding-top: 3.75rem;
   padding-bottom: 3.75rem;
@@ -534,7 +539,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   flex-direction: column;
   gap: 1rem;
   min-width: 0;
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 2.5rem;
 }
 .bm-fig-head { display: grid; gap: 0.3rem; }
 .bm-fig-tag {
@@ -744,7 +749,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   align-items: center;
   padding: 0.95rem 1.2rem;
   border-bottom: 1px solid var(--rule);
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 2.5rem;
   transition: background 250ms ease;
 }
 .bm-q-row:last-child { border-bottom: none; }
@@ -816,7 +821,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   gap: 2.25rem;
   align-items: center;
   color: var(--frame-text);
-  scroll-margin-top: 6rem;
+  scroll-margin-top: 2.5rem;
 }
 @media (min-width: 960px) {
   .bm-report-band {
@@ -2640,19 +2645,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         
         <a href="../../research/buying-committee-cliff/" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem 1.35rem;text-decoration:none;color:inherit;transition:border-color .15s ease;">
           <div>
-            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 01 · Buying Committee</span>
-            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The Buying Committee Cliff</h3>
+            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 1 · Buying committee</span>
+            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The buying committee cliff</h3>
             <p style="font-size:0.88rem;line-height:1.52;color:var(--ink-soft);margin:0;">We checked 80 Series A–C sites across 32 buyer questions. Engineers get 90% of their answers, budget holders get 64%, and direct startup peers answer 70% of the open gaps.</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.65rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:0.74rem;color:var(--mute);">
-            <span>90% vs. 64%</span>
+            <span>90% vs. 64% answered</span>
             <span style="color:var(--brand);font-weight:600;">Read &rarr;</span>
           </div>
         </a>
         <a href="../../research/hollow-citations/" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem 1.35rem;text-decoration:none;color:inherit;transition:border-color .15s ease;">
           <div>
-            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 02 · AI Search &amp; AEO</span>
-            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">Hollow Citations in AI Mode</h3>
+            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 2 · AI search</span>
+            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">Hollow citations in AI Mode</h3>
             <p style="font-size:0.88rem;line-height:1.52;color:var(--ink-soft);margin:0;">Across 341 real site gaps checked in Google AI Mode, 74.2% cited the brand only to say &#x27;not disclosed&#x27; and 25.8% erased the domain completely. Plus why blog proof is missed 33x more often than /pricing.</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.65rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:0.74rem;color:var(--mute);">
@@ -2662,41 +2667,41 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </a>
         <a href="../../research/contact-sales-tax/" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem 1.35rem;text-decoration:none;color:inherit;transition:border-color .15s ease;">
           <div>
-            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 03 · Pricing &amp; PMM Playbook</span>
-            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The &quot;Contact Sales&quot; Tax</h3>
+            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 3 · Pricing</span>
+            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The &quot;Contact Sales&quot; tax</h3>
             <p style="font-size:0.88rem;line-height:1.52;color:var(--ink-soft);margin:0;">Hiding pricing drops total cost clarity by 48 points, 90% of uptime SLA gaps omit credits, and half of all open gaps (284 of 570) take zero engineering to fix.</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.65rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:0.74rem;color:var(--mute);">
-            <span>284/570 zero-eng fixes</span>
+            <span>284 of 570 need no engineering</span>
             <span style="color:var(--brand);font-weight:600;">Read &rarr;</span>
           </div>
         </a>
         <a href="../../research/ai-trust-matrix/" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem 1.35rem;text-decoration:none;color:inherit;transition:border-color .15s ease;">
           <div>
-            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 04 · AI Trust &amp; Verticals</span>
-            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The AI Trust Matrix</h3>
+            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 4 · AI trust</span>
+            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The AI trust matrix</h3>
             <p style="font-size:0.88rem;line-height:1.52;color:var(--ink-soft);margin:0;">Only 38% of 77 AI-applicable sites pass both data-training and named accuracy eval checks—and AI-native startups trail traditional infra by 33 points on support SLAs.</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.65rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:0.74rem;color:var(--mute);">
-            <span>62% miss AI trust</span>
+            <span>62% miss an AI trust check</span>
             <span style="color:var(--brand);font-weight:600;">Read &rarr;</span>
           </div>
         </a>
         <a href="../../research/open-source-scaling-tax/" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem 1.35rem;text-decoration:none;color:inherit;transition:border-color .15s ease;">
           <div>
-            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 05 · OSS &amp; Scaling</span>
-            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">OSS Tax &amp; 140-Employee Inversion</h3>
+            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Study 5 · Open source and scale</span>
+            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">The open source tax</h3>
             <p style="font-size:0.88rem;line-height:1.52;color:var(--ink-soft);margin:0;">Open-source sites match on technical openness then trail proprietary peers by 28 points on public pricing. Past 140 employees, SLA proof jumps +27 points while pricing and AI clarity fall -24.</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.65rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:0.74rem;color:var(--mute);">
-            <span>-28 pts OSS pricing</span>
+            <span>&minus;28 pts on open source pricing</span>
             <span style="color:var(--brand);font-weight:600;">Read &rarr;</span>
           </div>
         </a>
         <a href="../../research/ai-infra-buyer-proof-statistics/" style="display:flex;flex-direction:column;justify-content:space-between;gap:0.65rem;background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:1.25rem 1.35rem;text-decoration:none;color:inherit;transition:border-color .15s ease;">
           <div>
-            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">Living Stats Hub · 45+ Findings</span>
-            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">45+ Buyer-Proof Statistics</h3>
+            <span style="display:block;font-family:var(--mono);font-size:0.7rem;font-weight:600;text-transform:uppercase;letter-spacing:0.06em;color:var(--brand);margin-bottom:0.4rem;">All stats · 45+ findings</span>
+            <h3 style="font-family:var(--serif);font-size:1.12rem;line-height:1.28;color:var(--ink);margin:0 0 0.4rem;font-weight:600;">45+ buyer proof stats</h3>
             <p style="font-size:0.88rem;line-height:1.52;color:var(--ink-soft);margin:0;">Every verified finding from WhyUser&#x27;s Q4 2026 AI &amp; Developer-Infra Benchmark (80 Series A–C companies, 32 buyer questions, 2,551 public-page checks, 341 Google AI Mode checks) with exact denominators and changelog.</p>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:0.65rem;border-top:1px solid var(--rule);font-family:var(--mono);font-size:0.74rem;color:var(--mute);">
@@ -3620,7 +3625,14 @@ document.addEventListener('click', e => {
         a.classList.toggle('is-active', on);
         if (on) {
           a.setAttribute('aria-current', 'location');
-          if (a.scrollIntoView) a.scrollIntoView({ inline: 'nearest', block: 'nearest' });
+          /* Scroll only the tab bar sideways. scrollIntoView also moved the page,
+             which fought the reader's own scrolling. */
+          const bar = a.parentElement;
+          if (bar && bar.scrollWidth > bar.clientWidth) {
+            const ar = a.getBoundingClientRect(), br = bar.getBoundingClientRect();
+            const left = bar.scrollLeft + (ar.left - br.left) - (bar.clientWidth - ar.width) / 2;
+            bar.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+          }
         } else {
           a.removeAttribute('aria-current');
         }

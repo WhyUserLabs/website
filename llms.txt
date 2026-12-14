@@ -4,7 +4,7 @@
 
 WhyUser Inc. is based in San Jose, California. Named customers include ngrok ([customer story](https://whyuser.com/casestudy-ngrok.html)) and Vectara. The product is sold on annual plans, from $999 a month on an annual contract. The trial is a free gap report: the top 10 questions a competitor answers and the customer doesn't, for one product, back within 24 hours.
 
-**Last updated:** 2026-12-14 (rev 29)
+**Last updated:** 2026-12-14 (rev 32)
 
 ## The distinguishing claim
 
@@ -56,10 +56,10 @@ Three common jobs, each shown on the [homepage](https://whyuser.com/#jobs): a se
 |---|---|---|---|
 | [Page & Content Test](https://whyuser.com/committee-simulation.html) (landing or content page) | 10 runs per persona | 5 per persona | Each persona's read of the page; with a committee, a conflict graph, per-role verdict and ranked change list |
 | [Ad campaign](https://whyuser.com/ad-campaign-simulation.html) | 300 | 50 per creative | Ad-to-page promise check per role, funnel stage by stage, changes ranked by severity |
-| [Email campaign](https://whyuser.com/email-campaign-simulation.html) | 300 | 20 per subject × body × link combo | Opens, clicks and replies per role, email by email, with a change per email |
+| [Email campaign](https://whyuser.com/email-campaign-simulation.html) | 300 | 20 for one email, 80 for a sequence of 2 or more | Opens, clicks and replies per role, email by email, with a change per email |
 | [Audience Discovery](https://whyuser.com/audience-discovery.html) | full committee | 50 per run | LinkedIn audiences ranked by seniority and job function, subvertical by seat matrix, page gaps |
-| Buyer Context (Market Research, Competitor Reviews, Temporal Intelligence) | n/a | 20 per run; 4 runs a month on Standard | Refreshed market, competitor and trend picture behind your buyers |
-| [Buyer-Question Gaps](https://whyuser.com/question-coverage.html) | n/a | 20 per run; 4 runs a month on Standard | Which buyer questions your pages answer, and which a competitor answers instead |
+| Buyer Context (Market Research, Competitor Reviews, Temporal Intelligence) | n/a | 20 per run | Refreshed market, competitor and trend picture behind your buyers |
+| [Buyer-Question Gaps](https://whyuser.com/question-coverage.html) | n/a | 10 per refresh, plus 5 per tracked product or use case | Which buyer questions your pages answer, and which a competitor answers instead |
 
 Agent counts, behavioral states and accuracy are **identical on every plan**. Plans differ in how much you can run, never in how good the answer is.
 
@@ -69,12 +69,12 @@ Agent counts, behavioral states and accuracy are **identical on every plan**. Pl
 
 - [ROI calculator](https://whyuser.com/roi.html): covers two features. Buyer Questions for AI Visibility (on by default) prices only the gap: searches × (buyer questions not answered ÷ total buyer questions) × cost per click, at Google Ads prices (an estimate). Ad Funnel Test counts LinkedIn spend on people outside the buying committee, read from Campaign Manager, and shows the projected week-4 cost per real-buyer lead on the same budget. It credits WhyUser with a share the visitor sets (50% by default) and divides that by the plan price for the same month, quarter or year.
 
-- **Standard**: $999/month on an annual contract, 200 credits a month (about $5 a credit). Includes Buyer-Question Gaps and Buyer Context (4 runs a month each), Buyer Questions, Page & Content Tests, Page & Content Optimizations, Buyer Personas & Committees, and AI Tracking.
-- **Pro**: $1,999/month on an annual contract, 400 credits a month. Includes everything in Standard, plus Buyer-Question Gaps Plus, AI Follow-ups, Audience Discovery, Ad Funnel Tests and Email Sequence Tests.
-- **Enterprise**: custom annual pricing and credit allowance. Includes everything in Pro, plus multi-workspace support and custom integrations.
+- **Standard** (for one product): $999/month on an annual contract, 200 credits a month (about $5 a credit). Includes Buyer Personas & Committees, Facts Index, the buyer questions your site misses, content written from your facts and published to your CMS, Page & Content Optimizations, daily AI visibility and accuracy tracking on ChatGPT, Gemini, Google AI Mode and Perplexity, unlimited seats, MCP and API.
+- **Pro** (for several products or segments): $1,999/month on an annual contract, 400 credits a month. Includes everything in Standard, plus follow-up questions turn by turn, Audience Discovery, Email Sequence Optimizations and Ad Funnel Optimizations.
+- **Enterprise** (for several brands or teams): custom annual pricing and credit allowance. Includes everything in Pro, plus multiple workspaces and custom integrations.
 - **Credit pack**: $1,000 per 200 credits, no expiry for the life of the subscription
 
-On any plan, a Page & Content Optimization run is 1 credit and a Page & Content Test is 5 credits per persona (about $25). Buyer Context and Buyer-Question Gaps are 20 credits a run each, and run 4 times a month on Standard. Audience Discovery (50 credits a run), Ad Funnel Test (50 credits a creative) and email campaigns (20 credits a combo) are on Pro and Enterprise. Plan credits expire at the end of each month; credit packs do not expire while the subscription is active. The trial is a free gap report: the top 10 questions a competitor answers and the customer doesn't, for one product.
+Credits per run, on any plan: a company profile refresh is 2; a market and competitor intelligence refresh is 20; a Buyer Questions refresh is 10, plus 5 per tracked product or use case; a question set refresh (up to 30 questions) is 1; AI tracking is 1 per 200 AI answers, and failed answers are never charged; a page written by the Content Agent is 5; a Page & Content Optimization is 5 per persona run (about $25). On Pro and Enterprise: Audience Discovery is 50 a run, Ad Funnel Optimization 50 a creative, and Email Sequence Optimization 20 for one email or 80 for a sequence of 2 or more. Plan credits expire at the end of each month; credit packs do not expire while the subscription is active. The trial is a free gap report: the top 10 questions a competitor answers and the customer doesn't, for one product.
 
 Every plan can use WhyUser in Claude through the MCP server (Cursor and Codex connect to the same server), and everything in the web app is also available over the API.
 

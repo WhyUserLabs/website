@@ -69,3 +69,9 @@
 .bm-fig-source .rs-fig-src { display: block; margin-top: 0.35rem; }
 .bm-fig-source .rs-fig-src a { color: var(--brand); text-decoration: none; }
 .bm-fig-source .rs-fig-src a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+/* Fold-out list of the written rules under a chart */
+.rs-rules { margin: -0.75rem 0 2rem; font-size: 0.95rem; }
+.rs-rules summary { cursor: pointer; color: var(--brand); font-weight: 600; }
+.rs-rules ul { margin: 0.6rem 0 0; padding-left: 1.1rem; }
+.rs-rules li { margin: 0.3rem 0; color: var(--ink-soft); line-height: 1.5; }

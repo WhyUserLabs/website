@@ -64,3 +64,8 @@
   font-size: 0.95rem;
   color: var(--mute);
 }
+
+/* Chart source line under each caption on study pages (links to the same chart on the benchmark page) */
+.bm-fig-source .rs-fig-src { display: block; margin-top: 0.35rem; }
+.bm-fig-source .rs-fig-src a { color: var(--brand); text-decoration: none; }
+.bm-fig-source .rs-fig-src a:hover { text-decoration: underline; text-underline-offset: 3px; }

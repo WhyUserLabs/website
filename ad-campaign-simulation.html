@@ -215,6 +215,34 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <link rel="stylesheet" href="assets/whyuser-how.css">
 <script src="assets/whyuser-anchors.js" defer></script>
 <link rel="stylesheet" href="assets/dark-theme.css">
+<style id="customer-strip-css">
+/* Customer strip · same as the homepage (14 Dec 2026). Mirrors the homepage's
+   computed layout: a centred column with two short marks on mobile, one row
+   with a hairline above it from 768px. Scoped to .trust-band so the older
+   .trust-strip rules in whyuser-shell.css don't apply. */
+.trust-band{padding:0 0 1rem}
+.trust-band .trust-strip{position:relative;margin:1.125rem 0 0;padding:1.75rem 0;display:flex;flex-direction:column;flex-wrap:wrap;align-items:center;justify-content:center;text-align:center;gap:1rem}
+.trust-band .trust-strip::before,.trust-band .trust-strip::after{content:"";position:absolute;left:50%;transform:translateX(-50%);width:3.5rem;height:1px;background:var(--rule-strong)}
+.trust-band .trust-strip::before{top:0}.trust-band .trust-strip::after{bottom:0}
+.trust-band .trust-label{margin:0;font-family:'Geist Mono',monospace;font-size:12px;line-height:14px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--dim)}
+.trust-band .trust-logos{display:flex;align-items:center;justify-content:center;gap:1.75rem;flex-wrap:wrap;padding:0}
+.trust-band .trust-logo{display:inline-block;height:28px;width:auto;vertical-align:middle;opacity:.72;transition:opacity 200ms ease}
+.trust-band .trust-logo:hover{opacity:1}
+.trust-band .trust-divider{width:1px;height:22px;background:var(--rule-strong)}
+.trust-band .trust-aux{font-family:'Geist Mono',monospace;font-size:12px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+@media (min-width:768px){
+ .trust-band{padding:1.25rem 0 0}
+ .trust-band .trust-strip{flex-direction:row;gap:0 1.75rem;margin-top:0;padding:1.5rem 0}
+ .trust-band .trust-strip::before{width:100%;left:0;transform:none;background:var(--rule)}
+ .trust-band .trust-strip::after{content:none}
+}
+.trust-story{position:relative;display:inline-flex;text-decoration:none}
+.trust-story-k{position:absolute;top:100%;left:50%;transform:translateX(-50%);margin-top:5px;font-family:'Geist Mono',ui-monospace,monospace;font-size:12px;font-weight:600;line-height:1.2;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);white-space:nowrap;border-bottom:1px solid color-mix(in srgb,var(--brand) 40%,transparent);padding-bottom:1px}
+.trust-story-arr{display:inline-block;transition:transform .18s ease}
+.trust-story:hover .trust-logo,.trust-story:focus-visible .trust-logo{opacity:1 !important}
+.trust-story:hover .trust-story-arr,.trust-story:focus-visible .trust-story-arr{transform:translateX(3px)}
+.trust-story:focus-visible{outline:2px solid var(--brand);outline-offset:4px;border-radius:4px}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -618,6 +646,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </figure>
     </div>
   </div>
+</section>
+
+<!-- CUSTOMER STRIP · same as the homepage (14 Dec 2026) -->
+<section id="customers" class="trust-band">
+    <div class="wrap">
+        <div class="trust-strip">
+            <h2 class="trust-label">Trusted By</h2>
+            <div class="trust-logos">
+                <a href="casestudy-ngrok.html" class="trust-story"><img src="images/ngrok-logo.svg" alt="ngrok" class="trust-logo"><span class="trust-story-k">Read story <span class="trust-story-arr" aria-hidden="true">&rarr;</span></span></a>
+                <span class="trust-divider"></span>
+                <img src="images/vectara-logo.svg" alt="Vectara" class="trust-logo">
+                <span class="trust-divider"></span>
+                <span class="trust-aux">+ NDA design partners</span>
+            </div>
+        </div>
+    </div>
 </section>
 
 <div class="wrap"><div class="lp-strip">

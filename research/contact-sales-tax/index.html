@@ -1106,7 +1106,8 @@ html body main#main .rs-more .rs-cards .rs-card p {
   scroll-margin-top: 5.5rem;
   font-weight: 600;
 }
-.rs-article h3 {
+.rs-article > h3,
+.rs-article section > h3 {
   font-family: var(--sans);
   font-size: 1.05rem;
   font-weight: 700;
@@ -1177,7 +1178,19 @@ html body main#main .rs-more .rs-cards .rs-card p {
 
 .rs-fig-wrap { margin: 1.6rem 0 2rem; }
 .rs-fig-wrap .bm-fig { margin: 0; width: 100%; }
+.rs-fig-wrap .bm-fig h3 {
+  font-family: var(--font-title, 'Fraunces', Georgia, serif);
+  font-size: 1.3125rem;
+  line-height: 1.24;
+  margin: 0;
+  color: var(--ink);
+}
 .rs-fig-wrap .bm-fig-body svg { width: 100%; height: auto; display: block; }
+/* Render 540px-wide benchmark SVGs at their native 1:1 size (no stretching); wide 960px .bm-fig-stack charts stay full width */
+.rs-fig-wrap .bm-fig:not(.bm-fig-stack) .bm-fig-body svg {
+  max-width: 540px;
+  margin-inline: auto;
+}
 
 .rs-playbook {
   background: var(--surface);

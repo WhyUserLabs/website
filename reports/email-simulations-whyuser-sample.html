@@ -1560,7 +1560,7 @@ textarea.bs-input { resize: vertical; min-height: 52px; }
               aria-controls="bs-panel-provenance" aria-selected="false" tabindex="-1"
               data-tab="provenance">
         <span class="bs-tab-n">07</span>
-        <span class="bs-tab-label">Audit Trail</span>
+        <span class="bs-tab-label">Run Record</span>
         <span class="bs-tab-meta">reproducible record</span>
       </button>
     
@@ -2732,7 +2732,7 @@ textarea.bs-input { resize: vertical; min-height: 52px; }
          data-fixq-idle="Nothing ticked — 2 stages of the send still leak."
          data-fixq-all="Every leaking stage is sealed."
          data-fixq-some="{n} of {total} leaking stages sealed."
-         data-fixq-closed="Closes {n} of 2 broken findings"
+         data-fixq-closed="Closes {n} of 2 failing findings"
          data-fixq-closed-idle="Tick a fix to see what stops leaking">
   <h2>What to fix, most severe first</h2>
 
@@ -3100,14 +3100,14 @@ Effort: minutes · medium impact">Copy as ticket</button>
 
 
 <section id="whats-working-and-whats-broken" class="bs-section">
-<h2>What’s working and what’s broken</h2>
+<h2>What’s working and what’s failing</h2>
 <div class="bs-split" style="margin-top:20px;gap:28px 34px">
 
   
   <div style="flex:1 1 430px;min-width:0">
     <div class="flex items-baseline justify-between gap-2">
       <span class="bs-eyebrow" style="letter-spacing:.18em">Where each finding landed in the email</span>
-      <span class="bs-note">1 working · 2 broken</span>
+      <span class="bs-note">1 working · 2 failing</span>
     </div>
     
       <p class="bs-note" style="margin:6px 0 0">s0-b0 — the only variant in this run</p>
@@ -3413,7 +3413,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s1-B1" data-record="s1-B1">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B1 · Body → click · high</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -3513,7 +3513,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s1-B2" data-record="s1-B2">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B2 · Body → unsubscribe signal · medium</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -4243,7 +4243,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
          data-fixq-idle="Nothing ticked — 3 stages of the send still leak."
          data-fixq-all="Every leaking stage is sealed."
          data-fixq-some="{n} of {total} leaking stages sealed."
-         data-fixq-closed="Closes {n} of 3 broken findings"
+         data-fixq-closed="Closes {n} of 3 failing findings"
          data-fixq-closed-idle="Tick a fix to see what stops leaking">
   <h2>What to fix, most severe first</h2>
 
@@ -4617,14 +4617,14 @@ Effort: days · high impact">Copy as ticket</button>
 
 
 <section id="whats-working-and-whats-broken-2" class="bs-section">
-<h2>What’s working and what’s broken</h2>
+<h2>What’s working and what’s failing</h2>
 <div class="bs-split" style="margin-top:20px;gap:28px 34px">
 
   
   <div style="flex:1 1 430px;min-width:0">
     <div class="flex items-baseline justify-between gap-2">
       <span class="bs-eyebrow" style="letter-spacing:.18em">Where each finding landed in the email</span>
-      <span class="bs-note">2 working · 3 broken</span>
+      <span class="bs-note">2 working · 3 failing</span>
     </div>
     
       <p class="bs-note" style="margin:6px 0 0">s0-b0 — the only variant in this run</p>
@@ -5067,7 +5067,7 @@ Effort: days · high impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s2-B1" data-record="s2-B1">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B1 · Body → click · high</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -5167,7 +5167,7 @@ Effort: days · high impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s2-B2" data-record="s2-B2">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B2 · Click → destination · critical</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -5267,7 +5267,7 @@ Effort: days · high impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s2-B3" data-record="s2-B3">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B3 · Subject → open · low</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -5299,7 +5299,7 @@ Effort: days · high impact">Copy as ticket</button>
             
               <p class="bs-strap" style="margin-top:7px;font-size:13.5px">Synthesised so the recommendation below can be rendered.</p>
             
-              <p class="bs-strap" style="margin-top:6px;font-size:13.5px">The synthesis layer did not surface a matching broken finding for this fix.</p>
+              <p class="bs-strap" style="margin-top:6px;font-size:13.5px">The synthesis layer did not surface a matching failing finding for this fix.</p>
             
 
             
@@ -6011,7 +6011,7 @@ Effort: days · high impact">Copy as ticket</button>
          data-fixq-idle="Nothing ticked — 3 stages of the send still leak."
          data-fixq-all="Every leaking stage is sealed."
          data-fixq-some="{n} of {total} leaking stages sealed."
-         data-fixq-closed="Closes {n} of 4 broken findings"
+         data-fixq-closed="Closes {n} of 4 failing findings"
          data-fixq-closed-idle="Tick a fix to see what stops leaking">
   <h2>What to fix, most severe first</h2>
 
@@ -6381,14 +6381,14 @@ Effort: days · medium impact">Copy as ticket</button>
 
 
 <section id="whats-working-and-whats-broken-3" class="bs-section">
-<h2>What’s working and what’s broken</h2>
+<h2>What’s working and what’s failing</h2>
 <div class="bs-split" style="margin-top:20px;gap:28px 34px">
 
   
   <div style="flex:1 1 430px;min-width:0">
     <div class="flex items-baseline justify-between gap-2">
       <span class="bs-eyebrow" style="letter-spacing:.18em">Where each finding landed in the email</span>
-      <span class="bs-note">1 working · 4 broken</span>
+      <span class="bs-note">1 working · 4 failing</span>
     </div>
     
       <p class="bs-note" style="margin:6px 0 0">s0-b0 — the only variant in this run</p>
@@ -6736,7 +6736,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s3-B1" data-record="s3-B1">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B1 · Body → click · critical</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -6836,7 +6836,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s3-B2" data-record="s3-B2">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B2 · Click → destination · high</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -6936,7 +6936,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s3-B3" data-record="s3-B3">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B3 · Body → click · medium</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -7031,7 +7031,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s3-B4" data-record="s3-B4">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B4 · Body → unsubscribe signal · medium</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -7772,7 +7772,7 @@ Effort: days · medium impact">Copy as ticket</button>
          data-fixq-idle="Nothing ticked — 3 stages of the send still leak."
          data-fixq-all="Every leaking stage is sealed."
          data-fixq-some="{n} of {total} leaking stages sealed."
-         data-fixq-closed="Closes {n} of 3 broken findings"
+         data-fixq-closed="Closes {n} of 3 failing findings"
          data-fixq-closed-idle="Tick a fix to see what stops leaking">
   <h2>What to fix, most severe first</h2>
 
@@ -8146,14 +8146,14 @@ Effort: days · medium impact">Copy as ticket</button>
 
 
 <section id="whats-working-and-whats-broken-4" class="bs-section">
-<h2>What’s working and what’s broken</h2>
+<h2>What’s working and what’s failing</h2>
 <div class="bs-split" style="margin-top:20px;gap:28px 34px">
 
   
   <div style="flex:1 1 430px;min-width:0">
     <div class="flex items-baseline justify-between gap-2">
       <span class="bs-eyebrow" style="letter-spacing:.18em">Where each finding landed in the email</span>
-      <span class="bs-note">1 working · 3 broken</span>
+      <span class="bs-note">1 working · 3 failing</span>
     </div>
     
       <p class="bs-note" style="margin:6px 0 0">s0-b0 — the only variant in this run</p>
@@ -8495,7 +8495,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s4-B1" data-record="s4-B1">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B1 · Body → click · high</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -8595,7 +8595,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s4-B2" data-record="s4-B2">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B2 · Click → destination · high</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -8695,7 +8695,7 @@ Effort: days · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s4-B3" data-record="s4-B3">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B3 · Subject → open · low</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -8727,7 +8727,7 @@ Effort: days · medium impact">Copy as ticket</button>
             
               <p class="bs-strap" style="margin-top:7px;font-size:13.5px">Synthesised so the recommendation below can be rendered.</p>
             
-              <p class="bs-strap" style="margin-top:6px;font-size:13.5px">The synthesis layer did not surface a matching broken finding for this fix.</p>
+              <p class="bs-strap" style="margin-top:6px;font-size:13.5px">The synthesis layer did not surface a matching failing finding for this fix.</p>
             
 
             
@@ -9471,7 +9471,7 @@ Effort: days · medium impact">Copy as ticket</button>
          data-fixq-idle="Nothing ticked — 2 stages of the send still leak."
          data-fixq-all="Every leaking stage is sealed."
          data-fixq-some="{n} of {total} leaking stages sealed."
-         data-fixq-closed="Closes {n} of 2 broken findings"
+         data-fixq-closed="Closes {n} of 2 failing findings"
          data-fixq-closed-idle="Tick a fix to see what stops leaking">
   <h2>What to fix, most severe first</h2>
 
@@ -9761,14 +9761,14 @@ Effort: minutes · medium impact">Copy as ticket</button>
 
 
 <section id="whats-working-and-whats-broken-5" class="bs-section">
-<h2>What’s working and what’s broken</h2>
+<h2>What’s working and what’s failing</h2>
 <div class="bs-split" style="margin-top:20px;gap:28px 34px">
 
   
   <div style="flex:1 1 430px;min-width:0">
     <div class="flex items-baseline justify-between gap-2">
       <span class="bs-eyebrow" style="letter-spacing:.18em">Where each finding landed in the email</span>
-      <span class="bs-note">1 working · 2 broken</span>
+      <span class="bs-note">1 working · 2 failing</span>
     </div>
     
       <p class="bs-note" style="margin:6px 0 0">s0-b0 — the only variant in this run</p>
@@ -10088,7 +10088,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s5-B1" data-record="s5-B1">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B1 · Click → destination · high</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -10188,7 +10188,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
       <div class="bs-record bs-record--neg bs-em-rec"
            id="bs-record-s5-B2" data-record="s5-B2">
         <div class="flex items-center flex-wrap gap-2">
-          <span class="bs-tag bs-tag--neg">Broken</span>
+          <span class="bs-tag bs-tag--neg">Failing</span>
           <span class="bs-eyebrow">B2 · Body → click · low</span>
           <span style="margin-left:auto" class="flex items-center gap-2">
             <span class="bs-eyebrow">reacted</span>
@@ -10220,7 +10220,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
             
               <p class="bs-strap" style="margin-top:7px;font-size:13.5px">Synthesised so the recommendation below can be rendered.</p>
             
-              <p class="bs-strap" style="margin-top:6px;font-size:13.5px">The synthesis layer did not surface a matching broken finding for this fix.</p>
+              <p class="bs-strap" style="margin-top:6px;font-size:13.5px">The synthesis layer did not surface a matching failing finding for this fix.</p>
             
 
             
@@ -10579,7 +10579,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E1 · B1</span>
         <h3 style="margin:0">Body breaks the guardrails promise</h3>
       </div>
-      <p class="bs-note">Broken · Body → click · body layer · high severity · tier 1</p>
+      <p class="bs-note">Failing · Body → click · body layer · high severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -10671,7 +10671,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E1 · B2</span>
         <h3 style="margin:0">Unsub signals from thin first touch</h3>
       </div>
-      <p class="bs-note">Broken · Body → unsubscribe signal · body layer · medium severity · tier 1</p>
+      <p class="bs-note">Failing · Body → unsubscribe signal · body layer · medium severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -10947,7 +10947,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E2 · B1</span>
         <h3 style="margin:0">Meeting ask not earned</h3>
       </div>
-      <p class="bs-note">Broken · Body → click · body layer · high severity · tier 1</p>
+      <p class="bs-note">Failing · Body → click · body layer · high severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11039,7 +11039,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E2 · B2</span>
         <h3 style="margin:0">Contact page lacks Globex proof</h3>
       </div>
-      <p class="bs-note">Broken · Click → destination · landing page layer · critical severity · tier 3</p>
+      <p class="bs-note">Failing · Click → destination · landing page layer · critical severity · tier 3</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11131,7 +11131,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E2 · B3</span>
         <h3 style="margin:0">Recommendation anchor: Rewrite the Subject Line to add one concrete proof noun after “Agentic RCA,” suc…</h3>
       </div>
-      <p class="bs-note">Broken · Subject → open · subject layer · low severity · tier 3</p>
+      <p class="bs-note">Failing · Subject → open · subject layer · low severity · tier 3</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11177,7 +11177,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
           <p style="margin:8px 0 0;font-family:var(--bs-font-display);font-weight:600;font-size:20px;line-height:1.2;color:var(--bs-accent-2-700)">
             across 240 runs
           </p>
-          <p class="bs-note" style="margin-top:8px">Synthesised so the recommendation below can be rendered. The synthesis layer did not surface a matching broken finding for this fix.</p>
+          <p class="bs-note" style="margin-top:8px">Synthesised so the recommendation below can be rendered. The synthesis layer did not surface a matching failing finding for this fix.</p>
           <div class="flex flex-wrap gap-1" style="margin-top:10px">
             
               <span class="bs-tag bs-tag--quiet"
@@ -11313,7 +11313,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E3 · B1</span>
         <h3 style="margin:0">No proof before the meeting ask</h3>
       </div>
-      <p class="bs-note">Broken · Body → click · body layer · critical severity · tier 1</p>
+      <p class="bs-note">Failing · Body → click · body layer · critical severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11405,7 +11405,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E3 · B2</span>
         <h3 style="margin:0">Contact page feels like brochureware</h3>
       </div>
-      <p class="bs-note">Broken · Click → destination · landing page layer · high severity · tier 3</p>
+      <p class="bs-note">Failing · Click → destination · landing page layer · high severity · tier 3</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11497,7 +11497,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E3 · B3</span>
         <h3 style="margin:0">Value-add email repeated earlier angle</h3>
       </div>
-      <p class="bs-note">Broken · Body → click · body layer · medium severity · tier 1</p>
+      <p class="bs-note">Failing · Body → click · body layer · medium severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11589,7 +11589,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E3 · B4</span>
         <h3 style="margin:0">Unsubscribe signal from high-friction ask</h3>
       </div>
-      <p class="bs-note">Broken · Body → unsubscribe signal · body layer · medium severity · tier 1</p>
+      <p class="bs-note">Failing · Body → unsubscribe signal · body layer · medium severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11773,7 +11773,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E4 · B1</span>
         <h3 style="margin:0">Value-add email had no new proof</h3>
       </div>
-      <p class="bs-note">Broken · Body → click · body layer · high severity · tier 1</p>
+      <p class="bs-note">Failing · Body → click · body layer · high severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11865,7 +11865,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E4 · B2</span>
         <h3 style="margin:0">Contact page asks too much too soon</h3>
       </div>
-      <p class="bs-note">Broken · Click → destination · landing page layer · high severity · tier 3</p>
+      <p class="bs-note">Failing · Click → destination · landing page layer · high severity · tier 3</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -11957,7 +11957,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E4 · B3</span>
         <h3 style="margin:0">Recommendation anchor: Rewrite the subject to add a new technical hook beyond “agentic ops,” such as “O…</h3>
       </div>
-      <p class="bs-note">Broken · Subject → open · subject layer · low severity · tier 3</p>
+      <p class="bs-note">Failing · Subject → open · subject layer · low severity · tier 3</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -12003,7 +12003,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
           <p style="margin:8px 0 0;font-family:var(--bs-font-display);font-weight:600;font-size:20px;line-height:1.2;color:var(--bs-accent-2-700)">
             across 240 runs
           </p>
-          <p class="bs-note" style="margin-top:8px">Synthesised so the recommendation below can be rendered. The synthesis layer did not surface a matching broken finding for this fix.</p>
+          <p class="bs-note" style="margin-top:8px">Synthesised so the recommendation below can be rendered. The synthesis layer did not surface a matching failing finding for this fix.</p>
           <div class="flex flex-wrap gap-1" style="margin-top:10px">
             
               <span class="bs-tag bs-tag--quiet"
@@ -12139,7 +12139,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E5 · B1</span>
         <h3 style="margin:0">No demo path on GitHub repo</h3>
       </div>
-      <p class="bs-note">Broken · Click → destination · landing page layer · high severity · tier 1</p>
+      <p class="bs-note">Failing · Click → destination · landing page layer · high severity · tier 1</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -12231,7 +12231,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
         <span class="bs-tag bs-tag--neg">E5 · B2</span>
         <h3 style="margin:0">Recommendation anchor: Rewrite the break_up email to add one new line of proof next to &#34;runs on your ow…</h3>
       </div>
-      <p class="bs-note">Broken · Body → click · body layer · low severity · tier 3</p>
+      <p class="bs-note">Failing · Body → click · body layer · low severity · tier 3</p>
 
       
       <div class="bs-chain" style="margin-top:20px">
@@ -12277,7 +12277,7 @@ Effort: minutes · medium impact">Copy as ticket</button>
           <p style="margin:8px 0 0;font-family:var(--bs-font-display);font-weight:600;font-size:20px;line-height:1.2;color:var(--bs-accent-2-700)">
             across 240 runs
           </p>
-          <p class="bs-note" style="margin-top:8px">Synthesised so the recommendation below can be rendered. The synthesis layer did not surface a matching broken finding for this fix.</p>
+          <p class="bs-note" style="margin-top:8px">Synthesised so the recommendation below can be rendered. The synthesis layer did not surface a matching failing finding for this fix.</p>
           <div class="flex flex-wrap gap-1" style="margin-top:10px">
             
               <span class="bs-tag bs-tag--neg"

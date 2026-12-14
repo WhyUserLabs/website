@@ -48,7 +48,7 @@
     <meta name="twitter:image:alt" content="WhyUser: answer every question your buyers ask AI.">
 
     <meta property="article:published_time" content="2026-11-06T00:00:00+00:00">
-    <meta property="article:modified_time" content="2026-12-13T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-14T00:00:00+00:00">
     <!-- AI crawler access is declared in /robots.txt. GPTBot, ClaudeBot, PerplexityBot and Google-Extended are robots.txt user-agent tokens, not meta names. -->
 
     <link rel="icon" href="favicon.ico?v=3" sizes="any">
@@ -81,7 +81,7 @@
         "@id": "https://whyuser.com/#organization"
       },
       "datePublished": "2026-11-06",
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "inLanguage": "en",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -132,7 +132,7 @@
           "name": "How do I find the buyer questions my site doesn’t answer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Collect questions from sales calls, the CRM, Search Console and reviews. Group them by role. Check each one on your live pages and mark it answered, partly answered or not answered, with the sentence that answers it. Then ask ChatGPT, Google AI and Perplexity the questions that name you, and grade each answer against your facts. WhyUser sends your top 10 free."
+            "text": "Collect questions from sales calls, the CRM, Search Console and reviews. Group them by role. Check each one on your live pages and mark it answered, partly answered or not answered, with the sentence that answers it. Then ask ChatGPT, Gemini, Google AI Mode and Perplexity the questions that name you, and grade each answer against your facts. WhyUser sends your top 10 free."
           }
         },
         {
@@ -180,7 +180,7 @@
           "name": "How should we measure success?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Four numbers: coverage (the buyer questions your pages answer, out of all they ask), gaps closed, AI accuracy on questions that name you (right, partly or wrong against your facts, on ChatGPT, Google AI and Perplexity), and Google impressions on new pages."
+            "text": "Four numbers: coverage (the buyer questions your pages answer, out of all they ask), gaps closed, AI accuracy on questions that name you (right, partly or wrong against your facts, on ChatGPT, Gemini, Google AI Mode and Perplexity), and Google impressions on new pages."
           }
         },
         {
@@ -216,7 +216,7 @@
           }
         }
       ],
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-14",
       "inLanguage": "en"
     },
     {
@@ -242,7 +242,7 @@
       "name": "WhyUser",
       "url": "https://whyuser.com/",
       "logo": "https://whyuser.com/images/whyuser-logo.png",
-      "description": "WhyUser finds the buyer questions a company's site doesn't answer but a rival's does, with the rival's own sentence. It drafts answers from the company's facts, tests them on a simulated buying committee, publishes them once the company approves, and checks daily whether AI gets the facts right.",
+      "description": "WhyUser finds the buyer questions a company's site doesn't answer but a competitor's does, with the competitor's own sentence. It drafts answers from the company's facts, tests them on a simulated buying committee, publishes them once the company approves, and checks daily whether AI gets the facts right.",
       "sameAs": [
         "https://www.linkedin.com/company/whyuser",
         "https://github.com/whyuser"
@@ -252,7 +252,7 @@
       "@type": "HowTo",
       "@id": "https://whyuser.com/question-coverage.html#how",
       "name": "How to answer every question your buyers ask AI",
-      "description": "Every month WhyUser finds the buyer questions your pages miss, drafts and tests answers from your facts, publishes them once you approve, and checks AI accuracy daily. You pick the questions and approve the answers.",
+      "description": "WhyUser finds the buyer questions your pages miss, drafts and tests answers from your facts, publishes them once you approve, and checks every tracked question set every day. You pick the questions and approve the answers.",
       "step": [
         {
           "@type": "HowToStep",
@@ -270,7 +270,7 @@
           "@type": "HowToStep",
           "position": 3,
           "name": "Track",
-          "text": "Publish the approved answers, then check ChatGPT, Google AI and Perplexity daily on the questions that name you. Count coverage by week 2, AI accuracy by week 4 and Google impressions on new pages by week 8."
+          "text": "Publish the approved answers, then check ChatGPT, Gemini, Google AI Mode and Perplexity daily on the questions that name you. Count coverage by week 2, AI accuracy by week 4 and Google impressions on new pages by week 8."
         }
       ]
     }
@@ -3918,11 +3918,18 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                                     <span class="nav-dd-desc">What buyers ask, and who AI cites.</span>
                                 </span>
                             </a>
-                            <a href="question-coverage.html#turns" class="nav-dd-item" role="menuitem">
-                                <span class="nav-dd-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+                            <a href="content-agent.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
                                 <span>
-                                    <span class="nav-dd-name">Multi-Turn AI Tracking</span>
-                                    <span class="nav-dd-desc">3&ndash;5 turn AI chats where rivals take over.</span>
+                                    <span class="nav-dd-name">Content Agent</span>
+                                    <span class="nav-dd-desc">Pages AI can quote, published to your CMS.</span>
+                                </span>
+                            </a>
+                            <a href="ai-tracking-agent.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-wave-square" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="nav-dd-name">AI Tracking Agent</span>
+                                    <span class="nav-dd-desc">ChatGPT, Gemini, AI Mode and Perplexity, daily.</span>
                                 </span>
                             </a>
                             <a href="buyer-personas.html" class="nav-dd-item" role="menuitem">
@@ -3942,13 +3949,6 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                         </div>
                         <div class="nav-dd-col nav-dd-col-div">
                             <span class="nav-dd-label">Optimize &amp; test</span>
-                            <a href="workflows.html" class="nav-dd-item" role="menuitem">
-                                <span class="nav-dd-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
-                                <span>
-                                    <span class="nav-dd-name">Workflows &amp; Update Once</span>
-                                    <span class="nav-dd-desc">Draft answers from your facts.</span>
-                                </span>
-                            </a>
                             <a href="committee-simulation.html" class="nav-dd-item" role="menuitem">
                                 <span class="nav-dd-ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
                                 <span>
@@ -4176,13 +4176,13 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
             <div class="nav-m-group">
                 <span class="nav-m-label">Core platform</span>
                 <a href="question-coverage.html" class="nav-m-link">Buyer Questions</a>
-                <a href="question-coverage.html#turns" class="nav-m-link">Multi-Turn AI Tracking</a>
+                <a href="content-agent.html" class="nav-m-link">Content Agent</a>
+                <a href="ai-tracking-agent.html" class="nav-m-link">AI Tracking Agent</a>
                 <a href="buyer-personas.html" class="nav-m-link">Buyer Personas &amp; Committees</a>
                 <a href="audience-discovery.html" class="nav-m-link">Audience Discovery</a>
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Optimize &amp; test</span>
-                <a href="workflows.html" class="nav-m-link">Workflows &amp; Update Once</a>
                 <a href="committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
                 <a href="ad-campaign-simulation.html" class="nav-m-link">Ad Funnels</a>
                 <a href="email-campaign-simulation.html" class="nav-m-link">Email Sequences</a>
@@ -4280,7 +4280,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <span class="trust-aux">+ NDA design partners</span>
                 </div>
             </div>
-            <p class="tb-more"><span>Works with your AEO tool: <b>Profound</b> &middot; <b>HubSpot AEO</b> &middot; <b>Semrush</b></span><a href="benchmarks/ai-infra-2026q4/"><b>425 of 572</b> missing answers on 80 AI and dev tool sites were already on a rival&rsquo;s page. <em>WhyUser benchmark, Q4 2026</em> &rarr;</a></p>
+            <p class="tb-more"><span>Works with your AEO tool: <b>Profound</b> &middot; <b>HubSpot AEO</b> &middot; <b>Semrush</b></span><a href="benchmarks/ai-infra-2026q4/"><b>425 of 572</b> missing answers on 80 AI and dev tool sites were already on a competitor&rsquo;s page. <em>WhyUser benchmark, Q4 2026</em> &rarr;</a></p>
         </div>
     </section>
 
@@ -4441,13 +4441,13 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <span class="jb-k"><i class="fa-solid fa-pen" aria-hidden="true"></i>Get Implemented</span>
                     <p class="jb-q">Answers drafted from your facts and published once you approve.</p>
                     <ul><li>Drafted in your voice, on the right page</li><li>Update once, and every page that links to it gets it</li><li>Tested on your buying committee before it goes live</li></ul>
-                    <a class="jb-go" href="workflows.html">How drafting works &rarr;</a>
+                    <a class="jb-go" href="content-agent.html">Meet the Content Agent &rarr;</a>
                 </div>
                 <div class="jb-card qc-pl">
                     <span class="jb-k"><i class="fa-solid fa-bullseye" aria-hidden="true"></i>Get Accuracy</span>
                     <p class="jb-q">AI gets your facts right on the questions that name you.</p>
-                    <ul><li>ChatGPT, Google AI and Perplexity, checked daily</li><li>Each answer graded right, partly or wrong against your facts</li><li>Follow-ups traced turn after turn</li></ul>
-                    <a class="jb-go" href="#turns">See the follow-ups &rarr;</a>
+                    <ul><li>Every question set you track, checked daily on ChatGPT, Gemini, Google AI Mode and Perplexity</li><li>Each answer graded right, partly or wrong against your facts</li><li>Follow-ups traced turn after turn</li></ul>
+                    <a class="jb-go" href="ai-tracking-agent.html">Meet the AI Tracking Agent &rarr;</a>
                 </div>
             </div>
         </div>
@@ -4506,7 +4506,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
     <section id="how" class="section-rule">
         <div class="wrap">
             <div class="section-head" style="max-width: 52rem">
-                <span class="section-eyebrow">How it runs &middot; Every month</span>
+                <span class="section-eyebrow">How it runs</span>
                 <h2 class="h2 v3-fit" style="--fit:11.4">WhyUser does the work.<br><span class="v3-accent">You pick and approve.</span></h2>
             </div>
             <div class="hw-key" aria-hidden="true">
@@ -4523,7 +4523,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <ol class="hww">
                     <li class="hww-pt up" style="--x:12%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-solid fa-magnifying-glass"></i></span>
-                        <div class="hww-txt"><h3><span class="hw-n">1</span>Find</h3><p>Questions only rivals answer.</p><a class="hw-go" href="#pillars">How Find works &rarr;</a></div>
+                        <div class="hww-txt"><h3><span class="hw-n">1</span>Find</h3><p>Questions only competitors answer.</p><a class="hw-go" href="#evidence">How Find works &rarr;</a></div>
                     </li>
                     <li class="hww-pt down" style="--x:31%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-regular fa-square-check"></i></span>
@@ -4531,7 +4531,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     </li>
                     <li class="hww-pt up" style="--x:50%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-solid fa-pen"></i></span>
-                        <div class="hww-txt"><h3><span class="hw-n">2</span>Execute</h3><p>Answers from your facts, tested.</p><a class="hw-go" href="workflows.html">How Execute works &rarr;</a></div>
+                        <div class="hww-txt"><h3><span class="hw-n">2</span>Execute</h3><p>Answers from your facts, tested.</p><a class="hw-go" href="content-agent.html">How Execute works &rarr;</a></div>
                     </li>
                     <li class="hww-pt down" style="--x:69%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-solid fa-user-check"></i></span>
@@ -4539,12 +4539,12 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     </li>
                     <li class="hww-pt up" style="--x:88%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-solid fa-wave-square"></i></span>
-                        <div class="hww-txt"><h3><span class="hw-n">3</span>Track</h3><p>We publish. AI checked daily.</p><a class="hw-go" href="#turns">How Track works &rarr;</a></div>
+                        <div class="hww-txt"><h3><span class="hw-n">3</span>Track</h3><p>We publish. AI checked daily.</p><a class="hw-go" href="ai-tracking-agent.html">How Track works &rarr;</a></div>
                     </li>
                     </ol>
                 </div>
             </div>
-            <p class="sr-only">How WhyUser runs every month. 1, Find: WhyUser finds the buyer questions only rivals answer. Then you pick the questions. 2, Execute: WhyUser drafts answers from your facts and tests them on a simulated buying committee. Then you approve the answers. 3, Track: WhyUser publishes the answers and checks AI answers daily.</p>
+            <p class="sr-only">How WhyUser runs. 1, Find: WhyUser finds the buyer questions only competitors answer. Then you pick the questions. 2, Execute: WhyUser drafts answers from your facts and tests them on a simulated buying committee. Then you approve the answers. 3, Track: WhyUser publishes the answers and checks AI answers daily.</p>
         </div>
     </section>
 
@@ -4572,7 +4572,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 <h2 class="h2">Check our work.</h2>
             </div>
             <div class="t1-proof">
-                <div><b>425 of 572</b><span>missing answers on 80 AI and dev tool sites were already on a rival&rsquo;s page.</span></div>
+                <div><b>425 of 572</b><span>missing answers on 80 AI and dev tool sites were already on a competitor&rsquo;s page.</span></div>
                 <div><b>84%</b><span>of graded findings held up, from 473 sealed.</span></div>
                 <div><b>87.5%</b><span>of predicted proof needs confirmed on 42 real sales calls.</span></div>
             </div>
@@ -4659,7 +4659,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">How do I find the buyer questions my site doesn&rsquo;t answer?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">Collect questions from sales calls, the CRM, Search Console and reviews. Group them by role. Check each one on your live pages and mark it answered, partly answered or not answered, with the sentence that answers it. Then ask ChatGPT, Google AI and Perplexity the questions that name you, and grade each answer against your facts. <a href="#access">WhyUser sends your top 10 free.</a></p>
+                    <p class="wu-faq-a">Collect questions from sales calls, the CRM, Search Console and reviews. Group them by role. Check each one on your live pages and mark it answered, partly answered or not answered, with the sentence that answers it. Then ask ChatGPT, Gemini, Google AI Mode and Perplexity the questions that name you, and grade each answer against your facts. <a href="#access">WhyUser sends your top 10 free.</a></p>
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">Where should the answers live?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
@@ -4683,7 +4683,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">How should we measure success?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">Four numbers: coverage (the buyer questions your pages answer, out of all they ask), gaps closed, AI accuracy on questions that name you (right, partly or wrong against your facts, on ChatGPT, Google AI and Perplexity), and Google impressions on new pages.</p>
+                    <p class="wu-faq-a">Four numbers: coverage (the buyer questions your pages answer, out of all they ask), gaps closed, AI accuracy on questions that name you (right, partly or wrong against your facts, on ChatGPT, Gemini, Google AI Mode and Perplexity), and Google impressions on new pages.</p>
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">What should we do when another vendor&rsquo;s page answers a question we don&rsquo;t?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
@@ -4759,13 +4759,13 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                         if (!/^[^@\s]+@[^@\s]+\.[a-z]{2,}$/i.test(email)) return err('Enter an email address, like you@yourcompany.com.', 'aEmail');
                         if (!site) return err('Enter your website.', 'aSite');
                         hint.textContent = ''; hint.className = 'wu-form-hint';
-                        var notes = 'Gap list request\nWebsite: ' + site + (rivals ? '\nRivals: ' + rivals : '');
+                        var notes = 'Gap list request\nWebsite: ' + site + (rivals ? '\nCompetitors: ' + rivals : '');
                         track('gap_list_form_submit');
                         if (!LIVE) { form.hidden = true; var d = document.getElementById('accessDone'); d.hidden = false; d.focus(); return; }
 
                         function failed() {
                             // Never a dead end: the visitor can still email the request.
-                            var body = 'Gap list request\nName: ' + first + ' ' + last + '\nWork email: ' + email + '\nWebsite: ' + site + (rivals ? '\nRivals: ' + rivals : '');
+                            var body = 'Gap list request\nName: ' + first + ' ' + last + '\nWork email: ' + email + '\nWebsite: ' + site + (rivals ? '\nCompetitors: ' + rivals : '');
                             var a = document.createElement('a');
                             a.href = 'mailto:' + TO + '?subject=' + encodeURIComponent('Gap list request') + '&body=' + encodeURIComponent(body.replace(/\n/g, '\r\n'));
                             a.textContent = 'email it to ' + TO;
@@ -4783,7 +4783,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 })();
                 </script>
                 </div>
-                <p class="v3-kicker"><span style="color: var(--signal-red)">Fail</span> in the test. <span style="color: var(--signal-green-bright)">Win</span> in the market.</p>
+                <p class="v3-kicker">AEO tools track the score. <span style="color: var(--signal-green-bright)">WhyUser</span> says what to write.</p>
             </div>
         </div>
     </section>
@@ -4805,9 +4805,10 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
 
             <div><h4>Product</h4><ul>
                 <li><a href="question-coverage.html">Buyer Questions</a></li>
-                <li><a href="question-coverage.html#turns">Multi-Turn AI Tracking</a></li>
+                <li><a href="ai-tracking-agent.html">AI Tracking Agent</a></li>
                 <li><a href="buyer-personas.html">Buyer Personas &amp; Committees</a></li>
                 <li><a href="audience-discovery.html">Audience Discovery</a></li>
+                <li><a href="content-agent.html">Content Agent</a></li>
                 <li><a href="workflows.html">Workflows &amp; Update Once</a></li>
                 <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
                 <li><a href="ad-campaign-simulation.html">Ad Funnels</a></li>

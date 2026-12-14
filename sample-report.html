@@ -25,7 +25,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta name="theme-color" content="#faf9f7" media="(prefers-color-scheme: light)">
 <meta name="author" content="WhyUser Inc.">
 <meta property="article:published_time" content="2026-11-06T00:00:00+00:00">
-<meta property="article:modified_time" content="2026-12-10T00:00:00+00:00">
+<meta property="article:modified_time" content="2026-12-14T00:00:00+00:00">
 
 <title>Sample Reports: Six Real WhyUser Runs, Anonymized | WhyUser</title>
 <meta name="description" content="Six full WhyUser reports from real runs, anonymized: buyer-question gaps, a page test, an ad, an email sequence, an audience study and trends.">
@@ -75,7 +75,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@id": "https://whyuser.com/#product"
       },
       "datePublished": "2026-08-12",
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-14",
       "inLanguage": "en",
       "mainEntity": {
         "@type": "ItemList",
@@ -196,7 +196,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           }
         }
       ],
-      "dateModified": "2026-12-10",
+      "dateModified": "2026-12-14",
       "inLanguage": "en"
     },
     {
@@ -222,7 +222,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "WhyUser",
       "url": "https://whyuser.com/",
       "logo": "https://whyuser.com/images/whyuser-logo.png",
-      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It drafts the answers and tests each one on buyers simulated from the company's calls and research.",
+      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to the CMS and checks AI accuracy daily.",
       "sameAs": [
         "https://www.linkedin.com/company/whyuser",
         "https://github.com/whyuser"
@@ -283,11 +283,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                     <span class="nav-dd-desc">What buyers ask, and who AI cites.</span>
                                 </span>
                             </a>
-                            <a href="question-coverage.html#turns" class="nav-dd-item" role="menuitem">
-                                <span class="nav-dd-ico"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+                            <a href="content-agent.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
                                 <span>
-                                    <span class="nav-dd-name">Multi-Turn AI Tracking</span>
-                                    <span class="nav-dd-desc">3&ndash;5 turn AI chats where rivals take over.</span>
+                                    <span class="nav-dd-name">Content Agent</span>
+                                    <span class="nav-dd-desc">Pages AI can quote, published to your CMS.</span>
+                                </span>
+                            </a>
+                            <a href="ai-tracking-agent.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-wave-square" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="nav-dd-name">AI Tracking Agent</span>
+                                    <span class="nav-dd-desc">ChatGPT, Gemini, AI Mode and Perplexity, daily.</span>
                                 </span>
                             </a>
                             <a href="buyer-personas.html" class="nav-dd-item" role="menuitem">
@@ -307,13 +314,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="nav-dd-col nav-dd-col-div">
                             <span class="nav-dd-label">Optimize &amp; test</span>
-                            <a href="workflows.html" class="nav-dd-item" role="menuitem">
-                                <span class="nav-dd-ico"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
-                                <span>
-                                    <span class="nav-dd-name">Workflows &amp; Update Once</span>
-                                    <span class="nav-dd-desc">Draft answers from your facts.</span>
-                                </span>
-                            </a>
                             <a href="committee-simulation.html" class="nav-dd-item" role="menuitem">
                                 <span class="nav-dd-ico"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
                                 <span>
@@ -541,13 +541,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <div class="nav-m-group">
                 <span class="nav-m-label">Core platform</span>
                 <a href="question-coverage.html" class="nav-m-link">Buyer Questions</a>
-                <a href="question-coverage.html#turns" class="nav-m-link">Multi-Turn AI Tracking</a>
+                <a href="content-agent.html" class="nav-m-link">Content Agent</a>
+                <a href="ai-tracking-agent.html" class="nav-m-link">AI Tracking Agent</a>
                 <a href="buyer-personas.html" class="nav-m-link">Buyer Personas &amp; Committees</a>
                 <a href="audience-discovery.html" class="nav-m-link">Audience Discovery</a>
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Optimize &amp; test</span>
-                <a href="workflows.html" class="nav-m-link">Workflows &amp; Update Once</a>
                 <a href="committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
                 <a href="ad-campaign-simulation.html" class="nav-m-link">Ad Funnels</a>
                 <a href="email-campaign-simulation.html" class="nav-m-link">Email Sequences</a>
@@ -675,7 +675,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li><span>02</span><b>Where it breaks</b><small>The handoff that snaps, or the funnel stage, email or seat that leaks.</small></li>
       <li><span>03</span><b>Every buyer&rsquo;s words</b><small>Open any role or record and read what that buyer found and missed.</small></li>
       <li><span>04</span><b>A ranked change list</b><small>What to change first, and which roles each change frees. Copy it as a ticket.</small></li>
-      <li><span>05</span><b>An audit trail</b><small>Same buyers, same seeds, same result. Re-run after a change and compare.</small></li>
+      <li><span>05</span><b>A run record</b><small>Same buyers, same seeds, same result. Re-run after a change and compare.</small></li>
     </ol>
   </div>
 </section>
@@ -708,7 +708,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section id="access" class="wu-close">
   <div class="wrap">
     <span class="wu-eyebrow">Your turn</span>
-    <h2><span class="fail">Fail</span> in the test.<br><span class="win">Win</span> in the market.</h2>
+    <h2>AEO tools track the score.<br><span class="win">WhyUser</span> says what to write.</h2>
     <p class="wu-close-line">Send us the next launch. You get the role that blocks it, the proof that is missing, and a ranked list of changes.</p>
     <div class="wu-close-ctas"><a class="btn btn-primary btn-lg" href="./#access">Get your top 10 gaps &rarr;</a><a class="btn btn-ghost btn-lg" href="pricing.html">See pricing</a></div>
   </div>
@@ -730,9 +730,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             <div><h4>Product</h4><ul>
                 <li><a href="question-coverage.html">Buyer Questions</a></li>
-                <li><a href="question-coverage.html#turns">Multi-Turn AI Tracking</a></li>
+                <li><a href="ai-tracking-agent.html">AI Tracking Agent</a></li>
                 <li><a href="buyer-personas.html">Buyer Personas &amp; Committees</a></li>
                 <li><a href="audience-discovery.html">Audience Discovery</a></li>
+                <li><a href="content-agent.html">Content Agent</a></li>
                 <li><a href="workflows.html">Workflows &amp; Update Once</a></li>
                 <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
                 <li><a href="ad-campaign-simulation.html">Ad Funnels</a></li>

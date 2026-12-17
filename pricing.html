@@ -71,7 +71,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "name": "WhyUser",
         "url": "https://whyuser.com/"
       },
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-16",
       "datePublished": "2026-08-12",
       "inLanguage": "en"
     },
@@ -79,7 +79,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type": "Product",
       "name": "WhyUser",
       "image": "https://whyuser.com/og-image.png",
-      "description": "Annual plans from $999 a month. Standard: Buyer Personas & Committees, Facts Index, buyer questions your site misses, content written from your facts and published to your CMS, Page & Content Optimizations, and daily AI visibility and accuracy tracking. Pro adds follow-up questions, Audience Discovery, Email Sequence Optimizations and Ad Funnel Optimizations.",
+      "description": "Annual plans from $999 a month. Standard: buyer questions and the gaps on your site, pages written from your facts and published to your CMS, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations, Fact Base and Company Memory. Pro adds follow-up questions, Audience Discovery, Email Simulations and Ad Simulations.",
       "brand": {
         "@type": "Brand",
         "name": "WhyUser"
@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "Standard",
           "price": "999",
           "priceCurrency": "USD",
-          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). For one product: Buyer Personas & Committees, Facts Index, the buyer questions your site misses, content written from your facts and published to your CMS, Page & Content Optimizations, daily AI visibility and accuracy tracking, unlimited seats, MCP and API.",
+          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). For one product: buyer questions and the gaps on your site, pages written from your facts and published to your CMS, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations that test pages with simulated buyers, Fact Base, Company Memory, unlimited seats, MCP and API.",
           "url": "https://whyuser.com/pricing.html",
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
@@ -113,7 +113,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "Pro",
           "price": "1999",
           "priceCurrency": "USD",
-          "description": "$1,999 per month on an annual contract with 400 credits per month. For several products or segments: everything in Standard, plus follow-up questions turn by turn, Audience Discovery, Email Sequence Optimizations and Ad Funnel Optimizations.",
+          "description": "$1,999 per month on an annual contract with 400 credits per month. For several products or segments: everything in Standard, plus follow-up questions turn by turn, Audience Discovery, Email Simulations and Ad Simulations.",
           "url": "https://whyuser.com/pricing.html",
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
@@ -132,7 +132,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "@id": "https://whyuser.com/pricing.html#offer-pro"
         }
       ],
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-16",
       "datePublished": "2026-08-12",
       "inLanguage": "en"
     },
@@ -144,7 +144,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "What exactly is a credit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The unit every run is priced in. AI tracking is 1 credit per 200 AI answers. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A page written by the Content Agent is 5, a Page & Content Optimization is 5 per persona run, a market and competitor intelligence refresh is 20, and an ad creative or Audience Discovery run is 50."
+            "text": "The unit every run is priced in. AI tracking is 1 credit per 200 AI answers. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A page written by the Content Agent is 5, a Persona & Committee Simulation is 5 per persona run, a market and competitor intelligence refresh is 20, and an ad creative or Audience Discovery run is 50."
           }
         },
         {
@@ -220,7 +220,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           }
         }
       ],
-      "dateModified": "2026-12-14",
+      "dateModified": "2026-12-16",
       "datePublished": "2026-08-12",
       "inLanguage": "en"
     }
@@ -255,7 +255,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 .plan .plan-for { min-height: 0; margin: 0.35rem 0 0; }
 .plan .plan-for + .plan-list { margin-top: 1.1rem; }
 .plan-list { margin: 1.25rem 0 1.75rem; gap: 0.7rem; }
-.plan-list li { font-size: 0.95rem; }
+.plan-list li { font-size: 0.95rem; font-weight: 600; }
+.plan-list .plan-sub { display: block; font-weight: 400; margin-top: 0.1rem; font-size: 0.8125rem; line-height: 1.4; color: var(--dim); }
+.plans-note { margin: 1.1rem 0 0; text-align: center; font-size: 0.95rem; color: var(--ink-soft); }
 .page-head .addon { padding: 1rem 1.5rem; }
 .page-head .start-free { margin-top: 1.75rem; border-color: var(--brand); background: var(--dk-b-6d28d90f, rgba(109,40,217,.05)); }
 .rate-sub { font-weight: 400; color: var(--dim); font-size: 0.8125rem; }
@@ -718,14 +720,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="plan-credits">Billed annually</div>
   <p class="plan-for">For one product.</p>
   <ul class="plan-list">
-  <li>Buyer Personas &amp; Committees</li>
-  <li>Facts Index</li>
-  <li>Find the buyer questions your site misses</li>
-  <li>Write content from your facts</li>
-  <li>Publish content to your CMS</li>
-  <li>Page &amp; Content Optimizations</li>
-  <li>Track AI visibility &amp; accuracy daily</li>
-  <li>Unlimited seats, MCP and API</li>
+  <li>Find buyer questions &amp; gaps<span class="plan-sub">Buyer Questions</span></li>
+  <li>Write and publish pages<span class="plan-sub">Content Agent</span></li>
+  <li>Daily AI tracking<span class="plan-sub">AI Tracking Agent</span></li>
+  <li>Build buyer personas<span class="plan-sub">Buyer Personas &amp; Committees</span></li>
+  <li>Test pages with personas<span class="plan-sub">Persona &amp; Committee Simulations</span></li>
+  <li>Auto-collect &amp; manage facts<span class="plan-sub">Fact Base: from your site, docs and team</span></li>
+  <li>Auto-build company memory<span class="plan-sub">Company, rivals, strategy, voice and brand</span></li>
+  <li>200 credits a month</li>
   </ul>
   <a href="./#access" class="btn btn-ghost btn-lg">Get your top 10 gaps</a>
   </div>
@@ -737,11 +739,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="plan-credits">Billed annually</div>
   <p class="plan-for">For several products or segments.</p>
   <ul class="plan-list">
-  <li>Everything in Standard, with 2&times; credits</li>
-  <li>Follow-up questions, turn by turn</li>
-  <li>Audience Discovery</li>
-  <li>Email Sequence Optimizations</li>
-  <li>Ad Funnel Optimizations</li>
+  <li>Everything in Standard</li>
+  <li>Find new audiences<span class="plan-sub">Audience Discovery</span></li>
+  <li>Track follow-up questions<span class="plan-sub">Follow-up Questions, turn by turn</span></li>
+  <li>Test email sequences<span class="plan-sub">Email Simulations</span></li>
+  <li>Test ad funnels prelaunch<span class="plan-sub">Ad Simulations</span></li>
+  <li>400 credits a month</li>
   </ul>
   <a href="./#access" class="btn btn-brand btn-lg">Get your top 10 gaps</a>
   </div>
@@ -754,12 +757,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <p class="plan-for">For several brands or teams.</p>
   <ul class="plan-list">
   <li>Everything in Pro</li>
-  <li>Multiple workspaces</li>
-  <li>Custom integrations</li>
+  <li>Run several workspaces</li>
+  <li>Get custom integrations</li>
+  <li>Set your own credits</li>
   </ul>
   <a href="contact.html" class="btn btn-ghost btn-lg">Book a call</a>
   </div>
   </div>
+
+  <p class="plans-note">Every paid plan: unlimited seats, MCP and API.</p>
 
   <!-- CREDIT PACK -->
   <div class="addon">
@@ -801,10 +807,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <tr><th>Question Set Refresh</th><td class="num">1 per refresh, up to 30 questions</td><td>All plans</td></tr>
   <tr><th>AI Tracking Agent<br><span class="rate-sub">ChatGPT, Gemini, Google AI Mode and Perplexity answers, daily or on demand. Failed answers are never charged</span></th><td class="num">1 per 200 AI answers</td><td>All plans</td></tr>
   <tr><th>Content Generation<br><span class="rate-sub">A page written from your facts by the Content Agent</span></th><td class="num">5 per page</td><td>All plans</td></tr>
-  <tr><th>Page &amp; Content Optimizations<br><span class="rate-sub">A buyer persona reads your page, then the weak spots are fixed</span></th><td class="num">5 per persona run</td><td>All plans</td></tr>
+  <tr><th>Persona &amp; Committee Simulations<br><span class="rate-sub">A simulated buyer reads your page, then the weak spots are fixed</span></th><td class="num">5 per persona run</td><td>All plans</td></tr>
   <tr><th>Audience Discovery<br><span class="rate-sub">The titles your content pulls, and why</span></th><td class="num">50 per run</td><td>Pro and Enterprise</td></tr>
-  <tr><th>Email Sequence Optimization</th><td class="num">20 for one email, 80 for a sequence of 2 or more</td><td>Pro and Enterprise</td></tr>
-  <tr><th>Ad Funnel Optimization</th><td class="num">50 per creative</td><td>Pro and Enterprise</td></tr>
+  <tr><th>Email Simulations</th><td class="num">20 for one email, 80 for a sequence of 2 or more</td><td>Pro and Enterprise</td></tr>
+  <tr><th>Ad Simulations</th><td class="num">50 per creative</td><td>Pro and Enterprise</td></tr>
   </tbody>
   </table>
   </div>
@@ -825,7 +831,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <details class="faq-item">
   <summary><span class="faq-num">01</span><span class="faq-q">What exactly is a credit?</span><span class="faq-toggle"><i class="fa-solid fa-plus"></i></span></summary>
-  <div class="faq-a"><p>The unit every run is priced in. AI tracking is 1 credit per 200 AI answers. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A page written by the Content Agent is 5, a Page &amp; Content Optimization is 5 per persona run, a market and competitor intelligence refresh is 20, and an ad creative or Audience Discovery run is 50.</p></div>
+  <div class="faq-a"><p>The unit every run is priced in. AI tracking is 1 credit per 200 AI answers. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A page written by the Content Agent is 5, a Persona &amp; Committee Simulation is 5 per persona run, a market and competitor intelligence refresh is 20, and an ad creative or Audience Discovery run is 50.</p></div>
   </details>
 
   <details class="faq-item">

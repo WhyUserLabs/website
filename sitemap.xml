@@ -6,6 +6,10 @@
        *-whyuser-sample.html report exports (all noindex), and the redirect stubs (manifesto.html,
        whyuser-vs-ai-opinions.html, glossary/*, compare/*), which send
        readers and Google to the canonical page.
+       lastmod 2026-12-19: new fact-base.html (Fact Base) placed 2nd under Core
+       platform in nav; Audience Discovery moved to 1st under Optimize &amp; test;
+       duplicate Research removed from Resources dropdown; all 9 product pages
+       standardized to 1-column heroes.
        lastmod 2026-12-14: new content-agent.html (Content Agent) and
        ai-tracking-agent.html (AI Tracking Agent); the nav lists both under Core
        platform (Workflows and Multi-Turn AI Tracking leave the menu); the customer
@@ -68,14 +72,15 @@
        Benchmarks: each category page lists its og.png and finding cards
        as images. Spotted (praise) cards are left out until their post
        date. -->
-  <url><loc>https://whyuser.com/</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://whyuser.com/</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://whyuser.com/pricing.html</loc><lastmod>2026-12-16</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://whyuser.com/buyer-personas.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority>
     <image:image><image:loc>https://whyuser.com/images/persona-graph.svg</image:loc></image:image>
   </url>
-  <url><loc>https://whyuser.com/question-coverage.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://whyuser.com/content-agent.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://whyuser.com/ai-tracking-agent.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://whyuser.com/question-coverage.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://whyuser.com/fact-base.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://whyuser.com/content-agent.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://whyuser.com/ai-tracking-agent.html</loc><lastmod>2026-12-19</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://whyuser.com/workflows.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://whyuser.com/committee-simulation.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
   <url><loc>https://whyuser.com/ad-campaign-simulation.html</loc><lastmod>2026-12-14</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>

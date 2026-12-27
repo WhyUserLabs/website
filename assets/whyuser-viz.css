@@ -264,6 +264,7 @@
 
 /* compare.html: WhyUser-led job cards and full-coverage depth chart (2026-11-07) */
 @media(min-width:900px){.vz-jobs3{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.vz-jobs3.vz-jobs4{grid-template-columns:repeat(2,1fr)}}
 .vz-job p.ft{font-size:.8125rem;font-weight:600;color:var(--vz-ink);margin:0}
 .vz-job p.who{font-size:.75rem;font-weight:600;color:var(--vz-brand);margin:-.15rem 0 0;line-height:1.3}
 .vz-job p.ft a{color:var(--vz-brand);text-decoration:none}

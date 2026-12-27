@@ -73,8 +73,6 @@
       report_file: file,
       report_type:
         file.indexOf('committee') !== -1 ? 'committee_simulation' :
-        file.indexOf('ad-')       !== -1 ? 'ad_campaign'          :
-        file.indexOf('email')     !== -1 ? 'email_campaign'       :
         file.indexOf('audience')  !== -1 ? 'audience_discovery'   : 'other'
     });
   }

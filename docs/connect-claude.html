@@ -234,7 +234,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "@type": "Organization",
     "name": "WhyUser",
     "url": "https://whyuser.com/",
-    "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to the CMS and checks AI accuracy daily.",
+    "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to GitHub or hands over the HTML, and checks AI accuracy daily.",
     "sameAs": [
       "https://www.linkedin.com/company/whyuser",
       "https://github.com/whyuser"
@@ -315,7 +315,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "ImageObject",
         "url": "https://whyuser.com/images/whyuser-logo.png"
       },
-      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to the CMS and checks AI accuracy daily."
+      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to GitHub or hands over the HTML, and checks AI accuracy daily."
     },
     {
       "@type": "WebSite",
@@ -381,7 +381,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <span class="nav-dd-ico"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
                                 <span>
                                     <span class="nav-dd-name">Content Agent</span>
-                                    <span class="nav-dd-desc">Pages AI can quote, published to your CMS.</span>
+                                    <span class="nav-dd-desc">Pages AI can quote, published to GitHub.</span>
                                 </span>
                             </a>
                             <a href="../ai-tracking-agent.html" class="nav-dd-item" role="menuitem">
@@ -401,6 +401,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="nav-dd-col nav-dd-col-div">
                             <span class="nav-dd-label">Optimize &amp; test</span>
+                            <a href="../workflows.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="nav-dd-name">Workflows</span>
+                                    <span class="nav-dd-desc">Build your own on your buyer data.</span>
+                                </span>
+                            </a>
                             <a href="../audience-discovery.html" class="nav-dd-item" role="menuitem">
                                 <span class="nav-dd-ico"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></span>
                                 <span>
@@ -629,6 +636,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Optimize &amp; test</span>
+                <a href="../workflows.html" class="nav-m-link">Workflows</a>
                 <a href="../audience-discovery.html" class="nav-m-link">Audience Discovery</a>
                 <a href="../committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
             </div>
@@ -691,7 +699,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </nav>
     <span class="section-eyebrow">Setup guide</span>
     <h1 class="h1">Connect WhyUser to Claude.</h1>
-    <p class="standfirst">Set it up once in Claude Code, the Claude desktop app or claude.ai. <strong>Then ask Claude to work with WhyUser</strong>: run a simulation, read your fixes and buyers, or run a workflow such as Write Persona Messaging. <a href="../whyuser-in-claude.html">See the six jobs marketers run</a>.</p>
+    <p class="standfirst">Set it up once in Claude Code, the Claude desktop app or claude.ai. <strong>Then ask Claude to work with WhyUser</strong>: run a simulation, read your fixes and buyers, or run a <a href="../workflows.html">workflow</a> such as Close content gaps. <a href="../whyuser-in-claude.html">See the jobs marketers run</a>.</p>
     <p class="cc-checked">Claude Code steps last checked on 26 December 2026, the other apps on 11 October 2026. Claude's menus change often. If a menu name here no longer matches, <a href="../contact.html">tell us</a>.</p>
 
     <div class="cc-apps">
@@ -874,14 +882,15 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ol class="cc-steps">
           <li>Start a new chat (in Claude Code, a new session). In the desktop app and the browser, check that WhyUser is on under <strong>+ &rarr; Connectors</strong>.</li>
           <li>Ask: <q class="cc-q">Use WhyUser to give me an overview of my workspace.</q> Claude should list your simulations and committees, and say whether your key can start simulations.</li>
-          <li>Run Write Persona Messaging: <q class="cc-q">Write email messaging for the SRE who reads https://your-site.com/platform with WhyUser.</q> Name a persona and a page of your own. Claude drafts the messaging and saves the run. WhyUser checks it and returns a link to the run page, which members of your workspace can open.</li>
+          <li>Ask for some messaging: <q class="cc-q">Write email messaging for the SRE who reads https://your-site.com/platform with WhyUser.</q> Name a persona and a page of your own. Claude drafts the messaging and saves the run. WhyUser checks it and returns a link to the run page, which members of your workspace can open.</li>
+          <li>Run a workflow: <q class="cc-q">Run WhyUser&rsquo;s Research buyer questions workflow.</q> This one is free. Claude shows the steps first, then asks what to look for.</li>
         </ol>
         <p>Name WhyUser in the request, so Claude uses WhyUser rather than another connector. Claude asks your permission before tools that save a run or start a simulation; the reading tools can be allowed once for good.</p>
         <p>Other things to ask:</p>
         <ul class="cc-asks">
           <li><q class="cc-q">What should I fix on https://your-site.com/pricing?</q></li>
           <li><q class="cc-q">Run a buying committee simulation on https://your-site.com/pricing with WhyUser.</q> Claude shows the credit cost and starts only when you say yes.</li>
-          <li><q class="cc-q">Find common patterns across our last 10 runs with WhyUser.</q> This runs Find Common Patterns: what keeps working and breaking across pages and Audience Discovery runs.</li>
+          <li><q class="cc-q">Find common patterns across our last 10 runs with WhyUser.</q> It shows what keeps working and breaking across pages and Audience Discovery runs.</li>
           <li><q class="cc-q">Did my last page changes land?</q></li>
           <li><q class="cc-q">File the fixes for this page as tickets</q> (with your tracker's connector on)</li>
         </ul>
@@ -968,7 +977,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <li><a href="../buyer-personas.html">Buyer Personas &amp; Committees</a></li>
                 <li><a href="../audience-discovery.html">Audience Discovery</a></li>
                 <li><a href="../content-agent.html">Content Agent</a></li>
-                <li><a href="../workflows.html">Workflows &amp; Update Once</a></li>
+                <li><a href="../workflows.html">Workflows</a></li>
                 <li><a href="../committee-simulation.html">Page &amp; Content Tests</a></li>
                 <li><a href="../whyuser-in-claude.html">Use in Claude &amp; MCP</a></li>
                 <li><a href="../pricing.html">Pricing</a></li>

@@ -79,7 +79,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "@type": "Product",
       "name": "WhyUser",
       "image": "https://whyuser.com/og-image.png",
-      "description": "Annual plans from $999 a month. Standard: buyer questions and the gaps on your site, pages written from your facts and published to your CMS, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations, Fact Base and Company Memory. Pro adds follow-up questions and Audience Discovery.",
+      "description": "Annual plans from $999 a month. Standard: buyer questions and the gaps on your site, pages written from your facts and published to GitHub or ready as HTML, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations, Fact Base and Company Memory. Pro adds follow-up questions and Audience Discovery.",
       "brand": {
         "@type": "Brand",
         "name": "WhyUser"
@@ -90,7 +90,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "Standard",
           "price": "999",
           "priceCurrency": "USD",
-          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). For one product: buyer questions and the gaps on your site, pages written from your facts and published to your CMS, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations that test pages with simulated buyers, Fact Base, Company Memory, unlimited seats, MCP and API.",
+          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). For one product: buyer questions and the gaps on your site, pages written from your facts and published to GitHub or ready as HTML, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations that test pages with simulated buyers, Fact Base, Company Memory, unlimited seats, MCP and API.",
           "url": "https://whyuser.com/pricing.html",
           "availability": "https://schema.org/InStock",
           "priceSpecification": {
@@ -144,7 +144,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           "name": "What exactly is a credit?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The unit every run is priced in. AI tracking is 1 credit per 200 AI answers. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A page written by the Content Agent is 5, a Persona & Committee Simulation is 5 per persona run, a market and competitor intelligence refresh is 20, and an Audience Discovery run is 50."
+            "text": "The unit every run is priced in, about $5. One question set is 24 credits from start to finish: up to 30 questions, up to 4 pages and the first 4 AI checks. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A Persona & Committee Simulation is 5 per persona run, a market and competitor intelligence refresh is 20, and an Audience Discovery run is 50."
           }
         },
         {
@@ -303,7 +303,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "ImageObject",
         "url": "https://whyuser.com/images/whyuser-logo.png"
       },
-      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to the CMS and checks AI accuracy daily."
+      "description": "WhyUser finds the buyer questions a company's site doesn't answer, where AI guesses or quotes a competitor, with the competitor's quote. It writes the answers from the company's approved facts, tests them on simulated buyers, publishes them to GitHub or hands over the HTML, and checks AI accuracy daily."
     },
     {
       "@type": "WebSite",
@@ -374,7 +374,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <span class="nav-dd-ico"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
                                 <span>
                                     <span class="nav-dd-name">Content Agent</span>
-                                    <span class="nav-dd-desc">Pages AI can quote, published to your CMS.</span>
+                                    <span class="nav-dd-desc">Pages AI can quote, published to GitHub.</span>
                                 </span>
                             </a>
                             <a href="ai-tracking-agent.html" class="nav-dd-item" role="menuitem">
@@ -394,6 +394,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="nav-dd-col nav-dd-col-div">
                             <span class="nav-dd-label">Optimize &amp; test</span>
+                            <a href="workflows.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="nav-dd-name">Workflows</span>
+                                    <span class="nav-dd-desc">Build your own on your buyer data.</span>
+                                </span>
+                            </a>
                             <a href="audience-discovery.html" class="nav-dd-item" role="menuitem">
                                 <span class="nav-dd-ico"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></span>
                                 <span>
@@ -622,6 +629,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Optimize &amp; test</span>
+                <a href="workflows.html" class="nav-m-link">Workflows</a>
                 <a href="audience-discovery.html" class="nav-m-link">Audience Discovery</a>
                 <a href="committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
             </div>
@@ -776,6 +784,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="section-head">
   <span class="section-eyebrow">The unit</span>
   <h2 class="h2">What a credit buys.</h2>
+  <p class="body" style="margin-top:.75rem;max-width:46rem"><strong>One question set, start to finish: 24 credits, about $120.</strong> That covers up to 30 questions, up to 4 pages and the first 4 AI checks. Daily tracking after that is about 8 credits a month.</p>
   </div>
 
   <div class="table-wrap">
@@ -785,12 +794,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </thead>
   <tbody>
   <tr><th>Company Profile Refresh<br><span class="rate-sub">Re-reads your site, products, use cases and competitors</span></th><td class="num">2 per run</td><td>All plans</td></tr>
-  <tr><th>Market &amp; Competitor Intelligence Refresh<br><span class="rate-sub">Market research, competitor reviews and trends behind your buyers</span></th><td class="num">20 per run</td><td>All plans</td></tr>
+  <tr><th>Market &amp; Competitor Intelligence Refresh<br><span class="rate-sub">Market research, competitor reviews and trends behind your buyers. Runs every 2 weeks by default; you can change how often</span></th><td class="num">20 per run</td><td>All plans</td></tr>
   <tr><th>Buyer Questions Refresh<br><span class="rate-sub">Finds your buyers&rsquo; questions and checks them on your pages and competitors&rsquo; pages</span></th><td class="num">10 per run, plus 5 per tracked product or use case</td><td>All plans</td></tr>
-  <tr><th>Question Set Refresh</th><td class="num">1 per refresh, up to 30 questions</td><td>All plans</td></tr>
-  <tr><th>AI Tracking Agent<br><span class="rate-sub">ChatGPT, Gemini, Google AI Mode and Perplexity answers, daily or on demand. Failed answers are never charged</span></th><td class="num">1 per 200 AI answers</td><td>All plans</td></tr>
-  <tr><th>Content Generation<br><span class="rate-sub">A page written from your facts by the Content Agent</span></th><td class="num">5 per page</td><td>All plans</td></tr>
+  <tr><th>Question Set: Create<br><span class="rate-sub">Your questions, with a first check of what AI says</span></th><td class="num">1 per 30 questions</td><td>All plans</td></tr>
+  <tr><th>Question Set: Find Answers<br><span class="rate-sub">From your Fact Base and your site</span></th><td class="num">1 per run</td><td>All plans</td></tr>
+  <tr><th>Question Set: Baseline<br><span class="rate-sub">What AI says before you publish, to compare with later</span></th><td class="num">1 per 30 questions</td><td>All plans</td></tr>
+  <tr><th>Question Set: Content<br><span class="rate-sub">Up to 4 pages written from your facts by the Content Agent, HTML in your brand included</span></th><td class="num">20 per set</td><td>All plans</td></tr>
+  <tr><th>Rewrite<br><span class="rate-sub">One part of a page, or the whole page. Outlines and your own edits are free</span></th><td class="num">1 each</td><td>All plans</td></tr>
+  <tr><th>AI Tracking Agent<br><span class="rate-sub">One check asks a set&rsquo;s questions on ChatGPT, Gemini, Google AI Mode and Perplexity. A check that brings no answers is not charged</span></th><td class="num">1 per 4 checks of a set</td><td>All plans</td></tr>
   <tr><th>Persona &amp; Committee Simulations<br><span class="rate-sub">A simulated buyer reads your page, then the weak spots are fixed</span></th><td class="num">5 per persona run</td><td>All plans</td></tr>
+  <tr><th>Buyer Personas<br><span class="rate-sub">A new buyer, built from your calls and market</span></th><td class="num">1 per persona</td><td>All plans</td></tr>
+  <tr><th>Fact Base<br><span class="rate-sub">Reads the facts on your website, or finds facts that conflict</span></th><td class="num">3 per website read, 1 per conflict check</td><td>All plans</td></tr>
+  <tr><th>Reports &amp; Messaging<br><span class="rate-sub">A competitor, gaps, before-and-after or patterns report, or messaging for one buyer. Other reports are free</span></th><td class="num">1 each</td><td>All plans</td></tr>
   <tr><th>Audience Discovery<br><span class="rate-sub">The titles your content pulls, and why</span></th><td class="num">50 per run</td><td>Pro and Enterprise</td></tr>
   </tbody>
   </table>
@@ -812,7 +827,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <details class="faq-item">
   <summary><span class="faq-num">01</span><span class="faq-q">What exactly is a credit?</span><span class="faq-toggle"><i class="fa-solid fa-plus"></i></span></summary>
-  <div class="faq-a"><p>The unit every run is priced in. AI tracking is 1 credit per 200 AI answers. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A page written by the Content Agent is 5, a Persona &amp; Committee Simulation is 5 per persona run, a market and competitor intelligence refresh is 20, and an Audience Discovery run is 50.</p></div>
+  <div class="faq-a"><p>The unit every run is priced in, about $5. One question set is 24 credits from start to finish: up to 30 questions, up to 4 pages and the first 4 AI checks. A Buyer Questions refresh is 10, plus 5 per tracked product or use case. A Persona &amp; Committee Simulation is 5 per persona run, a market and competitor intelligence refresh is 20, and an Audience Discovery run is 50.</p></div>
   </details>
 
   <details class="faq-item">
@@ -903,7 +918,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <li><a href="buyer-personas.html">Buyer Personas &amp; Committees</a></li>
                 <li><a href="audience-discovery.html">Audience Discovery</a></li>
                 <li><a href="content-agent.html">Content Agent</a></li>
-                <li><a href="workflows.html">Workflows &amp; Update Once</a></li>
+                <li><a href="workflows.html">Workflows</a></li>
                 <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
                 <li><a href="whyuser-in-claude.html">Use in Claude &amp; MCP</a></li>
                 <li><a href="pricing.html">Pricing</a></li>

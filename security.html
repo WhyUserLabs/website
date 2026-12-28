@@ -176,7 +176,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                                 <span class="nav-dd-ico"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
                                 <span>
                                     <span class="nav-dd-name">Content Agent</span>
-                                    <span class="nav-dd-desc">Pages AI can quote, published to your CMS.</span>
+                                    <span class="nav-dd-desc">Pages AI can quote, published to GitHub.</span>
                                 </span>
                             </a>
                             <a href="ai-tracking-agent.html" class="nav-dd-item" role="menuitem">
@@ -196,6 +196,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                         </div>
                         <div class="nav-dd-col nav-dd-col-div">
                             <span class="nav-dd-label">Optimize &amp; test</span>
+                            <a href="workflows.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="nav-dd-name">Workflows</span>
+                                    <span class="nav-dd-desc">Build your own on your buyer data.</span>
+                                </span>
+                            </a>
                             <a href="audience-discovery.html" class="nav-dd-item" role="menuitem">
                                 <span class="nav-dd-ico"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></span>
                                 <span>
@@ -424,6 +431,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Optimize &amp; test</span>
+                <a href="workflows.html" class="nav-m-link">Workflows</a>
                 <a href="audience-discovery.html" class="nav-m-link">Audience Discovery</a>
                 <a href="committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
             </div>
@@ -496,7 +504,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>At WHYUSER, INC, we understand that we are processing highly sensitive Go-To-Market assets and proprietary sales intelligence. We will use commercially reasonable efforts to secure the Cloud Service from unauthorized access, alteration, or use and other unlawful tampering.</p>
       <p>This document outlines the technical and organizational security measures we employ to protect Customer data.</p>
       <h2>1. "Privacy-First" Ingestion Architecture</h2>
-      <p>WhyUser employs a 'Privacy-First' ingestion architecture. All unstructured data (e.g., Gong/Chorus transcripts) is programmatically redacted for Personally Identifiable Information (PII) at the ingestion layer (in volatile memory) before simulation processing occurs.</p>
+      <p>WhyUser employs a 'Privacy-First' ingestion architecture. All unstructured data (e.g., Gong transcripts) is programmatically redacted for Personally Identifiable Information (PII) at the ingestion layer (in volatile memory) before simulation processing occurs.</p>
       <ul>
       <li><strong>No Raw Storage on Disk:</strong> We do not store raw sales transcript audio or full text files on disk; these are processed in volatile memory and immediately purged following signal extraction.</li>
       <li><strong>Data Minimization ("Extraction-Only"):</strong> WhyUser employs an 'Extraction-Only' philosophy. Our ingestion engine surgically isolates only the specific business pain points, objections, and roles required for simulation calibration. All non-essential data, including names, contact details, and unrelated conversational filler, is programmatically discarded before the data enters our Context Graph.</li>
@@ -511,7 +519,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2>3. Encryption Standards</h2>
       <p>We mandate strict encryption protocols for all data traversing our systems or residing within our infrastructure:</p>
       <ul>
-      <li><strong>Data in Transit:</strong> All data transmitted between the Customer environment and the WhyUser platform is encrypted using industry-standard Transport Layer Security (TLS 1.2 or higher). We utilize secure API tunnels for all third-party integrations (e.g., Gong, Chorus). TLS is terminated at our Caddy edge reverse proxy; internal service-to-service traffic is confined to an internal Docker network.</li>
+      <li><strong>Data in Transit:</strong> All data transmitted between the Customer environment and the WhyUser platform is encrypted using industry-standard Transport Layer Security (TLS 1.2 or higher). We utilize secure API tunnels for all third-party integrations (e.g., Gong, HubSpot). TLS is terminated at our Caddy edge reverse proxy; internal service-to-service traffic is confined to an internal Docker network.</li>
       <li><strong>Data at Rest:</strong> Persistent data is encrypted at rest using AES-256 via AWS S3 Server-Side Encryption (SSE-S3). Compute instance block storage is encrypted.</li>
       <li><strong>Key Management:</strong> Encryption keys are managed by AWS under WhyUser's AWS account. API keys and service credentials are stored in encrypted secrets storage and rotated on personnel change and on scheduled intervals.</li>
       </ul>
@@ -601,7 +609,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <li><a href="buyer-personas.html">Buyer Personas &amp; Committees</a></li>
                 <li><a href="audience-discovery.html">Audience Discovery</a></li>
                 <li><a href="content-agent.html">Content Agent</a></li>
-                <li><a href="workflows.html">Workflows &amp; Update Once</a></li>
+                <li><a href="workflows.html">Workflows</a></li>
                 <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
                 <li><a href="whyuser-in-claude.html">Use in Claude &amp; MCP</a></li>
                 <li><a href="pricing.html">Pricing</a></li>

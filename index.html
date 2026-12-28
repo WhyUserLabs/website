@@ -138,11 +138,11 @@
         "Get Visibility: every buyer question by role, and who answers it: you, a competitor or no one, with the competitor's sentence",
         "Get Implemented: answers drafted from your facts, tested on a simulated buying committee, and published once you approve",
         "Get Accuracy: daily checks of ChatGPT, Gemini, Google AI Mode and Perplexity on questions that name you, graded against your facts",
-        "Two decisions a month: you pick the questions and approve the answers; WhyUser does the rest",
+        "A few short decisions per question set: you pick the questions, approve the answers and pages, and publish; WhyUser does the rest",
         "Multi-turn follow-ups: personas ask AI turn after turn, and WhyUser checks your site at each turn",
         "Update once: one change to a weak spot that shows up on many pages",
         "Works with your AEO tool: loads its prompts, and sends your buyer questions back as prompts (Profound, HubSpot AEO, Semrush)",
-        "Integrations: your site, Search Console, Gong, Chorus and HubSpot in; your CMS, Claude, Cursor or Codex, and a daily Slack digest out",
+        "Integrations: your site, Search Console, Gong, HubSpot and Sybill in; GitHub, Claude, Cursor or Codex, and a daily Slack digest out",
         "What you can show: coverage by week 2, AI accuracy on questions that name you by week 4, Google impressions on new pages by week 8"
       ],
       "offers": [
@@ -179,7 +179,7 @@
           },
           "availability": "https://schema.org/InStock",
           "url": "https://whyuser.com/pricing.html",
-          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). For one product: buyer questions and the gaps on your site, pages written from your facts and published to your CMS, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations that test pages with simulated buyers, Fact Base, Company Memory, unlimited seats, MCP and API."
+          "description": "$999 per month on an annual contract with 200 credits per month (about $5 per credit). For one product: buyer questions and the gaps on your site, pages written from your facts and published to GitHub or ready as HTML, daily AI tracking, Buyer Personas & Committees, Persona & Committee Simulations that test pages with simulated buyers, Fact Base, Company Memory, unlimited seats, MCP and API."
         },
         {
           "@type": "Offer",
@@ -291,7 +291,7 @@
       "@type": "HowTo",
       "@id": "https://whyuser.com/#howto",
       "name": "How WhyUser finds and closes the buyer questions your pages miss",
-      "description": "WhyUser finds the questions only competitors answer, drafts and tests answers from your facts, publishes them once you approve, and checks every tracked question set every day. You make two decisions: pick the questions and approve the answers.",
+      "description": "WhyUser finds the questions only competitors answer, drafts and tests answers from your facts, publishes them once you approve, and checks every tracked question set every day. You pick the questions, approve the answers and pages, and say when to publish.",
       "step": [
         {
           "@type": "HowToStep",
@@ -303,13 +303,13 @@
           "@type": "HowToStep",
           "position": 2,
           "name": "Execute",
-          "text": "WhyUser drafts each answer from your facts, in your voice, for the right page, and a simulated buying committee reads it and flags what it still doubts. You approve the answers; your owners sign off on price, client names and security."
+          "text": "WhyUser drafts each answer from your facts, in your voice, for the right page, and a simulated buying committee reads it and flags what it still doubts. You approve the answers and pages; your owners sign off on price, client names and security."
         },
         {
           "@type": "HowToStep",
           "position": 3,
           "name": "Track",
-          "text": "WhyUser publishes the approved answers, or hands them to your team, then checks AI answers daily. Coverage and gaps closed are counted when pages go live; AI accuracy is tracked by week 4 and Google impressions by week 8."
+          "text": "WhyUser publishes the approved pages to GitHub, or hands over the HTML, then checks AI answers daily. Coverage and gaps closed are counted when pages go live; AI accuracy is tracked by week 4 and Google impressions by week 8."
         }
       ]
     },
@@ -409,7 +409,7 @@
           "name": "How much of my team’s time does it take?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two decisions a month. You pick the questions, then you approve the answers. WhyUser does the finding, drafting, testing, publishing and tracking."
+            "text": "A few short decisions per question set. You pick the questions, approve the answers and pages, and say when to publish. WhyUser does the finding, drafting, testing and tracking."
           }
         },
         {
@@ -425,7 +425,7 @@
           "name": "Can WhyUser publish to our site?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Once you approve, WhyUser publishes each answer to the right page. If you prefer, your team publishes and WhyUser hands over the change. Security & DPA."
+            "text": "Yes, to GitHub. Once you approve a page, WhyUser publishes it. For any other CMS, WhyUser hands you the finished HTML to add yourself. Security & DPA."
           }
         },
         {
@@ -4059,6 +4059,11 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
 .jb-q{margin:0;font-size:1.25rem;font-weight:700;line-height:1.3;color:var(--ink)}
 .jb-a{margin:0;font-size:.9375rem;line-height:1.55;color:var(--mute)}
 .jb-who{margin-top:auto;padding-top:.5rem;font-size:.8125rem;color:var(--dim)}
+.jb-wf{display:flex;align-items:baseline;gap:.5rem;font-size:.9375rem;font-weight:600;line-height:1.4;color:var(--ink)}
+.jb-wf i{font-size:.8125rem;color:var(--brand)}
+.hw-wf{margin:1.5rem 0 0;text-align:center;font-size:1.0625rem}
+.hw-wf a{color:var(--brand);font-weight:600;text-decoration:none}
+.hw-wf a:hover{text-decoration:underline}
 .jb-go{font-size:.875rem;font-weight:600;color:var(--brand)}
 /* How it runs · W shape */
 .hww{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.75rem}
@@ -4149,7 +4154,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                                 <span class="nav-dd-ico"><i class="fa-solid fa-pen-nib" aria-hidden="true"></i></span>
                                 <span>
                                     <span class="nav-dd-name">Content Agent</span>
-                                    <span class="nav-dd-desc">Pages AI can quote, published to your CMS.</span>
+                                    <span class="nav-dd-desc">Pages AI can quote, published to GitHub.</span>
                                 </span>
                             </a>
                             <a href="ai-tracking-agent.html" class="nav-dd-item" role="menuitem">
@@ -4169,6 +4174,13 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                         </div>
                         <div class="nav-dd-col nav-dd-col-div">
                             <span class="nav-dd-label">Optimize &amp; test</span>
+                            <a href="workflows.html" class="nav-dd-item" role="menuitem">
+                                <span class="nav-dd-ico"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i></span>
+                                <span>
+                                    <span class="nav-dd-name">Workflows</span>
+                                    <span class="nav-dd-desc">Build your own on your buyer data.</span>
+                                </span>
+                            </a>
                             <a href="audience-discovery.html" class="nav-dd-item" role="menuitem">
                                 <span class="nav-dd-ico"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i></span>
                                 <span>
@@ -4397,6 +4409,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
             </div>
             <div class="nav-m-group">
                 <span class="nav-m-label">Optimize &amp; test</span>
+                <a href="workflows.html" class="nav-m-link">Workflows</a>
                 <a href="audience-discovery.html" class="nav-m-link">Audience Discovery</a>
                 <a href="committee-simulation.html" class="nav-m-link">Page &amp; Content Tests</a>
             </div>
@@ -4645,7 +4658,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
 
 
     <!-- HOW IT RUNS · v2 13 Dec 2026. W shape: WhyUser steps on the top points,
-         the buyer's two decisions on the bottom points. Stacks on mobile. -->
+         the buyer's decisions on the bottom points. Stacks on mobile. -->
     <section id="how" class="section-rule">
         <div class="wrap">
             <div class="section-head" style="max-width: 52rem">
@@ -4654,12 +4667,12 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
             </div>
             <div class="hw-key" aria-hidden="true">
                 <span class="hw-key-i wu"><i></i>WhyUser &middot; does the work</span>
-                <span class="hw-key-i you"><i></i>You &middot; two decisions a month</span>
+                <span class="hw-key-i you"><i></i>You &middot; pick, approve, publish</span>
             </div>
             <div class="hww-wrap">
                 <div class="hww-lanes" aria-hidden="true">
                     <div class="hww-lane wu"><b>WhyUser</b><span>Does the work</span></div>
-                    <div class="hww-lane you"><b>You</b><span>Two decisions a month</span></div>
+                    <div class="hww-lane you"><b>You</b><span>Pick, approve, publish</span></div>
                 </div>
                 <div class="hww-area">
                     <svg class="hww-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><polyline points="12,40 31,66 50,40 69,66 88,40" vector-effect="non-scaling-stroke"/></svg>
@@ -4678,16 +4691,17 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     </li>
                     <li class="hww-pt down" style="--x:69%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-solid fa-user-check"></i></span>
-                        <div class="hww-txt"><b>Approve</b> <span>the answers.</span></div>
+                        <div class="hww-txt"><b>Approve</b> <span>the answers and pages.</span></div>
                     </li>
                     <li class="hww-pt up" style="--x:88%">
                         <span class="hww-ic" aria-hidden="true"><i class="fa-solid fa-wave-square"></i></span>
-                        <div class="hww-txt"><h3><span class="hw-n">3</span>Track</h3><p>We publish. AI checked daily.</p><a class="hw-go" href="ai-tracking-agent.html">How Track works &rarr;</a></div>
+                        <div class="hww-txt"><h3><span class="hw-n">3</span>Track</h3><p>Pages go live. AI checked daily.</p><a class="hw-go" href="ai-tracking-agent.html">How Track works &rarr;</a></div>
                     </li>
                     </ol>
                 </div>
             </div>
-            <p class="sr-only">How WhyUser runs. 1, Find: WhyUser finds the buyer questions only competitors answer. Then you pick the questions. 2, Execute: WhyUser drafts answers from your facts and tests them on a simulated buying committee. Then you approve the answers. 3, Track: WhyUser publishes the answers and checks AI answers daily.</p>
+            <p class="sr-only">How WhyUser runs. 1, Find: WhyUser finds the buyer questions only competitors answer. Then you pick the questions. 2, Execute: WhyUser drafts answers from your facts and tests them on a simulated buying committee. Then you approve the answers and pages. 3, Track: the pages go live and WhyUser checks AI answers daily.</p>
+            <div class="hw-wf"><a href="workflows.html">Run it as a ready-made workflow, or build your own &rarr;</a></div>
         </div>
     </section>
 
@@ -4757,6 +4771,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <span class="jb-k"><i class="fa-solid fa-magnifying-glass-chart" aria-hidden="true"></i>Search &amp; AI visibility</span>
                     <p class="jb-q">When your CEO asks why ChatGPT gets your pricing wrong.</p>
                     <p class="jb-a">Find the questions AI gets wrong about you. Fix the pages. Show AI accuracy by week 4.</p>
+                    <span class="jb-wf"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i>Workflow: Correct our story in AI answers</span>
                     <span class="jb-who">CMO &middot; Head of Marketing &middot; AEO owner</span>
                     <span class="jb-go">See how &rarr;</span>
                 </a>
@@ -4764,6 +4779,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <span class="jb-k"><i class="fa-solid fa-window-restore" aria-hidden="true"></i>Website refresh</span>
                     <p class="jb-q">When your new site launches next month.</p>
                     <p class="jb-a">Check staging pages against every buyer question. Test them before launch, not after.</p>
+                    <span class="jb-wf"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i>Workflow: Validate page messaging</span>
                     <span class="jb-who">PMM &middot; Content and web lead</span>
                     <span class="jb-go">See how &rarr;</span>
                 </a>
@@ -4771,6 +4787,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <span class="jb-k"><i class="fa-solid fa-users-viewfinder" aria-hidden="true"></i>New segment</span>
                     <p class="jb-q">When you move into a new market.</p>
                     <p class="jb-a">Find the titles your pages pull and the questions they ask, before you spend on ads.</p>
+                    <span class="jb-wf"><i class="fa-solid fa-circle-nodes" aria-hidden="true"></i>Workflow: Find a page&rsquo;s best-fit audience</span>
                     <span class="jb-who">Growth &middot; Demand gen</span>
                     <span class="jb-go">See how &rarr;</span>
                 </a>
@@ -4804,7 +4821,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     <ul class="wu-tools-chips" aria-label="AI assistants that run WhyUser">
                         <li>Claude Code</li><li>Claude desktop</li><li>claude.ai</li><li>Cursor</li><li>Codex</li>
                     </ul>
-                    <a class="wu-inline-cta" href="workflows.html">See what you can do with the MCP <span class="wu-arr" aria-hidden="true">&rarr;</span></a>
+                    <a class="wu-inline-cta" href="workflows.html">Build your own workflows <span class="wu-arr" aria-hidden="true">&rarr;</span></a>
                 </div>
 
                 <div class="wu-flow" aria-hidden="true">
@@ -4814,7 +4831,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
 
                     <div class="wu-flow-col wu-flow-in">
                         <div class="wu-flow-i"><i class="fa-brands fa-google"></i><b>Your site &middot; Search Console</b><span>Live and staging pages. Searches, read-only</span></div>
-                        <div class="wu-flow-i"><i class="fa-solid fa-phone"></i><b>Gong &middot; Chorus &middot; HubSpot</b><span>Calls and deals, redacted on the way in</span></div>
+                        <div class="wu-flow-i"><i class="fa-solid fa-phone"></i><b>Gong &middot; HubSpot &middot; Sybill</b><span>Calls and deals, redacted on the way in</span></div>
                         <div class="wu-flow-i"><i class="fa-solid fa-chart-line"></i><b>Your AEO tool</b><span>Profound, HubSpot AEO, Semrush prompts in</span></div>
                     </div>
 
@@ -4831,12 +4848,12 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                     </div>
 
                     <div class="wu-flow-col wu-flow-out">
-                        <div class="wu-flow-i on"><i class="fa-solid fa-cloud-arrow-up"></i><b>Your CMS</b><span>Published after you approve</span></div>
+                        <div class="wu-flow-i on"><i class="fa-brands fa-github"></i><b>GitHub &middot; HTML</b><span>Published after you approve</span></div>
                         <div class="wu-flow-i"><i class="fa-solid fa-terminal"></i><b>Claude &middot; Cursor &middot; Codex</b><span>Changes made, each one checked</span><em>MCP</em></div>
                         <div class="wu-flow-i"><i class="fa-brands fa-slack"></i><b>Slack</b><span>Daily digest: what to change</span></div>
                     </div>
                 </div>
-                <p class="sr-only">Evidence comes into WhyUser from your live and staging pages and Google Search Console, read-only; from Gong, Chorus and HubSpot calls and deals, redacted on the way in; and from the prompts in your AEO tool, such as Profound, HubSpot AEO or Semrush. Work goes out to your CMS, published after you approve; through the WhyUser MCP server to Claude, Cursor or Codex, which make the changes and check each one; and as a daily Slack digest of what to change.</p>
+                <p class="sr-only">Evidence comes into WhyUser from your live and staging pages and Google Search Console, read-only; from Gong, HubSpot and Sybill calls and deals, redacted on the way in; and from the prompts in your AEO tool, such as Profound, HubSpot AEO or Semrush. Work goes out to GitHub after you approve, or as HTML for your CMS; through the WhyUser MCP server to Claude, Cursor or Codex, which make the changes and check each one; and as a daily Slack digest of what to change.</p>
             </div>
         </div>
     </section>
@@ -4935,7 +4952,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">How much of my team&rsquo;s time does it take?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">Two decisions a month. You pick the questions, then you approve the answers. WhyUser does the finding, drafting, testing, publishing and tracking.</p>
+                    <p class="wu-faq-a">A few short decisions per question set. You pick the questions, approve the answers and pages, and say when to publish. WhyUser does the finding, drafting, testing and tracking.</p>
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">Who writes the answers, and could it publish something we can&rsquo;t back up?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
@@ -4943,7 +4960,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">Can WhyUser publish to our site?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
-                    <p class="wu-faq-a">Yes. Once you approve, WhyUser publishes each answer to the right page. If you prefer, your team publishes and WhyUser hands over the change. <a href="security.html">Security &amp; DPA</a>.</p>
+                    <p class="wu-faq-a">Yes, to GitHub. Once you approve a page, WhyUser publishes it. For any other CMS, WhyUser hands you the finished HTML to add yourself. <a href="security.html">Security &amp; DPA</a>.</p>
                 </details>
                 <details class="wu-faq-item">
                     <summary class="wu-faq-q">What does WhyUser measure?<i class="fa-solid fa-plus" aria-hidden="true"></i></summary>
@@ -5074,7 +5091,7 @@ html body #customers.trust-band .wrap > p.tb-more{max-width:none !important;widt
                 <li><a href="buyer-personas.html">Buyer Personas &amp; Committees</a></li>
                 <li><a href="audience-discovery.html">Audience Discovery</a></li>
                 <li><a href="content-agent.html">Content Agent</a></li>
-                <li><a href="workflows.html">Workflows &amp; Update Once</a></li>
+                <li><a href="workflows.html">Workflows</a></li>
                 <li><a href="committee-simulation.html">Page &amp; Content Tests</a></li>
                 <li><a href="whyuser-in-claude.html">Use in Claude &amp; MCP</a></li>
                 <li><a href="pricing.html">Pricing</a></li>
